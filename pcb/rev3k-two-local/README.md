@@ -1,5 +1,7 @@
 # 3K-C2 experimental eFuse output bypass
 
+[Corrective review and first-article order](../COMPACT-FIX-REGISTER.md) · [Ordering checklist](../compact-review/ORDER-CHECKLIST.md)
+
 **Prototype for factory review and isolated bench evaluation.** This is a 70 × 32 × 1.6 mm Rev 3K electrical variant derived from [c7e102a](https://github.com/Dr-Crow/esphome-ge-laundry-uart/tree/c7e102aaa9c85a485478ee5c403a945064977d56/pcb/rev3k). Its underside reads **GEA 3K-C2 / PROTO**. Use the project, board and schematic together in [design](design). The native filenames retain the 3K project name for KiCad sheet-instance and library resolution. [Top CAM](evidence/CAM-top.png) · [Bottom CAM](evidence/CAM-bottom.png)
 
 ## Electrical change
@@ -23,7 +25,7 @@ Samsung's typical room-temperature bias curve gives 3.386 µF per capacitor at 1
 
 TP13 (/AUXOFF1), TP17 (/PIN1_FLT_N), TP3 (/V_INPUT), TP8 (VDC) and TP9 (/ALT_PWR) have exposed top lands. Allow underside fixture clearance for TP14 (/PIN3_OV) and TP18 (/PIN3_FLT_N). Probe-tip clearance on a populated board remains untested.
 
-On an isolated current-limited fixture, scope each eFuse OUT against its local ground using a short ground spring. Check startup/restart at the source extremes, current limit, primary-to-alternate changeover and backfeed for each input alone and together. Check positive input and negative output excursions during switching/load steps and controlled overload/fault, followed by rail margin and heating under wireless bursts. Verify the returned module-side rail and UART pin voltages with USB/appliance cable sequencing on the isolated fixture before any appliance use.
+On an isolated current-limited fixture, scope each eFuse OUT against its local ground using a short ground spring. Check startup/restart at the source extremes, current limit, primary-to-alternate changeover and backfeed for each input alone and together. Check positive input and negative output excursions during switching/load steps and controlled overload/fault, followed by rail margin and heating under wireless bursts. Verify the returned module-side rail and UART pin voltages with USB/appliance cable sequencing on the isolated fixture only, never on a live appliance. In use, host USB and the appliance harness are never connected at the same time.
 
 The same rail-conductance model and 0.25 mm ground-mesh model used for 3K were rerun. All modeled rail drops match at the published precision. The J1.8 to J6.6 ground drop at 0.60 A changes from 3.332 to 3.405 mV at 15.2 µm inner copper and from 1.894 to 1.949 mV at 30.48 µm. Each model assumes 35 µm outer copper. Confirm the finished stack and transient performance before choosing it. [Rail paths](evidence/rail-paths.csv) · [Ground return](evidence/ground-return.csv) · [Model assumptions](../rev3k/evidence/power/README.md)
 

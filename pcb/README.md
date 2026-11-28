@@ -2,7 +2,7 @@
 
 This directory keeps every board revision in a separate package so source files, manufacturing files, and review files do not get mixed between revisions.
 
-[Back to the project overview](../README.md) · [PCB ordering guide](ORDERING.md)
+[Back to the project overview](../README.md) · [Rev 2.2 ordering guide](ORDERING.md) · [Compact-board ordering checklist](compact-review/ORDER-CHECKLIST.md)
 
 > [!IMPORTANT]
 > Every revision needs its own source, electrical, assembly and physical qualification before a new build. Rev2.2 retains unresolved regulator/current and protection limits; it is not a released fallback. Older packages remain for review and project history.
@@ -18,6 +18,13 @@ This directory keeps every board revision in a separate package so source files,
 
 | Revision | Status | Available material |
 | --- | --- | --- |
+| [Rev 3M](rev3m/README.md) | FirstBuild-size 59.944 × 27.432 mm prototype; qualification open | Rev 3L circuit without TP1–TP18, J7/R48–R50 or the JP1/JP2 selectors (D3/D6 fixed in copper). 68 fitted parts. See the [compact ordering checklist](compact-review/ORDER-CHECKLIST.md) and [corrective review](COMPACT-FIX-REGISTER.md). |
+| [Rev 3L-E](rev3l-efuse-eco/README.md) | Electrical variant of 3L; qualification open | Rev 3L plus one shared eFuse output capacitor (C31). 73 fitted parts. |
+| [Rev 3L](rev3l-placement/README.md) | 65 × 30 mm compact prototype; qualification open | Same circuit as Rev 3J and 3K on a smaller outline, with printed C3/C6 cases. 72 fitted parts. |
+| [Rev 3K-C2](rev3k-two-local/README.md) | Electrical variant of 3K; recommended first electrical article; qualification open | Rev 3K plus one local output capacitor per eFuse (C31, C32). 74 fitted parts. |
+| [Rev 3K](rev3k/README.md) | 70 × 32 mm compact prototype; qualification open | Same circuit as Rev 3J on a smaller outline, with printed C3/C6 cases. 72 fitted parts. |
+| [Rev 3J](rev3j/README.md) | Shorter single-side prototype (Codex); qualification open | Rev 3I circuit on a 90.1 × 37.9 mm carrier with matched closed-USB enclosures. |
+| [Rev 3I](rev3i/README.md) | Compact single-side assembly prototype (Codex); qualification open | Rev 3H circuit with all SMT parts on the top side. |
 | [Rev 3H](rev3h/README.md) | Review candidate; qualification open | Rev 3G plus the J7 3.3 V listen-only GEA bus monitor header (R48–R50) and C16/C17 moved to a JLC basic part. Base with J7/JP3 tail pockets in `rev3h/case`. |
 | [Rev 3G](rev3g/OPEN-FIRST.html) | Service prototype for review (ChatGPT); qualification open | Rev 3F with the cuttable JP3 5 V link (replaces R47), JP4 GEA3-TX mute link, plated TP4–TP7 probe holes and closed-USB lids. |
 | [Rev 3F](rev3f/README.md) | Cost-down review (ChatGPT); qualification open | Rev 3E with 8 bypass caps moved to 0603 C14663, widened In2 power traces and split eFuse paste. |
@@ -36,7 +43,7 @@ This directory keeps every board revision in a separate package so source files,
 
 Rev 2.2 addresses those known board-file problems but is not proven until assembled boards pass electrical, appliance, and enclosure testing. Keep the three matched files together for review; qualification and exact supplier process approval are still required before ordering.
 
-All seven revisions have fresh full-severity native ERC/DRC and intended-rule checks with no findings. Source/CAM parity passes for all seven; complete source-bound BOM/CPL checks pass Rev2.1/2.2/3A/3B/3C. Rev1/Rev2's missing current supplier inputs remain explicit CI failures. All release gates remain open. See [validation](../docs/revision-comparison/VALIDATION.md) and the [finish plan](../docs/revision-comparison/FINISH-PLAN.md).
+The original seven revisions (Rev 1.0 to Rev 3C) have fresh full-severity native ERC/DRC and intended-rule checks with no findings. Source/CAM parity passes for all seven; complete source-bound BOM/CPL checks pass Rev2.1/2.2/3A/3B/3C. Rev1/Rev2's missing current supplier inputs remain explicit CI failures. All release gates remain open. See [validation](../docs/revision-comparison/VALIDATION.md) and the [finish plan](../docs/revision-comparison/FINISH-PLAN.md).
 
 ## Historical revisions
 

@@ -1,4 +1,4 @@
-# XIAO firmware for Rev 3K, 3L, 3M and the shared Rev 3C carrier
+# XIAO firmware for Rev 3K, 3K-C2, 3L, 3L-E, 3M and the shared Rev 3C carrier
 
 Read the revision printed on the carrier and the C3 or C6 marking on the removable XIAO. Use the matching row below and select the protocol documented for the exact appliance. **Unplug the appliance cable before attaching USB.** For a first flash, remove the XIAO from the carrier and use the module’s native USB port. The compact carriers are engineering prototypes with open electrical, enclosure and factory checks.
 
@@ -21,7 +21,7 @@ The example GEA2 destination is `0x24` with Door and Cycle Complete entities. GE
 
 | Carrier | Default TX routes | Options |
 | --- | --- | --- |
-| [3K](../../pcb/rev3k/README.md) and [3L](../../pcb/rev3l-placement/README.md) | JP1 1–2 selects D3 for GEA2. JP2 1–2 selects D6 for GEA3. | Most users can leave these as built. Engineering rework on JP2 can move GEA3 TX to D4 to keep UART0 ROM boot text off that line. Change the matching profile’s `gea_tx_gpio` to GPIO6 for C3 or GPIO22 for C6. JP1’s alternative D9 reaches the C3 BOOT strap or C6 GPIO20. Leave JP1 at default for the listed profiles. |
+| [3K](../../pcb/rev3k/README.md), [3K-C2](../../pcb/rev3k-two-local/README.md), [3L](../../pcb/rev3l-placement/README.md) and [3L-E](../../pcb/rev3l-efuse-eco/README.md) | JP1 1–2 selects D3 for GEA2. JP2 1–2 selects D6 for GEA3. | Most users can leave these as built. Engineering rework on JP2 can move GEA3 TX to D4 to keep UART0 ROM boot text off that line. Change the matching profile’s `gea_tx_gpio` to GPIO6 for C3 or GPIO22 for C6. JP1’s alternative D9 reaches the C3 BOOT strap or C6 GPIO20. Leave JP1 at default for the listed profiles. |
 | [3M](../../pcb/rev3m/README.md) | D3 and D6 are fixed in copper. | No JP1 or JP2. Keep the default GPIO settings. Both JP3 and JP4 service links remain. Opening JP4 disconnects outbound GEA3 drive, including normal transmissions. |
 
 The JP2 comments in the GEA3 profiles apply only to boards fitted with that selector. Selection changes are made unpowered by opening the default bridge and verifying continuity before bridging the alternative. A profile change alone cannot move the physical route. For earlier Rev 3C, follow its [carrier documentation](../../pcb/rev3c/README.md).
@@ -30,7 +30,7 @@ The JP2 comments in the GEA3 profiles apply only to boards fitted with that sele
 
 ## What the service connections tell you
 
-On 3K and 3L, J7 is a 3.3 V listen-only tap. Pin 1 is local ground. Pin 2 is module-side GEA2 receive, pin 3 is module-side GEA3 receive and pin 4 is module-side GEA3 transmit. Each signal has a 1 kΩ series resistor. Use an isolated receiver on a qualified bench fixture and leave its TX and power leads disconnected. A clean J7.4 trace confirms the module’s UART output upstream of U5. Check the cable waveform separately at J1.5. The 3M omits J7 and all dedicated probe lands. [3L pad map](../../pcb/rev3l-placement/evidence/debug-pad-map.csv) · [3M service lands](../../pcb/rev3m/evidence/existing-service-lands.csv)
+On 3K, 3K-C2, 3L and 3L-E, J7 is a 3.3 V listen-only tap. Pin 1 is local ground. Pin 2 is module-side GEA2 receive, pin 3 is module-side GEA3 receive and pin 4 is module-side GEA3 transmit. Each signal has a 1 kΩ series resistor. Use an isolated receiver on a qualified bench fixture and leave its TX and power leads disconnected. A clean J7.4 trace confirms the module’s UART output upstream of U5. Check the cable waveform separately at J1.5. The 3M omits J7 and all dedicated probe lands. [3L pad map](../../pcb/rev3l-placement/evidence/debug-pad-map.csv) · [3M service lands](../../pcb/rev3m/evidence/existing-service-lands.csv)
 
 For GEA3 fixture qualification, compare the following traces with the actual UART supply, load and cable. Record valid frames and CRC errors alongside the measurements.
 

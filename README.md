@@ -5,7 +5,7 @@ Local Home Assistant control and monitoring for compatible GE appliances through
 > [!WARNING]
 > The appliance uses an 8P8C modular connector that looks like Ethernet, but it is **not Ethernet**. Do not connect it to network equipment.
 
-**Scanned a Rev 3K, 3L or 3M board?** Match the revision printed on the carrier and the C3 or C6 marking on the XIAO. Unplug the appliance cable before attaching USB. The compact boards are review prototypes. [Open the compact firmware and service guide](firmware/shared-rev3c/README.md)
+**Scanned a Rev 3K, 3K-C2, 3L, 3L-E or 3M board?** Match the revision printed on the carrier and the C3 or C6 marking on the XIAO. Unplug the appliance cable before attaching USB. The compact boards are review prototypes. [Open the compact firmware and service guide](firmware/shared-rev3c/README.md) · [Order the compact boards](pcb/compact-review/ORDER-CHECKLIST.md)
 
 ![Assembled Rev 2-era adapter](pcb/rev2.0/images/assembled-board.jpg)
 

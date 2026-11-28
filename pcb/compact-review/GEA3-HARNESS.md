@@ -1,6 +1,6 @@
 # GEA3 harness and logic-level screen
 
-Applies to the as-drawn Rev 3K, 3L and 3M carriers. The nominal 230400-baud GEA3 profile allows 4.34 µs per bit. The design can fail in either direction even when the module monitor shows a clean waveform. First establish the high and low levels, the far-end receiver threshold and the harness load on a representative interface.
+Applies to the as-drawn Rev 3K, 3K-C2, 3L, 3L-E and 3M carriers; the electrical variants do not change the GEA3 path. The nominal 230400-baud GEA3 profile allows 4.34 µs per bit. The design can fail in either direction even when the module monitor shows a clean waveform. First establish the high and low levels, the far-end receiver threshold and the harness load on a representative interface.
 
 ## Carrier to appliance, J1 pin 5
 

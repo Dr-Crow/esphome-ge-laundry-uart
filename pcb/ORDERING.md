@@ -1,5 +1,8 @@
 # Order a Rev 2.2 board
 
+> [!IMPORTANT]
+> This guide covers only the two-layer Rev 2.2. For the four-layer compact boards (3K, 3K-C2, 3L, 3L-E and 3M), use the [compact ordering checklist](compact-review/ORDER-CHECKLIST.md). For Rev 3C, use its [illustrated guide](rev3c/ORDERING.md).
+
 You do not need KiCad to order the board. This guide uses JLCPCB, but another PCB assembly company can use the same files.
 
 [Back to the project overview](../README.md) · [PCB revision index](README.md)

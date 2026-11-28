@@ -2,9 +2,10 @@
 
 [Prioritized fixes, exact checks and remaining first-article tests](../COMPACT-FIX-REGISTER.md)
 
-[Silkscreen review and scannable underside preview](evidence/silkscreen/README.md)
+[Silkscreen review and scannable underside preview](evidence/silkscreen/README.md) · [Ordering checklist](../compact-review/ORDER-CHECKLIST.md)
+
 **Fully routed engineering prototype for review. Physical verification and factory acceptance are open.** Start with [the editable KiCad project](design/GEA-Adapter-Rev3M.kicad_pro), [top assembly map](evidence/top-assembly-map.svg) and [printed case](case/).
- 
+
 This revision omits TP1–TP18, the J7 bus monitor and its R48–R50 series resistors, and the unpopulated C30 and D8 footprints. The D3 and D6 default signal paths are fixed in copper. The two engineering selectors JP1/JP2 are omitted. Both input eFuses, source priority, transient clamps, onboard pull-ups, JP3 and JP4 service links, all three indicators, RJ45 and both module sockets remain. Use 3L for a first bring-up that needs easy probing.
 
 ## Size and population
@@ -21,7 +22,7 @@ KiCad 9.0.9 reports zero ERC violations, zero DRC violations, zero unconnected i
 
 With 35 µm outer copper, the 0.60 A module 5 V feed drop is 33.74 mV at 15.2 µm modeled inner copper and 29.62 mV at 30.48 µm. The J1.8 to J6.6 return drops 4.48 and 2.44 mV respectively on a 0.25 mm grid. The resistance screen includes routed rail segments, return pours and modeled 20 µm via plating. It excludes device/connector losses, transients and temperature rise. The 3.3 kΩ eFuse settings correspond to about 1.01 A nominal input current limit. [Both appliance inputs, buck and 3.3 V branches](evidence/rail-paths.csv) · [Return mesh](evidence/ground-return.csv) · [Model assumptions](../rev3k/evidence/power/README.md)
 
-There are 24 fitted bodies within JLC's 2.5 mm body-to-edge guideline. J1 intentionally extends 0.38 mm beyond the board. Ask the factory to review the actual body envelopes, connector insertion and any edge rails, breakoff and extra tooling price. The minimum drilled-via-to-SMD-land gap screened on either face is 0.2250 mm. Confirm mask registration, hole plating, finished copper and exposed-pad stencil with the factory. Use five fully assembled single-board, lead-free Economic assemblies as the price baseline. [Body distances](evidence/component-body-edge.csv) · [Via clearances](evidence/via-to-land.csv) · [JLC assembly terms](https://jlcpcb.com/help/article/terms-and-conditions-of-jlcpcb-assembly-service)
+There are 24 fitted bodies within JLC's 2.5 mm body-to-edge guideline, the most of any compact board. J1 intentionally extends 0.38 mm beyond the board. The closest of the others are L1 at 0.24 mm, R32 and R31 at 0.34 mm, C6 at 0.36 mm, R14 at 0.36 mm and the through-hole socket J5 at 0.62 mm. Expect JLC to require edge rails or breakaway tooling for 3M. Ask the factory to review the actual body envelopes, connector insertion and any edge rails, breakoff and extra tooling price. The minimum drilled-via-to-SMD-land gap screened on either face is 0.215 mm (R13.2 and R38.2); the smallest via-annulus-to-land gap is 0.105 mm. Confirm mask registration, hole plating, finished copper and exposed-pad stencil with the factory. Use five fully assembled single-board, lead-free Economic assemblies as the price baseline. [Body distances](evidence/component-body-edge.csv) · [Via clearances](evidence/via-to-land.csv) · [JLC assembly terms](https://jlcpcb.com/help/article/terms-and-conditions-of-jlcpcb-assembly-service)
 
 ## Use and validation
 

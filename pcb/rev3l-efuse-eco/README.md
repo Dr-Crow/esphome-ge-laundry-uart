@@ -1,5 +1,7 @@
 # Rev 3L-E shared eFuse output bypass study
 
+[Corrective review and first-article order](../COMPACT-FIX-REGISTER.md) · [Ordering checklist](../compact-review/ORDER-CHECKLIST.md)
+
 Experimental 65 × 30 mm carrier for isolated prototype evaluation. The underside is marked **3L-E / PROTOTYPE**. Use 3L-E to evaluate one relatively inexpensive change on the full-diagnostics carrier. The shared capacitor still has two vias in each output path. Electrical qualification, factory review and a 3L-E quote remain open.
 
 [Native KiCad project](design/GEA-Adapter-Rev3L-ECO.kicad_pro) · [Schematic](design/GEA-Adapter-Rev3L-ECO.kicad_sch) · [Board](design/GEA-Adapter-Rev3L-ECO.kicad_pcb) · [Top CAM](evidence/cam-top.png) · [Bottom CAM](evidence/cam-bottom.png)
