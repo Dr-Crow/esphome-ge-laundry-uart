@@ -717,6 +717,275 @@
           "J1"
         ]
       }
+    },
+    "rev3k": {
+      "source": "pcb/rev3k/design/GEA-Adapter-Rev3K",
+      "bom": "pcb/rev3k/manufacturing/BOM-GEA-Adapter-Rev3K.csv",
+      "cpl": "pcb/rev3k/manufacturing/CPL-GEA-Adapter-Rev3K.csv",
+      "archive": "pcb/rev3k/manufacturing/CAM-GEA-Adapter-Rev3K-review.zip",
+      "status": "Rev 3K 70 \u00d7 32 mm compact prototype (parent of 3K-C2). Matching closed-USB C3/C6 enclosure CAD; powered tests and physical fit remain open.",
+      "design_rules": "pcb/rev3k/design/GEA-Adapter-Rev3K.kicad_dru",
+      "library_tables": [
+        "pcb/rev3k/design/fp-lib-table",
+        "pcb/rev3k/design/sym-lib-table"
+      ],
+      "intended_netclasses": {
+        "+3V3": "Power",
+        "+5V": "Power",
+        "/ALT_PWR": "Power",
+        "/BUCK_5V": "Power",
+        "/BUCK_BST": "Switching",
+        "/BUCK_SW": "Switching",
+        "/D11_K": "Power",
+        "/V_INPUT": "Power",
+        "VDC": "Power"
+      },
+      "intended_clearance_mm": {
+        "Power": 0.25,
+        "Switching": 0.3
+      },
+      "fabrication_plot": {
+        "drillshape": 0
+      },
+      "readiness": {
+        "power": {
+          "state": "blocked",
+          "reason": "Input startup, eFuse handoff, weak-supply margin, module resets and USB backfeed require isolated bench measurements of this hardware. Inner copper and C9 are simulation-screened."
+        },
+        "source": {
+          "state": "blocked",
+          "reason": "Physical qualification of the final compact case, C3/C6 fit, probe access, antenna and factory assembly remains open."
+        },
+        "physical": {
+          "state": "blocked",
+          "reason": "Physical qualification of the final compact case, C3/C6 fit, probe access, antenna and factory assembly remains open."
+        }
+      },
+      "cpl_centroid_policy": {
+        "evidence": "pcb/rev3k/manufacturing/placement-origin-review.json",
+        "sha256": "77033e1fa4020a72263f28de81f2e1bf05d0e010eac667d083942f7721e3e28a",
+        "required_references": [
+          "J1",
+          "J5",
+          "J6",
+          "J7"
+        ]
+      }
+    },
+    "rev3k-two-local": {
+      "source": "pcb/rev3k-two-local/design/GEA-Adapter-Rev3K",
+      "bom": "pcb/rev3k-two-local/manufacturing/BOM-3K-C2-review.csv",
+      "cpl": "pcb/rev3k-two-local/manufacturing/CPL-3K-C2-review.csv",
+      "archive": "pcb/rev3k-two-local/manufacturing/CAM-3K-C2-review.zip",
+      "status": "Rev 3K-C2: Rev 3K plus one local output capacitor per eFuse (C31, C32). Recommended first electrical article; powered tests and physical fit remain open.",
+      "design_rules": "pcb/rev3k-two-local/design/GEA-Adapter-Rev3K.kicad_dru",
+      "library_tables": [
+        "pcb/rev3k-two-local/design/fp-lib-table",
+        "pcb/rev3k-two-local/design/sym-lib-table"
+      ],
+      "intended_netclasses": {
+        "+3V3": "Power",
+        "+5V": "Power",
+        "/ALT_PWR": "Power",
+        "/BUCK_5V": "Power",
+        "/BUCK_BST": "Switching",
+        "/BUCK_SW": "Switching",
+        "/D11_K": "Power",
+        "/V_INPUT": "Power",
+        "VDC": "Power"
+      },
+      "intended_clearance_mm": {
+        "Power": 0.25,
+        "Switching": 0.3
+      },
+      "fabrication_plot": {
+        "drillshape": 0
+      },
+      "readiness": {
+        "power": {
+          "state": "blocked",
+          "reason": "Input startup, eFuse handoff, weak-supply margin, module resets and USB backfeed require isolated bench measurements of this hardware. Inner copper and C9 are simulation-screened."
+        },
+        "source": {
+          "state": "blocked",
+          "reason": "Physical qualification of the final compact case, C3/C6 fit, probe access, antenna and factory assembly remains open."
+        },
+        "physical": {
+          "state": "blocked",
+          "reason": "Physical qualification of the final compact case, C3/C6 fit, probe access, antenna and factory assembly remains open."
+        }
+      },
+      "cpl_centroid_policy": {
+        "evidence": "pcb/rev3k-two-local/manufacturing/placement-origin-review.json",
+        "sha256": "40560fbcfa539a20f6b8f288c863f48e1a0fae61bcd1d204208b3db97b2059b1",
+        "required_references": [
+          "J1",
+          "J5",
+          "J6",
+          "J7"
+        ]
+      }
+    },
+    "rev3l-placement": {
+      "source": "pcb/rev3l-placement/design/GEA-Adapter-Rev3L",
+      "bom": "pcb/rev3l-placement/manufacturing/BOM-GEA-Adapter-Rev3L.csv",
+      "cpl": "pcb/rev3l-placement/manufacturing/CPL-GEA-Adapter-Rev3L.csv",
+      "archive": "pcb/rev3l-placement/manufacturing/CAM-GEA-Adapter-Rev3L-review.zip",
+      "status": "Rev 3L 65 \u00d7 30 mm compact prototype. Matching closed-USB C3/C6 enclosure CAD; powered tests and physical fit remain open.",
+      "design_rules": "pcb/rev3l-placement/design/GEA-Adapter-Rev3L.kicad_dru",
+      "library_tables": [
+        "pcb/rev3l-placement/design/fp-lib-table",
+        "pcb/rev3l-placement/design/sym-lib-table"
+      ],
+      "intended_netclasses": {
+        "+3V3": "Power",
+        "+5V": "Power",
+        "/ALT_PWR": "Power",
+        "/BUCK_5V": "Power",
+        "/BUCK_BST": "Switching",
+        "/BUCK_SW": "Switching",
+        "/D11_K": "Power",
+        "/V_INPUT": "Power",
+        "VDC": "Power"
+      },
+      "intended_clearance_mm": {
+        "Power": 0.25,
+        "Switching": 0.3
+      },
+      "fabrication_plot": {
+        "drillshape": 0
+      },
+      "readiness": {
+        "power": {
+          "state": "blocked",
+          "reason": "Input startup, eFuse handoff, weak-supply margin, module resets and USB backfeed require isolated bench measurements of this hardware. Inner copper and C9 are simulation-screened."
+        },
+        "source": {
+          "state": "blocked",
+          "reason": "Physical qualification of the final compact case, C3/C6 fit, probe access, antenna and factory assembly remains open."
+        },
+        "physical": {
+          "state": "blocked",
+          "reason": "Physical qualification of the final compact case, C3/C6 fit, probe access, antenna and factory assembly remains open."
+        }
+      },
+      "cpl_centroid_policy": {
+        "evidence": "pcb/rev3l-placement/manufacturing/placement-origin-review.json",
+        "sha256": "a159e1ba3c93e1ae44b9d2ad621e30c2587ad9c50b0b999b3fab897f13e61ecb",
+        "required_references": [
+          "J1",
+          "J5",
+          "J6",
+          "J7"
+        ]
+      }
+    },
+    "rev3l-efuse-eco": {
+      "source": "pcb/rev3l-efuse-eco/design/GEA-Adapter-Rev3L-ECO",
+      "bom": "pcb/rev3l-efuse-eco/manufacturing/BOM-GEA-Adapter-Rev3L-ECO.csv",
+      "cpl": "pcb/rev3l-efuse-eco/manufacturing/CPL-GEA-Adapter-Rev3L-ECO.csv",
+      "archive": "pcb/rev3l-efuse-eco/manufacturing/CAM-GEA-Adapter-Rev3L-ECO-review.zip",
+      "status": "Rev 3L-E: Rev 3L plus one shared eFuse output capacitor (C31). Comparison article; powered tests and physical fit remain open.",
+      "design_rules": "pcb/rev3l-efuse-eco/design/GEA-Adapter-Rev3L-ECO.kicad_dru",
+      "library_tables": [
+        "pcb/rev3l-efuse-eco/design/fp-lib-table",
+        "pcb/rev3l-efuse-eco/design/sym-lib-table"
+      ],
+      "intended_netclasses": {
+        "+3V3": "Power",
+        "+5V": "Power",
+        "/ALT_PWR": "Power",
+        "/BUCK_5V": "Power",
+        "/BUCK_BST": "Switching",
+        "/BUCK_SW": "Switching",
+        "/D11_K": "Power",
+        "/V_INPUT": "Power",
+        "VDC": "Power"
+      },
+      "intended_clearance_mm": {
+        "Power": 0.25,
+        "Switching": 0.3
+      },
+      "fabrication_plot": {
+        "drillshape": 0
+      },
+      "readiness": {
+        "power": {
+          "state": "blocked",
+          "reason": "Input startup, eFuse handoff, weak-supply margin, module resets and USB backfeed require isolated bench measurements of this hardware. Inner copper and C9 are simulation-screened."
+        },
+        "source": {
+          "state": "blocked",
+          "reason": "Physical qualification of the final compact case, C3/C6 fit, probe access, antenna and factory assembly remains open."
+        },
+        "physical": {
+          "state": "blocked",
+          "reason": "Physical qualification of the final compact case, C3/C6 fit, probe access, antenna and factory assembly remains open."
+        }
+      },
+      "cpl_centroid_policy": {
+        "evidence": "pcb/rev3l-efuse-eco/manufacturing/placement-origin-review.json",
+        "sha256": "b5a26f8b6fb939ffb8aca28a01dc47c77748279e5e12e76744752e1658db9a0e",
+        "required_references": [
+          "J1",
+          "J5",
+          "J6",
+          "J7"
+        ]
+      }
+    },
+    "rev3m": {
+      "source": "pcb/rev3m/design/GEA-Adapter-Rev3M",
+      "bom": "pcb/rev3m/manufacturing/BOM-GEA-Adapter-Rev3M.csv",
+      "cpl": "pcb/rev3m/manufacturing/CPL-GEA-Adapter-Rev3M.csv",
+      "archive": "pcb/rev3m/manufacturing/CAM-GEA-Adapter-Rev3M-review.zip",
+      "status": "Rev 3M FirstBuild-size 59.944 \u00d7 27.432 mm prototype without test points, J7 or JP1/JP2. Powered tests and physical fit remain open.",
+      "design_rules": "pcb/rev3m/design/GEA-Adapter-Rev3M.kicad_dru",
+      "library_tables": [
+        "pcb/rev3m/design/fp-lib-table",
+        "pcb/rev3m/design/sym-lib-table"
+      ],
+      "intended_netclasses": {
+        "+3V3": "Power",
+        "+5V": "Power",
+        "/ALT_PWR": "Power",
+        "/BUCK_5V": "Power",
+        "/BUCK_BST": "Switching",
+        "/BUCK_SW": "Switching",
+        "/D11_K": "Power",
+        "/V_INPUT": "Power",
+        "VDC": "Power"
+      },
+      "intended_clearance_mm": {
+        "Power": 0.25,
+        "Switching": 0.3
+      },
+      "fabrication_plot": {
+        "drillshape": 0
+      },
+      "readiness": {
+        "power": {
+          "state": "blocked",
+          "reason": "Input startup, eFuse handoff, weak-supply margin, module resets and USB backfeed require isolated bench measurements of this hardware. Inner copper and C9 are simulation-screened."
+        },
+        "source": {
+          "state": "blocked",
+          "reason": "Physical qualification of the final compact case, C3/C6 fit, probe access, antenna and factory assembly remains open."
+        },
+        "physical": {
+          "state": "blocked",
+          "reason": "Physical qualification of the final compact case, C3/C6 fit, probe access, antenna and factory assembly remains open."
+        }
+      },
+      "cpl_centroid_policy": {
+        "evidence": "pcb/rev3m/manufacturing/placement-origin-review.json",
+        "sha256": "e95a5bd20b07e2baaecbd22b994e469ed1d60c18eb9ef8502e044d800ad8ee7a",
+        "required_references": [
+          "J1",
+          "J5",
+          "J6"
+        ]
+      }
     }
   },
   "firmware": [
