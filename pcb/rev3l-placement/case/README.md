@@ -1,5 +1,7 @@
 # Rev 3L printed enclosure study
 
+[Clear lid and smoke-black base with a labeled indicator row](../../../case/compact-indicator-row/3L) · [Print and finish notes](../../../case/compact-indicator-row/README.md). Use the indexed guides with the matching row lid. The common base fits both lid styles.
+
 Use one common base, the lid for the installed XIAO, and the three matching light guides. The 65 × 30 × 1.6 mm PCB registers on two locating posts. The closed enclosure measures 72.2 × 38 × 31.9 mm before the 0.02 mm guide-tip projection. Rev 3K has a 70 × 32 mm PCB and a separate 77.2 × 40 × 31.9 mm case.
 
 The lids have integral printed BOOT and RESET buttons and return springs. The closure uses friction tongues. The USB opening is closed in use. Remove the appliance cable before opening the case to use USB. The enclosure provides no electrical isolation rating.

@@ -1,7 +1,7 @@
 [
   {
     "id": "rev3k-c3",
-    "label": "Rev 3K · C3 enclosure",
+    "label": "Rev 3K \u00b7 C3 enclosure",
     "revisions": [
       "rev3k"
     ],
@@ -16,42 +16,42 @@
       },
       {
         "name": "C3 lid with integral printed buttons",
-        "file": "cases/rev3k/closed-usb-lid-c3.glb",
+        "file": "cases/rev3k/row-lid-c3.glb",
         "role": "lid",
         "color_hint": "#dbddd7",
         "print": null,
-        "bytes": 269398
+        "bytes": 259876
       },
       {
-        "name": "D4 light guide",
-        "file": "cases/rev3k/lightpipe-wifi.glb",
+        "name": "D4 \u00b7 WIFI clear guide",
+        "file": "cases/rev3k/row-D4-WIFI.glb",
         "role": "guide",
         "color_hint": "#a4d8d2",
         "print": null,
-        "bytes": 11875
+        "bytes": 13020
       },
       {
-        "name": "D5 light guide",
-        "file": "cases/rev3k/lightpipe-aux.glb",
+        "name": "D5 \u00b7 AUX clear guide",
+        "file": "cases/rev3k/row-D5-AUX.glb",
         "role": "guide",
         "color_hint": "#a4d8d2",
         "print": null,
-        "bytes": 11876
+        "bytes": 13020
       },
       {
-        "name": "D6 light guide",
-        "file": "cases/rev3k/lightpipe-bus.glb",
+        "name": "D6 \u00b7 BUS clear guide",
+        "file": "cases/rev3k/row-D6-BUS.glb",
         "role": "guide",
         "color_hint": "#a4d8d2",
         "print": null,
-        "bytes": 11874
+        "bytes": 13020
       }
     ],
     "board_asset": "rev3k/board.glb",
-    "preview": "cases/rev3k/preview-c3.png",
+    "preview": "cases/rev3k/row-preview-c3.png",
     "board_placement": {
       "verified": true,
-      "map": "Case x = PCB x, case y = 32 − PCB y. The PCB underside sits 3.65 mm above the floor datum. The two locating posts and three guide inlets register to the mounting holes and LED centres.",
+      "map": "Case x = PCB x, case y = 32 \u2212 PCB y. The PCB underside sits 3.65 mm above the floor datum. The two locating posts and three guide inlets register to the mounting holes and LED centres.",
       "matrix_mm": [
         [
           1.0,
@@ -141,27 +141,27 @@
     },
     "source_files": [
       "pcb/rev3k/case/common-base.stl",
-      "pcb/rev3k/case/closed-usb-lid-c3.stl",
-      "pcb/rev3k/case/lightpipe-wifi.stl",
-      "pcb/rev3k/case/lightpipe-aux.stl",
-      "pcb/rev3k/case/lightpipe-bus.stl"
+      "case/compact-indicator-row/3K/lid-c3.stl",
+      "case/compact-indicator-row/3K/D4-WIFI.stl",
+      "case/compact-indicator-row/3K/D5-AUX.stl",
+      "case/compact-indicator-row/3K/D6-BUS.stl"
     ],
-    "status_note": "The shared base uses the C3 lid, printed BOOT/RESET springs and three LED guides. The 11 mm installed module stack is a modeling assumption. Physical fit and RF performance remain open.",
+    "status_note": "Frosted clear lid, smoke-black base and undyed clear guides. The 9.4 mm row reads WIFI (green), AUX (red, user controlled), and BUS (yellow, GEA connected). The CAD preview illustrates lit indicators and dark-filled lettering. Physical fit, brightness, light bleed and RF performance still need a first print.",
     "compact_revision": "rev3k",
     "module_variant": "c3",
     "source_sha256": {
       "common-base.stl": "1197410fc1a38d0ab13ed50fed4e7764540e264d1aca08f1d00ddd93590d90b1",
-      "closed-usb-lid-c3.stl": "ae231d2fa082602d705943f98a6894269035dd229dc2b09d17ae8c17215ca144",
-      "lightpipe-wifi.stl": "eec2d037f51b7a774ab198267fdfff6ca361be0bcb8c4968912b53a87b21d2f0",
-      "lightpipe-aux.stl": "f3af272001ef27873043bbecfb1b0ee604e895a9d1d90ff27472587dddbc9c52",
-      "lightpipe-bus.stl": "5300b1e5412ae9aace39ac113ce91b77078c7363aab90f469b3952a2cf85e5bb"
+      "lid-c3.stl": "f1576285e7aabbc270401d06951ab7bdf4eac681357809fdfdc813dc2396f4a1",
+      "D4-WIFI.stl": "fa0e33695385c506a9b14828367fea0f4585ad4e9175153097fa6a7fbd67c81d",
+      "D5-AUX.stl": "275da933438babb0c9aa0c0fce5251a56f8a2d176b8a255d990fece6f3a02131",
+      "D6-BUS.stl": "f5f90a365ac6a674d627270593753f8947d713c81e50dce7622287feffee8e4b"
     },
     "open_base_preview": "cases/rev3k/open-base.png",
     "base_version": "1197410fc1a3"
   },
   {
     "id": "rev3k-c6",
-    "label": "Rev 3K · C6 enclosure",
+    "label": "Rev 3K \u00b7 C6 enclosure",
     "revisions": [
       "rev3k"
     ],
@@ -176,42 +176,42 @@
       },
       {
         "name": "C6 lid with integral printed buttons",
-        "file": "cases/rev3k/closed-usb-lid-c6.glb",
+        "file": "cases/rev3k/row-lid-c6.glb",
         "role": "lid",
         "color_hint": "#dbddd7",
         "print": null,
-        "bytes": 269142
+        "bytes": 259924
       },
       {
-        "name": "D4 light guide",
-        "file": "cases/rev3k/lightpipe-wifi.glb",
+        "name": "D4 \u00b7 WIFI clear guide",
+        "file": "cases/rev3k/row-D4-WIFI.glb",
         "role": "guide",
         "color_hint": "#a4d8d2",
         "print": null,
-        "bytes": 11875
+        "bytes": 13020
       },
       {
-        "name": "D5 light guide",
-        "file": "cases/rev3k/lightpipe-aux.glb",
+        "name": "D5 \u00b7 AUX clear guide",
+        "file": "cases/rev3k/row-D5-AUX.glb",
         "role": "guide",
         "color_hint": "#a4d8d2",
         "print": null,
-        "bytes": 11876
+        "bytes": 13020
       },
       {
-        "name": "D6 light guide",
-        "file": "cases/rev3k/lightpipe-bus.glb",
+        "name": "D6 \u00b7 BUS clear guide",
+        "file": "cases/rev3k/row-D6-BUS.glb",
         "role": "guide",
         "color_hint": "#a4d8d2",
         "print": null,
-        "bytes": 11874
+        "bytes": 13020
       }
     ],
     "board_asset": "cases/rev3k/board-c6.glb",
-    "preview": "cases/rev3k/preview-c6.png",
+    "preview": "cases/rev3k/row-preview-c6.png",
     "board_placement": {
       "verified": true,
-      "map": "Case x = PCB x, case y = 32 − PCB y. The PCB underside sits 3.65 mm above the floor datum. The two locating posts and three guide inlets register to the mounting holes and LED centres.",
+      "map": "Case x = PCB x, case y = 32 \u2212 PCB y. The PCB underside sits 3.65 mm above the floor datum. The two locating posts and three guide inlets register to the mounting holes and LED centres.",
       "matrix_mm": [
         [
           1.0,
@@ -301,27 +301,27 @@
     },
     "source_files": [
       "pcb/rev3k/case/common-base.stl",
-      "pcb/rev3k/case/closed-usb-lid-c6.stl",
-      "pcb/rev3k/case/lightpipe-wifi.stl",
-      "pcb/rev3k/case/lightpipe-aux.stl",
-      "pcb/rev3k/case/lightpipe-bus.stl"
+      "case/compact-indicator-row/3K/lid-c6.stl",
+      "case/compact-indicator-row/3K/D4-WIFI.stl",
+      "case/compact-indicator-row/3K/D5-AUX.stl",
+      "case/compact-indicator-row/3K/D6-BUS.stl"
     ],
-    "status_note": "The shared base uses the C6 lid, printed BOOT/RESET springs and three LED guides. The 11 mm installed module stack is a modeling assumption. Physical fit and RF performance remain open.",
+    "status_note": "Frosted clear lid, smoke-black base and undyed clear guides. The 9.4 mm row reads WIFI (green), AUX (red, user controlled), and BUS (yellow, GEA connected). The CAD preview illustrates lit indicators and dark-filled lettering. Physical fit, brightness, light bleed and RF performance still need a first print.",
     "compact_revision": "rev3k",
     "module_variant": "c6",
     "source_sha256": {
       "common-base.stl": "1197410fc1a38d0ab13ed50fed4e7764540e264d1aca08f1d00ddd93590d90b1",
-      "closed-usb-lid-c6.stl": "2536175c53db7c98e44f184fe54e766d4d4637c2856bf368f04ee0c79cc1e05d",
-      "lightpipe-wifi.stl": "eec2d037f51b7a774ab198267fdfff6ca361be0bcb8c4968912b53a87b21d2f0",
-      "lightpipe-aux.stl": "f3af272001ef27873043bbecfb1b0ee604e895a9d1d90ff27472587dddbc9c52",
-      "lightpipe-bus.stl": "5300b1e5412ae9aace39ac113ce91b77078c7363aab90f469b3952a2cf85e5bb"
+      "lid-c6.stl": "1fe890d20d95a02f4ec2549c6c712a2127528c1bb550bd9dedafb0b3e1097baf",
+      "D4-WIFI.stl": "fa0e33695385c506a9b14828367fea0f4585ad4e9175153097fa6a7fbd67c81d",
+      "D5-AUX.stl": "275da933438babb0c9aa0c0fce5251a56f8a2d176b8a255d990fece6f3a02131",
+      "D6-BUS.stl": "f5f90a365ac6a674d627270593753f8947d713c81e50dce7622287feffee8e4b"
     },
     "open_base_preview": "cases/rev3k/open-base.png",
     "base_version": "1197410fc1a3"
   },
   {
     "id": "rev3l-c3",
-    "label": "Rev 3L · C3 enclosure",
+    "label": "Rev 3L \u00b7 C3 enclosure",
     "revisions": [
       "rev3l"
     ],
@@ -336,42 +336,42 @@
       },
       {
         "name": "C3 lid with integral printed buttons",
-        "file": "cases/rev3l/closed-usb-lid-c3.glb",
+        "file": "cases/rev3l/row-lid-c3.glb",
         "role": "lid",
         "color_hint": "#dbddd7",
         "print": null,
-        "bytes": 269076
+        "bytes": 259632
       },
       {
-        "name": "D4 light guide",
-        "file": "cases/rev3l/lightpipe-D4.glb",
+        "name": "D4 \u00b7 WIFI clear guide",
+        "file": "cases/rev3l/row-D4-WIFI.glb",
         "role": "guide",
         "color_hint": "#a4d8d2",
         "print": null,
-        "bytes": 11874
+        "bytes": 13020
       },
       {
-        "name": "D5 light guide",
-        "file": "cases/rev3l/lightpipe-D5.glb",
+        "name": "D5 \u00b7 AUX clear guide",
+        "file": "cases/rev3l/row-D5-AUX.glb",
         "role": "guide",
         "color_hint": "#a4d8d2",
         "print": null,
-        "bytes": 11874
+        "bytes": 13020
       },
       {
-        "name": "D6 light guide",
-        "file": "cases/rev3l/lightpipe-D6.glb",
+        "name": "D6 \u00b7 BUS clear guide",
+        "file": "cases/rev3l/row-D6-BUS.glb",
         "role": "guide",
         "color_hint": "#a4d8d2",
         "print": null,
-        "bytes": 11875
+        "bytes": 13020
       }
     ],
     "board_asset": "rev3l/board.glb",
-    "preview": "cases/rev3l/preview-c3.png",
+    "preview": "cases/rev3l/row-preview-c3.png",
     "board_placement": {
       "verified": true,
-      "map": "Case x = PCB x, case y = 30 − PCB y. The PCB underside sits 3.65 mm above the floor datum. The two locating posts and three guide inlets register to the mounting holes and LED centres.",
+      "map": "Case x = PCB x, case y = 30 \u2212 PCB y. The PCB underside sits 3.65 mm above the floor datum. The two locating posts and three guide inlets register to the mounting holes and LED centres.",
       "matrix_mm": [
         [
           1.0,
@@ -461,27 +461,27 @@
     },
     "source_files": [
       "pcb/rev3l-placement/case/common-base.stl",
-      "pcb/rev3l-placement/case/closed-usb-lid-c3.stl",
-      "pcb/rev3l-placement/case/lightpipe-D4.stl",
-      "pcb/rev3l-placement/case/lightpipe-D5.stl",
-      "pcb/rev3l-placement/case/lightpipe-D6.stl"
+      "case/compact-indicator-row/3L/lid-c3.stl",
+      "case/compact-indicator-row/3L/D4-WIFI.stl",
+      "case/compact-indicator-row/3L/D5-AUX.stl",
+      "case/compact-indicator-row/3L/D6-BUS.stl"
     ],
-    "status_note": "The shared base uses the C3 lid, integral printed BOOT/RESET springs and three straight LED guides. The 11 mm installed module stack is a modeling assumption. Check the closure, button travel and RF performance on a printed sample.",
+    "status_note": "Frosted clear lid, smoke-black base and undyed clear guides. The 9.4 mm row reads WIFI (green), AUX (red, user controlled), and BUS (yellow, GEA connected). The CAD preview illustrates lit indicators and dark-filled lettering. Physical fit, brightness, light bleed and RF performance still need a first print.",
     "compact_revision": "rev3l",
     "module_variant": "c3",
     "source_sha256": {
       "common-base.stl": "508a1fd58417ae4d1ce92f2f3e28a403666ed129af90977d7323124cf87ad285",
-      "closed-usb-lid-c3.stl": "9be97975387fdf347810bdd75fbdef26f87f8552a1fc8c3d885f2bca4117c156",
-      "lightpipe-D4.stl": "e504e348ae4f657a87f68897eb20ba6b1e13e13ebc76c4b30821d846e00ed9de",
-      "lightpipe-D5.stl": "800613aa5ad6da91e9ff3f68eaf0e70e1590034c399b8be270f9c5e97225551d",
-      "lightpipe-D6.stl": "5563f8e070539dddc0315cd9883c3188f3e1bbbe35c10989dbbd5751d7a6fe4f"
+      "lid-c3.stl": "04302c9bd262ae701a4d6b6344bc062cbb781389c0a5d7ee6a88882c79a26ce0",
+      "D4-WIFI.stl": "74b4e66054f3fc2a7b64988d8d82d4fc23616684b887c59dab9a9936f76f0ec9",
+      "D5-AUX.stl": "615c1170a6ee4244c59c02a89078996e5c701371130007096b378c60f9912d2a",
+      "D6-BUS.stl": "a2ea7f9f6b6c0b8c41abcf62ce1d395dd5ce8ff5e003ecae560aced4801f2e59"
     },
     "open_base_preview": "cases/rev3l/open-base.png",
     "base_version": "508a1fd58417"
   },
   {
     "id": "rev3l-c6",
-    "label": "Rev 3L · C6 enclosure",
+    "label": "Rev 3L \u00b7 C6 enclosure",
     "revisions": [
       "rev3l"
     ],
@@ -496,42 +496,42 @@
       },
       {
         "name": "C6 lid with integral printed buttons",
-        "file": "cases/rev3l/closed-usb-lid-c6.glb",
+        "file": "cases/rev3l/row-lid-c6.glb",
         "role": "lid",
         "color_hint": "#dbddd7",
         "print": null,
-        "bytes": 268820
+        "bytes": 259680
       },
       {
-        "name": "D4 light guide",
-        "file": "cases/rev3l/lightpipe-D4.glb",
+        "name": "D4 \u00b7 WIFI clear guide",
+        "file": "cases/rev3l/row-D4-WIFI.glb",
         "role": "guide",
         "color_hint": "#a4d8d2",
         "print": null,
-        "bytes": 11874
+        "bytes": 13020
       },
       {
-        "name": "D5 light guide",
-        "file": "cases/rev3l/lightpipe-D5.glb",
+        "name": "D5 \u00b7 AUX clear guide",
+        "file": "cases/rev3l/row-D5-AUX.glb",
         "role": "guide",
         "color_hint": "#a4d8d2",
         "print": null,
-        "bytes": 11874
+        "bytes": 13020
       },
       {
-        "name": "D6 light guide",
-        "file": "cases/rev3l/lightpipe-D6.glb",
+        "name": "D6 \u00b7 BUS clear guide",
+        "file": "cases/rev3l/row-D6-BUS.glb",
         "role": "guide",
         "color_hint": "#a4d8d2",
         "print": null,
-        "bytes": 11875
+        "bytes": 13020
       }
     ],
     "board_asset": "cases/rev3l/board-c6.glb",
-    "preview": "cases/rev3l/preview-c6.png",
+    "preview": "cases/rev3l/row-preview-c6.png",
     "board_placement": {
       "verified": true,
-      "map": "Case x = PCB x, case y = 30 − PCB y. The PCB underside sits 3.65 mm above the floor datum. The two locating posts and three guide inlets register to the mounting holes and LED centres.",
+      "map": "Case x = PCB x, case y = 30 \u2212 PCB y. The PCB underside sits 3.65 mm above the floor datum. The two locating posts and three guide inlets register to the mounting holes and LED centres.",
       "matrix_mm": [
         [
           1.0,
@@ -621,27 +621,27 @@
     },
     "source_files": [
       "pcb/rev3l-placement/case/common-base.stl",
-      "pcb/rev3l-placement/case/closed-usb-lid-c6.stl",
-      "pcb/rev3l-placement/case/lightpipe-D4.stl",
-      "pcb/rev3l-placement/case/lightpipe-D5.stl",
-      "pcb/rev3l-placement/case/lightpipe-D6.stl"
+      "case/compact-indicator-row/3L/lid-c6.stl",
+      "case/compact-indicator-row/3L/D4-WIFI.stl",
+      "case/compact-indicator-row/3L/D5-AUX.stl",
+      "case/compact-indicator-row/3L/D6-BUS.stl"
     ],
-    "status_note": "The shared base uses the C6 lid, integral printed BOOT/RESET springs and three straight LED guides. The 11 mm installed module stack is a modeling assumption. Check the closure, button travel and RF performance on a printed sample.",
+    "status_note": "Frosted clear lid, smoke-black base and undyed clear guides. The 9.4 mm row reads WIFI (green), AUX (red, user controlled), and BUS (yellow, GEA connected). The CAD preview illustrates lit indicators and dark-filled lettering. Physical fit, brightness, light bleed and RF performance still need a first print.",
     "compact_revision": "rev3l",
     "module_variant": "c6",
     "source_sha256": {
       "common-base.stl": "508a1fd58417ae4d1ce92f2f3e28a403666ed129af90977d7323124cf87ad285",
-      "closed-usb-lid-c6.stl": "d2bf6e66d8b879c34e5a86eea44ed100a13c874da891dcac2ea447ad8886620a",
-      "lightpipe-D4.stl": "e504e348ae4f657a87f68897eb20ba6b1e13e13ebc76c4b30821d846e00ed9de",
-      "lightpipe-D5.stl": "800613aa5ad6da91e9ff3f68eaf0e70e1590034c399b8be270f9c5e97225551d",
-      "lightpipe-D6.stl": "5563f8e070539dddc0315cd9883c3188f3e1bbbe35c10989dbbd5751d7a6fe4f"
+      "lid-c6.stl": "bba99866ab27415067915ea483f9dc9cb0c7cc592b445d9ff291cf51ef9fb65e",
+      "D4-WIFI.stl": "74b4e66054f3fc2a7b64988d8d82d4fc23616684b887c59dab9a9936f76f0ec9",
+      "D5-AUX.stl": "615c1170a6ee4244c59c02a89078996e5c701371130007096b378c60f9912d2a",
+      "D6-BUS.stl": "a2ea7f9f6b6c0b8c41abcf62ce1d395dd5ce8ff5e003ecae560aced4801f2e59"
     },
     "open_base_preview": "cases/rev3l/open-base.png",
     "base_version": "508a1fd58417"
   },
   {
     "id": "rev3m-c3",
-    "label": "Rev 3M · C3 enclosure",
+    "label": "Rev 3M \u00b7 C3 enclosure",
     "revisions": [
       "rev3m"
     ],
@@ -656,42 +656,42 @@
       },
       {
         "name": "C3 lid with integral printed buttons",
-        "file": "cases/rev3m/closed-usb-lid-c3.glb",
+        "file": "cases/rev3m/row-lid-c3.glb",
         "role": "lid",
         "color_hint": "#dbddd7",
         "print": null,
-        "bytes": 270262
+        "bytes": 261148
       },
       {
-        "name": "D4 light guide",
-        "file": "cases/rev3m/lightpipe-D4.glb",
+        "name": "D4 \u00b7 WIFI clear guide",
+        "file": "cases/rev3m/row-D4-WIFI.glb",
         "role": "guide",
         "color_hint": "#a4d8d2",
         "print": null,
-        "bytes": 11874
+        "bytes": 13020
       },
       {
-        "name": "D5 light guide",
-        "file": "cases/rev3m/lightpipe-D5.glb",
+        "name": "D5 \u00b7 AUX clear guide",
+        "file": "cases/rev3m/row-D5-AUX.glb",
         "role": "guide",
         "color_hint": "#a4d8d2",
         "print": null,
-        "bytes": 11873
+        "bytes": 13016
       },
       {
-        "name": "D6 light guide",
-        "file": "cases/rev3m/lightpipe-D6.glb",
+        "name": "D6 \u00b7 BUS clear guide",
+        "file": "cases/rev3m/row-D6-BUS.glb",
         "role": "guide",
         "color_hint": "#a4d8d2",
         "print": null,
-        "bytes": 11873
+        "bytes": 13020
       }
     ],
     "board_asset": "rev3m/board.glb",
-    "preview": "cases/rev3m/preview-c3.png",
+    "preview": "cases/rev3m/row-preview-c3.png",
     "board_placement": {
       "verified": true,
-      "map": "Case x = PCB x, case y = 27.432 − PCB y. The PCB underside sits 3.65 mm above the floor datum. The two locating posts and three guide inlets register to the mounting holes and LED centres.",
+      "map": "Case x = PCB x, case y = 27.432 \u2212 PCB y. The PCB underside sits 3.65 mm above the floor datum. The two locating posts and three guide inlets register to the mounting holes and LED centres.",
       "matrix_mm": [
         [
           1.0,
@@ -781,27 +781,27 @@
     },
     "source_files": [
       "pcb/rev3m/case/common-base.stl",
-      "pcb/rev3m/case/closed-usb-lid-c3.stl",
-      "pcb/rev3m/case/lightpipe-D4.stl",
-      "pcb/rev3m/case/lightpipe-D5.stl",
-      "pcb/rev3m/case/lightpipe-D6.stl"
+      "case/compact-indicator-row/3M/lid-c3.stl",
+      "case/compact-indicator-row/3M/D4-WIFI.stl",
+      "case/compact-indicator-row/3M/D5-AUX.stl",
+      "case/compact-indicator-row/3M/D6-BUS.stl"
     ],
-    "status_note": "The shared base uses the C3 lid, integral printed BOOT/RESET springs and three straight LED guides. The 11 mm installed module stack is a modeling assumption. Check the closure, button travel and RF performance on a printed sample.",
+    "status_note": "Frosted clear lid, smoke-black base and undyed clear guides. The 9.4 mm row reads WIFI (green), AUX (red, user controlled), and BUS (yellow, GEA connected). The CAD preview illustrates lit indicators and dark-filled lettering. Physical fit, brightness, light bleed and RF performance still need a first print.",
     "compact_revision": "rev3m",
     "module_variant": "c3",
     "source_sha256": {
       "common-base.stl": "feef96a3a26570bf7d94fc0de728fd51dc7c1a7f9b471718f319e34a8ad6fdb9",
-      "closed-usb-lid-c3.stl": "54fb845f970653e9dcf1e780d34a58db951ecbca74e7f4484ed73952e5b014fd",
-      "lightpipe-D4.stl": "2e9fffba62adc4532b72934c3c70e6b89e7d554e1f0beada99de110780cdf1e4",
-      "lightpipe-D5.stl": "145e95e3215032c949157ec73e2ea0e362903f88ad88e9e7a9e274a33e5714be",
-      "lightpipe-D6.stl": "56ae267fa8aec349fd5333076ec91fe03b3ebfbf15cb96d84c7da8a655393f09"
+      "lid-c3.stl": "c9af7fb7d6476de41659c76db024e5b2fd96166e61df118c5ecfbec7aeebad7d",
+      "D4-WIFI.stl": "a7de99f4d6a8d2f8157437e6aa8dd31474a67824ac9cc1098be02eb44865d045",
+      "D5-AUX.stl": "13596a8b3ee8ec5354afec1816b36cb86dfa918873d300a5ac9324c84fa094eb",
+      "D6-BUS.stl": "82263b08f249eb36e988088530f80021f993aa44fd432d95c814b0f2e751d921"
     },
     "open_base_preview": "cases/rev3m/open-base.png",
     "base_version": "feef96a3a265"
   },
   {
     "id": "rev3m-c6",
-    "label": "Rev 3M · C6 enclosure",
+    "label": "Rev 3M \u00b7 C6 enclosure",
     "revisions": [
       "rev3m"
     ],
@@ -816,42 +816,42 @@
       },
       {
         "name": "C6 lid with integral printed buttons",
-        "file": "cases/rev3m/closed-usb-lid-c6.glb",
+        "file": "cases/rev3m/row-lid-c6.glb",
         "role": "lid",
         "color_hint": "#dbddd7",
         "print": null,
-        "bytes": 269878
+        "bytes": 261100
       },
       {
-        "name": "D4 light guide",
-        "file": "cases/rev3m/lightpipe-D4.glb",
+        "name": "D4 \u00b7 WIFI clear guide",
+        "file": "cases/rev3m/row-D4-WIFI.glb",
         "role": "guide",
         "color_hint": "#a4d8d2",
         "print": null,
-        "bytes": 11874
+        "bytes": 13020
       },
       {
-        "name": "D5 light guide",
-        "file": "cases/rev3m/lightpipe-D5.glb",
+        "name": "D5 \u00b7 AUX clear guide",
+        "file": "cases/rev3m/row-D5-AUX.glb",
         "role": "guide",
         "color_hint": "#a4d8d2",
         "print": null,
-        "bytes": 11873
+        "bytes": 13016
       },
       {
-        "name": "D6 light guide",
-        "file": "cases/rev3m/lightpipe-D6.glb",
+        "name": "D6 \u00b7 BUS clear guide",
+        "file": "cases/rev3m/row-D6-BUS.glb",
         "role": "guide",
         "color_hint": "#a4d8d2",
         "print": null,
-        "bytes": 11873
+        "bytes": 13020
       }
     ],
     "board_asset": "cases/rev3m/board-c6.glb",
-    "preview": "cases/rev3m/preview-c6.png",
+    "preview": "cases/rev3m/row-preview-c6.png",
     "board_placement": {
       "verified": true,
-      "map": "Case x = PCB x, case y = 27.432 − PCB y. The PCB underside sits 3.65 mm above the floor datum. The two locating posts and three guide inlets register to the mounting holes and LED centres.",
+      "map": "Case x = PCB x, case y = 27.432 \u2212 PCB y. The PCB underside sits 3.65 mm above the floor datum. The two locating posts and three guide inlets register to the mounting holes and LED centres.",
       "matrix_mm": [
         [
           1.0,
@@ -941,20 +941,20 @@
     },
     "source_files": [
       "pcb/rev3m/case/common-base.stl",
-      "pcb/rev3m/case/closed-usb-lid-c6.stl",
-      "pcb/rev3m/case/lightpipe-D4.stl",
-      "pcb/rev3m/case/lightpipe-D5.stl",
-      "pcb/rev3m/case/lightpipe-D6.stl"
+      "case/compact-indicator-row/3M/lid-c6.stl",
+      "case/compact-indicator-row/3M/D4-WIFI.stl",
+      "case/compact-indicator-row/3M/D5-AUX.stl",
+      "case/compact-indicator-row/3M/D6-BUS.stl"
     ],
-    "status_note": "The shared base uses the C6 lid, integral printed BOOT/RESET springs and three straight LED guides. The 11 mm installed module stack is a modeling assumption. Check the closure, button travel and RF performance on a printed sample.",
+    "status_note": "Frosted clear lid, smoke-black base and undyed clear guides. The 9.4 mm row reads WIFI (green), AUX (red, user controlled), and BUS (yellow, GEA connected). The CAD preview illustrates lit indicators and dark-filled lettering. Physical fit, brightness, light bleed and RF performance still need a first print.",
     "compact_revision": "rev3m",
     "module_variant": "c6",
     "source_sha256": {
       "common-base.stl": "feef96a3a26570bf7d94fc0de728fd51dc7c1a7f9b471718f319e34a8ad6fdb9",
-      "closed-usb-lid-c6.stl": "098175fb126c82ae3366dfc4741e204d7b8dd218c2d62f7c6e3a4ab8116b3856",
-      "lightpipe-D4.stl": "2e9fffba62adc4532b72934c3c70e6b89e7d554e1f0beada99de110780cdf1e4",
-      "lightpipe-D5.stl": "145e95e3215032c949157ec73e2ea0e362903f88ad88e9e7a9e274a33e5714be",
-      "lightpipe-D6.stl": "56ae267fa8aec349fd5333076ec91fe03b3ebfbf15cb96d84c7da8a655393f09"
+      "lid-c6.stl": "dcc21876b13e1f5ad13d119beee9febe7b3c99e8684b74628598f0d3f3d58d84",
+      "D4-WIFI.stl": "a7de99f4d6a8d2f8157437e6aa8dd31474a67824ac9cc1098be02eb44865d045",
+      "D5-AUX.stl": "13596a8b3ee8ec5354afec1816b36cb86dfa918873d300a5ac9324c84fa094eb",
+      "D6-BUS.stl": "82263b08f249eb36e988088530f80021f993aa44fd432d95c814b0f2e751d921"
     },
     "open_base_preview": "cases/rev3m/open-base.png",
     "base_version": "feef96a3a265"

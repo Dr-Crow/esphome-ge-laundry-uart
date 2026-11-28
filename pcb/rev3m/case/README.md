@@ -1,5 +1,7 @@
 # Rev 3M printed enclosure
 
+[Clear lid and smoke-black base with a labeled indicator row](../../../case/compact-indicator-row/3M) · [Print and finish notes](../../../case/compact-indicator-row/README.md). Use the indexed guides with the matching row lid. The common base fits both lid styles.
+
 The PCB measures 59.944 × 27.432 × 1.6 mm. Its enclosure measures 67.144 × 35.432 × 31.9 mm when closed, plus 0.02 mm at the light-guide tips. Use the common base, the lid marked for the module, and the three clear printed guides. Both lids have integral printed BOOT/RESET buttons, springs and friction closure. The closed lid covers USB. Unplug the appliance cable before opening it to connect USB.
 
 [Editable generator](generate.py) · [Common base](common-base.step) · [C3 lid](closed-usb-lid-c3.step) · [C6 lid](closed-usb-lid-c6.step) · [Solid-model checks](case-checks.json)

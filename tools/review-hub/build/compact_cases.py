@@ -62,7 +62,7 @@ def build(cfg, data, exporter):
         params = record['params']
         if params['pcb_mm'] != facts['pcb_mm'] or params['enclosure_exterior_mm'] != facts['assembled_outer_mm']:
             raise ValueError(f'{rev}: recorded dimensions differ from native case checks')
-        shutil.copyfile(here / 'compact-previews' / (record['id'] + '.png'), data / record['preview'])
+        shutil.copyfile((repo / record['source_files'][1]).with_name('preview-' + record['module_variant'] + '.png'), data / record['preview'])
         pcb = repo / exporter.REVS[rev]['pcb']
         width, height, _ = facts['pcb_mm']
         origin = [width / 2, height / 2]

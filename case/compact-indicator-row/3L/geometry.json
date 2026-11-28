@@ -1,0 +1,61 @@
+{
+  "pitch_mm": 9.4,
+  "indicators": {
+    "WIFI": {
+      "ref": "D4",
+      "pickup_xy_mm": [
+        50.176199,
+        6.549078
+      ],
+      "window_xy_mm": [
+        41.370000000000005,
+        7.35
+      ]
+    },
+    "AUX": {
+      "ref": "D5",
+      "pickup_xy_mm": [
+        53.020803,
+        7.174744
+      ],
+      "window_xy_mm": [
+        50.77,
+        7.35
+      ]
+    },
+    "BUS": {
+      "ref": "D6",
+      "pickup_xy_mm": [
+        57.164219,
+        7.588558
+      ],
+      "window_xy_mm": [
+        60.17,
+        7.35
+      ]
+    }
+  },
+  "lids": {
+    "c3": {
+      "guide_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closure_interference_mm3": 0.355
+    },
+    "c6": {
+      "guide_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closure_interference_mm3": 0.355
+    }
+  },
+  "pair_min_gap_mm": 1.1416,
+  "base_min_guide_gap_mm": 3.7905,
+  "module_envelope_min_guide_gap_mm": 1.4821,
+  "c3_fpc_min_guide_gap_mm": 7.1,
+  "c3_coax_min_guide_gap_mm": 6.4519
+}

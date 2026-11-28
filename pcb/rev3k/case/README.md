@@ -1,5 +1,7 @@
 # Rev 3K printed enclosure
 
+[Clear lid and smoke-black base with a labeled indicator row](../../../case/compact-indicator-row/3K) · [Print and finish notes](../../../case/compact-indicator-row/README.md). Use the indexed guides with the matching row lid. The common base fits both lid styles.
+
 Common friction-fit base with closed USB wall, chip-specific BOOT/RESET twin-leaf printed buttons, stops and three separate light pipes. Use the C3 lid for the C3 and the C6 lid for the C6. The PCB is **70 × 32 × 1.6 mm**. The nominal assembled case is **77.2 × 40.0 × 31.9 mm**, excluding the appliance cable. STEP and STL use millimetres and the assembled coordinate frame. The board underside is at z = 3.65 mm. Orient the parts in the slicer before test printing. Print the light pipes in translucent material. The roof retains their collar when inserted from the inside, subject to the dry-fit check.
 
 The C3 antenna reservation places a 40 × 20 × 1.8 mm FPC upright in two edge supports. Its lead has a 2 mm diameter modeled corridor from the published module U.FL position, with a 5 mm planar bend and 31.1 mm centerline run. Confirm the supplied antenna feed location, available lead length, bend at the mated U.FL and strain relief on a real assembly. The C6 onboard ceramic antenna is checked against the separate lid using the module-derived package envelope. The native PCB retains the module's copper keepout. Radio performance requires a real appliance installation.
