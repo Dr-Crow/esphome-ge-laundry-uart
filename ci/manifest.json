@@ -763,7 +763,7 @@
       },
       "cpl_centroid_policy": {
         "evidence": "pcb/rev3k/manufacturing/placement-origin-review.json",
-        "sha256": "77033e1fa4020a72263f28de81f2e1bf05d0e010eac667d083942f7721e3e28a",
+        "sha256": "0f1756ed1a7dac09f9a669e159786da2cfb9df88a24537bff9ab38bd6b019c97",
         "required_references": [
           "J1",
           "J5",
@@ -817,7 +817,7 @@
       },
       "cpl_centroid_policy": {
         "evidence": "pcb/rev3k-two-local/manufacturing/placement-origin-review.json",
-        "sha256": "40560fbcfa539a20f6b8f288c863f48e1a0fae61bcd1d204208b3db97b2059b1",
+        "sha256": "64421cb2d9078d2e30f7bdbeb24fbb4ab71fc44bab05605653faa6811191342c",
         "required_references": [
           "J1",
           "J5",
@@ -871,7 +871,7 @@
       },
       "cpl_centroid_policy": {
         "evidence": "pcb/rev3l-placement/manufacturing/placement-origin-review.json",
-        "sha256": "a159e1ba3c93e1ae44b9d2ad621e30c2587ad9c50b0b999b3fab897f13e61ecb",
+        "sha256": "9ed6d3c8682a32f27d4a2b540d4cc65b67fa6f28c56d00bba25ac11eac264d53",
         "required_references": [
           "J1",
           "J5",
@@ -925,7 +925,7 @@
       },
       "cpl_centroid_policy": {
         "evidence": "pcb/rev3l-efuse-eco/manufacturing/placement-origin-review.json",
-        "sha256": "b5a26f8b6fb939ffb8aca28a01dc47c77748279e5e12e76744752e1658db9a0e",
+        "sha256": "b33034edf1d57e75a94f28458bbfc13bdb8ed5ea7e303ec839e8a466d8d3a62b",
         "required_references": [
           "J1",
           "J5",
@@ -979,7 +979,7 @@
       },
       "cpl_centroid_policy": {
         "evidence": "pcb/rev3m/manufacturing/placement-origin-review.json",
-        "sha256": "e95a5bd20b07e2baaecbd22b994e469ed1d60c18eb9ef8502e044d800ad8ee7a",
+        "sha256": "a62916291b6fc01353be7a50fe8d3c8389c801d4cdf4c0ac273850be53a85f20",
         "required_references": [
           "J1",
           "J5",

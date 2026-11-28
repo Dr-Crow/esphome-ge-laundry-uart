@@ -45,6 +45,15 @@ def placement_rows(comps, pos, review):
             datum = datums[ref]
             if datum["footprint"] != footprint or side != "top":
                 raise ValueError(f"{ref}: footprint or side differs from the reviewed datum")
+            if datum.get("datum_type") == "pad_bbox_center":
+                # Straight pin rows (sockets, headers): the body centre is the pad-pattern centre.
+                anchor, turn = datum["native_anchor_xy_mm"], datum["rotation_degrees"]
+                if max(abs(x - anchor[0]), abs(y - anchor[1])) > 1e-5 or abs((rotation - turn + 180) % 360 - 180) > 1e-5:
+                    raise ValueError(f"{ref}: native anchor or rotation differs from the reviewed pad bounds")
+                x, y = datum["pad_bbox_center_xy_mm"]
+                rows.append({"Designator": ref, "MidX": f"{x:.6f}", "MidY": f"{y:.6f}",
+                             "Rotation": f"{rotation:.6f}", "Layer": side.capitalize()})
+                continue
             dx, dy = datum["local_body_center_xy_mm"]
             angle = math.radians(rotation)
             datum.update(native_anchor_xy_mm=[x, y], rotation_degrees=rotation, side=side)

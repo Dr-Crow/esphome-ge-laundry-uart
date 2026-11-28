@@ -27,7 +27,7 @@
       }
     },
     "J5": {
-      "datum_type": "manufacturer_nominal_body_bbox_center",
+      "datum_type": "pad_bbox_center",
       "footprint": "GEA_Rev3C:Socket_1x07_P2.54mm_HCTL_PM254",
       "native_anchor_xy_mm": [
         56.17065,
@@ -35,18 +35,20 @@
       ],
       "rotation_degrees": 0.0,
       "side": "top",
-      "local_body_center_xy_mm": [
-        -7.62,
-        0
+      "native_pad_bbox_xy_mm": [
+        40.03065,
+        -2.847498,
+        57.07065,
+        -1.047498
       ],
-      "body_center_xy_mm": [
+      "pad_bbox_center_xy_mm": [
         48.55065,
         -1.947498
       ],
-      "basis": "HCTL PM254 1x07 socket. Pin 1 to pin 7 span 15.24 mm along local -X. Checked against the HCTL body dimensions in evidence/component-body-edge.csv."
+      "basis": "HCTL PM254 1x07 socket. Pin 1 to pin 7 span 15.24 mm along local -X. Checked against the HCTL body dimensions in evidence/component-body-edge.csv. The body of this straight pin row is centred on its pad pattern, so the pad-bounds centre is the placement point (equal to the reviewed body centre within 0.001 mm)."
     },
     "J6": {
-      "datum_type": "manufacturer_nominal_body_bbox_center",
+      "datum_type": "pad_bbox_center",
       "footprint": "GEA_Rev3C:Socket_1x07_P2.54mm_HCTL_PM254",
       "native_anchor_xy_mm": [
         40.93065,
@@ -54,15 +56,17 @@
       ],
       "rotation_degrees": 180.0,
       "side": "top",
-      "local_body_center_xy_mm": [
-        -7.62,
-        0
+      "native_pad_bbox_xy_mm": [
+        40.03065,
+        -18.087498,
+        57.07065,
+        -16.287498
       ],
-      "body_center_xy_mm": [
+      "pad_bbox_center_xy_mm": [
         48.55065,
         -17.187498
       ],
-      "basis": "HCTL PM254 1x07 socket. Pin 1 to pin 7 span 15.24 mm along local -X. Checked against the HCTL body dimensions in evidence/component-body-edge.csv."
+      "basis": "HCTL PM254 1x07 socket. Pin 1 to pin 7 span 15.24 mm along local -X. Checked against the HCTL body dimensions in evidence/component-body-edge.csv. The body of this straight pin row is centred on its pad pattern, so the pad-bounds centre is the placement point (equal to the reviewed body centre within 0.001 mm)."
     }
   },
   "status": "Study only. Local connector offsets are measured in footprint coordinates (X-right, Y-down). Native anchors and rotated body centers are snapshots in CPL coordinates (X-right, Y-up). Supplier overlay and handling review remain open.",
