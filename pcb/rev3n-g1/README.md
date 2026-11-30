@@ -4,6 +4,10 @@
 
 [Download the complete engineering review](Rev3N-G1-engineering-review.zip) · [Native KiCad project](design/GEA-Adapter-Rev3N-G1.kicad_pro) · [Manufacturing inputs](manufacturing/) · [Private Board Atlas](https://ge-appliance-board-atlas.foamy-betta-0093.chatgpt.site/ground-return/)
 
+## Five-board quote
+
+JLCPCB quoted **$77.74 USD** before shipping and tax for five assembled 3N-G1 carriers with 0.5 oz inner copper. The corrected JLC preview includes every fitted part, the outward-facing J1 jack and vertical J7 header. The comparable 3L-C2 quote was also $77.74. Use the vendor-specific placement file in the quote bundle for JLC review. The engineering ZIP preserves the native body-centered placement file. [Quote and exact inputs](manufacturing/JLCPCB-QUOTE.md) · [Download the JLC quote bundle](manufacturing/Rev3N-G1-JLC-quote-files.zip)
+
 ## What the copper change buys
 
 | Modeled at 0.60 A | Rev 3L-C2 | Original 3N | 3N-G1 |

@@ -1,0 +1,132 @@
+{
+  "J1": [
+    {
+      "pin": "8",
+      "x": 16.51,
+      "y": -15.7467,
+      "CAM_x": 16.51,
+      "CAM_y": -15.747,
+      "diam_mm": 0.9,
+      "nominal_difference_mm": 0.0003
+    },
+    {
+      "pin": "7",
+      "x": 13.97,
+      "y": -14.4767,
+      "CAM_x": 13.97,
+      "CAM_y": -14.477,
+      "diam_mm": 0.9,
+      "nominal_difference_mm": 0.0003
+    },
+    {
+      "pin": "6",
+      "x": 16.51,
+      "y": -13.2067,
+      "CAM_x": 16.51,
+      "CAM_y": -13.207,
+      "diam_mm": 0.9,
+      "nominal_difference_mm": 0.0003
+    },
+    {
+      "pin": "5",
+      "x": 13.97,
+      "y": -11.9367,
+      "CAM_x": 13.97,
+      "CAM_y": -11.937,
+      "diam_mm": 0.9,
+      "nominal_difference_mm": 0.0003
+    },
+    {
+      "pin": "4",
+      "x": 16.51,
+      "y": -10.6667,
+      "CAM_x": 16.51,
+      "CAM_y": -10.667,
+      "diam_mm": 0.9,
+      "nominal_difference_mm": 0.0003
+    },
+    {
+      "pin": "3",
+      "x": 13.97,
+      "y": -9.3967,
+      "CAM_x": 13.97,
+      "CAM_y": -9.397,
+      "diam_mm": 0.9,
+      "nominal_difference_mm": 0.0003
+    },
+    {
+      "pin": "2",
+      "x": 16.51,
+      "y": -8.1267,
+      "CAM_x": 16.51,
+      "CAM_y": -8.127,
+      "diam_mm": 0.9,
+      "nominal_difference_mm": 0.0003
+    },
+    {
+      "pin": "1",
+      "x": 13.97,
+      "y": -6.8567,
+      "CAM_x": 13.97,
+      "CAM_y": -6.857,
+      "diam_mm": 0.9,
+      "nominal_difference_mm": 0.0003
+    },
+    {
+      "pin": "peg",
+      "x": 7.62,
+      "y": -17.0167,
+      "CAM_x": 7.62,
+      "CAM_y": -17.017,
+      "diam_mm": 3.2,
+      "nominal_difference_mm": 0.0003
+    },
+    {
+      "pin": "peg",
+      "x": 7.62,
+      "y": -5.5867,
+      "CAM_x": 7.62,
+      "CAM_y": -5.587,
+      "diam_mm": 3.2,
+      "nominal_difference_mm": 0.0003
+    }
+  ],
+  "J7": [
+    {
+      "pin": "1",
+      "x": 35.375,
+      "y": -21.585,
+      "CAM_x": 35.375,
+      "CAM_y": -21.585,
+      "diam_mm": 1.0,
+      "nominal_difference_mm": 0.0
+    },
+    {
+      "pin": "2",
+      "x": 35.375,
+      "y": -19.045,
+      "CAM_x": 35.375,
+      "CAM_y": -19.045,
+      "diam_mm": 1.0,
+      "nominal_difference_mm": 0.0
+    },
+    {
+      "pin": "3",
+      "x": 35.375,
+      "y": -16.505,
+      "CAM_x": 35.375,
+      "CAM_y": -16.505,
+      "diam_mm": 1.0,
+      "nominal_difference_mm": 0.0
+    },
+    {
+      "pin": "4",
+      "x": 35.375,
+      "y": -13.965,
+      "CAM_x": 35.375,
+      "CAM_y": -13.965,
+      "diam_mm": 1.0,
+      "nominal_difference_mm": 0.0
+    }
+  ]
+}
