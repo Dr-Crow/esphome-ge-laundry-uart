@@ -1,0 +1,114 @@
+{
+  "native_net_pin_memberships_equal_to_3K_C2": 232,
+  "unchanged_3L_footprint_positions_and_orientations": 96,
+  "relocated_from_original_3L": [
+    "R18",
+    "R33"
+  ],
+  "added_to_3L": [
+    "C31",
+    "C32"
+  ],
+  "keepouts_identical_to_3L": [
+    [
+      "C6 ceramic antenna body - engineering clearance, RF unqualified",
+      "00000000_00000000_00000000_00000055",
+      [
+        [
+          42.71665,
+          10.1
+        ],
+        [
+          46.61665,
+          10.1
+        ],
+        [
+          46.61665,
+          17.5
+        ],
+        [
+          42.71665,
+          17.5
+        ]
+      ]
+    ],
+    [
+      "J6.6 outer pour relief",
+      "00000000_00000000_00000000_00000001",
+      [
+        [
+          57.28665,
+          17.4375
+        ],
+        [
+          60.08665,
+          17.4375
+        ],
+        [
+          60.08665,
+          20.2375
+        ],
+        [
+          57.28665,
+          20.2375
+        ]
+      ]
+    ]
+  ],
+  "bypass_paths": {
+    "C31": {
+      "efuse": "U9",
+      "out_land_to_positive_land_mm": 1.406,
+      "routed_top_out_branch_endpoints_mm": [
+        [
+          25.831449,
+          4.870403
+        ],
+        [
+          25.83,
+          6.05
+        ],
+        [
+          26.395,
+          6.615
+        ],
+        [
+          26.395,
+          7.57
+        ]
+      ],
+      "branch_centerline_mm": 2.934,
+      "series_layer_transitions": 0,
+      "last_track_endpoint_to_cap_center_mm": 0.0,
+      "capacitor_ground_route_mm": 1.344,
+      "capacitor_ground_via_to_efuse_ground_via_mm": 5.126
+    },
+    "C32": {
+      "efuse": "U10",
+      "out_land_to_positive_land_mm": 1.089,
+      "routed_top_out_branch_endpoints_mm": [
+        [
+          25.961802,
+          12.29028
+        ],
+        [
+          25.961802,
+          11.25
+        ],
+        [
+          25.225,
+          10.513198
+        ],
+        [
+          25.225,
+          9.9
+        ]
+      ],
+      "branch_centerline_mm": 2.695,
+      "series_layer_transitions": 0,
+      "last_track_endpoint_to_cap_center_mm": 0.139,
+      "capacitor_ground_route_mm": 1.41,
+      "capacitor_ground_via_to_efuse_ground_via_mm": 5.885
+    }
+  }
+}

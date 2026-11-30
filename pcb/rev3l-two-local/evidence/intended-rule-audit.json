@@ -1,0 +1,14 @@
+{
+  "intended": {
+    "+3V3": "Power",
+    "+5V": "Power",
+    "/ALT_PWR": "Power",
+    "/BUCK_5V": "Power",
+    "/BUCK_BST": "Switching",
+    "/BUCK_SW": "Switching",
+    "/D11_K": "Power",
+    "/V_INPUT": "Power",
+    "VDC": "Power"
+  },
+  "findings": []
+}

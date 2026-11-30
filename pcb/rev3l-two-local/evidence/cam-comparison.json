@@ -1,0 +1,106 @@
+{
+  "3K-C2": {
+    "objects": {
+      "top/copper": 1654,
+      "top/mask": 235,
+      "top/silk": 548,
+      "top/paste": 182,
+      "bottom/copper": 913,
+      "bottom/mask": 42,
+      "bottom/silk": 1787,
+      "bottom/paste": 0,
+      "inner_2/copper": 835,
+      "inner_1/copper": 358,
+      "mechanical/outline": 4
+    },
+    "plated": 226,
+    "nonplated": 4,
+    "outline": [
+      [
+        -0.025,
+        -32.025
+      ],
+      [
+        70.025,
+        0.025
+      ]
+    ]
+  },
+  "3L": {
+    "objects": {
+      "top/copper": 1634,
+      "top/mask": 231,
+      "top/silk": 544,
+      "top/paste": 178,
+      "bottom/copper": 962,
+      "bottom/mask": 42,
+      "bottom/silk": 1779,
+      "bottom/paste": 0,
+      "inner_2/copper": 840,
+      "inner_1/copper": 345,
+      "mechanical/outline": 4
+    },
+    "plated": 225,
+    "nonplated": 4,
+    "outline": [
+      [
+        -0.025,
+        -30.025
+      ],
+      [
+        65.025,
+        0.025
+      ]
+    ]
+  },
+  "3L-C2": {
+    "objects": {
+      "top/copper": 1640,
+      "top/mask": 235,
+      "top/silk": 548,
+      "top/paste": 182,
+      "bottom/copper": 956,
+      "bottom/mask": 42,
+      "bottom/silk": 1763,
+      "bottom/paste": 0,
+      "inner_1/copper": 368,
+      "inner_2/copper": 841,
+      "mechanical/outline": 4
+    },
+    "plated": 233,
+    "nonplated": 4,
+    "outline": [
+      [
+        -0.025,
+        -30.025
+      ],
+      [
+        65.025,
+        0.025
+      ]
+    ]
+  },
+  "comparisons": {
+    "3L_outline_vector_and_nonplated_drills_identical": true,
+    "probe_mask_and_copper_flash": {
+      "TP1": "top",
+      "TP10": "top",
+      "TP11": "top",
+      "TP12": "top",
+      "TP13": "top",
+      "TP14": "bottom",
+      "TP15": "top",
+      "TP16": "top",
+      "TP17": "top",
+      "TP18": "bottom",
+      "TP2": "top",
+      "TP3": "top",
+      "TP4": "top",
+      "TP5": "top",
+      "TP6": "top",
+      "TP7": "top",
+      "TP8": "top",
+      "TP9": "top"
+    }
+  }
+}

@@ -986,6 +986,60 @@
           "J6"
         ]
       }
+    },
+    "rev3l-two-local": {
+      "source": "pcb/rev3l-two-local/design/GEA-Adapter-Rev3L-C2",
+      "bom": "pcb/rev3l-two-local/manufacturing/BOM-3L-C2-review.csv",
+      "cpl": "pcb/rev3l-two-local/manufacturing/CPL-3L-C2-review.csv",
+      "archive": "pcb/rev3l-two-local/manufacturing/CAM-3L-C2-review.zip",
+      "status": "3L-C2 compact prototype. 65 x 30 mm, exact 3K-C2 topology with two local output capacitors. Factory review and powered and physical validation pending.",
+      "design_rules": "pcb/rev3l-two-local/design/GEA-Adapter-Rev3L-C2.kicad_dru",
+      "library_tables": [
+        "pcb/rev3l-two-local/design/fp-lib-table",
+        "pcb/rev3l-two-local/design/sym-lib-table"
+      ],
+      "intended_netclasses": {
+        "+3V3": "Power",
+        "+5V": "Power",
+        "/ALT_PWR": "Power",
+        "/BUCK_5V": "Power",
+        "/BUCK_BST": "Switching",
+        "/BUCK_SW": "Switching",
+        "/D11_K": "Power",
+        "/V_INPUT": "Power",
+        "VDC": "Power"
+      },
+      "intended_clearance_mm": {
+        "Power": 0.25,
+        "Switching": 0.3
+      },
+      "fabrication_plot": {
+        "drillshape": 0
+      },
+      "readiness": {
+        "power": {
+          "state": "blocked",
+          "reason": "Input startup, eFuse handoff, weak-supply margin, module resets and USB backfeed require isolated bench measurements of this hardware. Inner copper and C9 are simulation-screened."
+        },
+        "source": {
+          "state": "blocked",
+          "reason": "Physical qualification of the final compact case, C3/C6 fit, probe access, antenna and factory assembly remains open."
+        },
+        "physical": {
+          "state": "blocked",
+          "reason": "Physical qualification of the final compact case, C3/C6 fit, probe access, antenna and factory assembly remains open."
+        }
+      },
+      "cpl_centroid_policy": {
+        "evidence": "pcb/rev3l-two-local/manufacturing/placement-origin-review.json",
+        "sha256": "a46bfaf128094dae7b83fa394ae3ff2a9e7e82c1093c36dda150adac2fcd9cdb",
+        "required_references": [
+          "J1",
+          "J5",
+          "J6",
+          "J7"
+        ]
+      }
     }
   },
   "firmware": [
