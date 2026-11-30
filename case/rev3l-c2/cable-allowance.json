@@ -1,0 +1,194 @@
+[
+  {
+    "chip": "c3",
+    "external_SMA": false,
+    "length_mm": 78,
+    "stack_mm": 10.35,
+    "extra_radial_installation_allowance_mm": 0.25,
+    "interference_mm3": {}
+  },
+  {
+    "chip": "c3",
+    "external_SMA": false,
+    "length_mm": 78,
+    "stack_mm": 11.65,
+    "extra_radial_installation_allowance_mm": 0.25,
+    "interference_mm3": {}
+  },
+  {
+    "chip": "c3",
+    "external_SMA": false,
+    "length_mm": 80,
+    "stack_mm": 10.35,
+    "extra_radial_installation_allowance_mm": 0.25,
+    "interference_mm3": {}
+  },
+  {
+    "chip": "c3",
+    "external_SMA": false,
+    "length_mm": 80,
+    "stack_mm": 11.65,
+    "extra_radial_installation_allowance_mm": 0.25,
+    "interference_mm3": {}
+  },
+  {
+    "chip": "c3",
+    "external_SMA": false,
+    "length_mm": 82,
+    "stack_mm": 10.35,
+    "extra_radial_installation_allowance_mm": 0.25,
+    "interference_mm3": {}
+  },
+  {
+    "chip": "c3",
+    "external_SMA": false,
+    "length_mm": 82,
+    "stack_mm": 11.65,
+    "extra_radial_installation_allowance_mm": 0.25,
+    "interference_mm3": {}
+  },
+  {
+    "chip": "c3",
+    "external_SMA": true,
+    "length_mm": 98,
+    "stack_mm": 10.35,
+    "extra_radial_installation_allowance_mm": 0.25,
+    "interference_mm3": {}
+  },
+  {
+    "chip": "c3",
+    "external_SMA": true,
+    "length_mm": 98,
+    "stack_mm": 11.65,
+    "extra_radial_installation_allowance_mm": 0.25,
+    "interference_mm3": {}
+  },
+  {
+    "chip": "c3",
+    "external_SMA": true,
+    "length_mm": 100,
+    "stack_mm": 10.35,
+    "extra_radial_installation_allowance_mm": 0.25,
+    "interference_mm3": {}
+  },
+  {
+    "chip": "c3",
+    "external_SMA": true,
+    "length_mm": 100,
+    "stack_mm": 11.65,
+    "extra_radial_installation_allowance_mm": 0.25,
+    "interference_mm3": {}
+  },
+  {
+    "chip": "c3",
+    "external_SMA": true,
+    "length_mm": 102,
+    "stack_mm": 10.35,
+    "extra_radial_installation_allowance_mm": 0.25,
+    "interference_mm3": {}
+  },
+  {
+    "chip": "c3",
+    "external_SMA": true,
+    "length_mm": 102,
+    "stack_mm": 11.65,
+    "extra_radial_installation_allowance_mm": 0.25,
+    "interference_mm3": {}
+  },
+  {
+    "chip": "c6",
+    "external_SMA": false,
+    "length_mm": 78,
+    "stack_mm": 10.35,
+    "extra_radial_installation_allowance_mm": 0.25,
+    "interference_mm3": {}
+  },
+  {
+    "chip": "c6",
+    "external_SMA": false,
+    "length_mm": 78,
+    "stack_mm": 11.65,
+    "extra_radial_installation_allowance_mm": 0.25,
+    "interference_mm3": {}
+  },
+  {
+    "chip": "c6",
+    "external_SMA": false,
+    "length_mm": 80,
+    "stack_mm": 10.35,
+    "extra_radial_installation_allowance_mm": 0.25,
+    "interference_mm3": {}
+  },
+  {
+    "chip": "c6",
+    "external_SMA": false,
+    "length_mm": 80,
+    "stack_mm": 11.65,
+    "extra_radial_installation_allowance_mm": 0.25,
+    "interference_mm3": {}
+  },
+  {
+    "chip": "c6",
+    "external_SMA": false,
+    "length_mm": 82,
+    "stack_mm": 10.35,
+    "extra_radial_installation_allowance_mm": 0.25,
+    "interference_mm3": {}
+  },
+  {
+    "chip": "c6",
+    "external_SMA": false,
+    "length_mm": 82,
+    "stack_mm": 11.65,
+    "extra_radial_installation_allowance_mm": 0.25,
+    "interference_mm3": {}
+  },
+  {
+    "chip": "c6",
+    "external_SMA": true,
+    "length_mm": 98,
+    "stack_mm": 10.35,
+    "extra_radial_installation_allowance_mm": 0.25,
+    "interference_mm3": {}
+  },
+  {
+    "chip": "c6",
+    "external_SMA": true,
+    "length_mm": 98,
+    "stack_mm": 11.65,
+    "extra_radial_installation_allowance_mm": 0.25,
+    "interference_mm3": {}
+  },
+  {
+    "chip": "c6",
+    "external_SMA": true,
+    "length_mm": 100,
+    "stack_mm": 10.35,
+    "extra_radial_installation_allowance_mm": 0.25,
+    "interference_mm3": {}
+  },
+  {
+    "chip": "c6",
+    "external_SMA": true,
+    "length_mm": 100,
+    "stack_mm": 11.65,
+    "extra_radial_installation_allowance_mm": 0.25,
+    "interference_mm3": {}
+  },
+  {
+    "chip": "c6",
+    "external_SMA": true,
+    "length_mm": 102,
+    "stack_mm": 10.35,
+    "extra_radial_installation_allowance_mm": 0.25,
+    "interference_mm3": {}
+  },
+  {
+    "chip": "c6",
+    "external_SMA": true,
+    "length_mm": 102,
+    "stack_mm": 11.65,
+    "extra_radial_installation_allowance_mm": 0.25,
+    "interference_mm3": {}
+  }
+]

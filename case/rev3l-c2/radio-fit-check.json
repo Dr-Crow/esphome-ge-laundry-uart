@@ -1,0 +1,82 @@
+{
+  "lid-c6-onboard": {
+    "common-base": {
+      "overlap_mm3": 0.0,
+      "clearance_mm": 21.107
+    },
+    "lid-c6-onboard": {
+      "overlap_mm3": 0.0,
+      "clearance_mm": 9.45
+    },
+    "0": {
+      "overlap_mm3": 0.0,
+      "clearance_mm": 5.1067
+    },
+    "1": {
+      "overlap_mm3": 0.0,
+      "clearance_mm": 7.6395
+    },
+    "2": {
+      "overlap_mm3": 0.0,
+      "clearance_mm": 13.0496
+    }
+  },
+  "lid-c6-fpc": {
+    "common-base": {
+      "overlap_mm3": 0.0,
+      "clearance_mm": 21.107
+    },
+    "lid-c6-fpc": {
+      "overlap_mm3": 0.0,
+      "clearance_mm": 9.45
+    },
+    "internal_coax": {
+      "overlap_mm3": 0.0,
+      "clearance_mm": 4.1725
+    },
+    "0": {
+      "overlap_mm3": 0.0,
+      "clearance_mm": 5.1067
+    },
+    "1": {
+      "overlap_mm3": 0.0,
+      "clearance_mm": 7.6395
+    },
+    "2": {
+      "overlap_mm3": 0.0,
+      "clearance_mm": 13.0496
+    }
+  },
+  "lid-c6-external": {
+    "base-external": {
+      "overlap_mm3": 0.0,
+      "clearance_mm": 21.107
+    },
+    "lid-c6-external": {
+      "overlap_mm3": 0.0,
+      "clearance_mm": 9.45
+    },
+    "external_coax": {
+      "overlap_mm3": 0.0,
+      "clearance_mm": 4.1973
+    },
+    "0": {
+      "overlap_mm3": 0.0,
+      "clearance_mm": 5.1067
+    },
+    "1": {
+      "overlap_mm3": 0.0,
+      "clearance_mm": 7.6395
+    },
+    "2": {
+      "overlap_mm3": 0.0,
+      "clearance_mm": 13.0496
+    }
+  },
+  "external_standard_SMA": {
+    "nut_tool_diam_mm": 14,
+    "tool_base_overlap_mm3": 0.0,
+    "tool_lid_overlap_mm3": 0.0,
+    "usable_when": "Appliance cable and antenna removed."
+  }
+}

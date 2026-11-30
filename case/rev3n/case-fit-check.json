@@ -1,0 +1,554 @@
+{
+  "board_sha256": "8e3b9a4e043446e6ad1a2b15b1e572fd0d9dcf400ecf4912eb25e60f47b80b73",
+  "parts": {
+    "lid-c6-fpc": {
+      "STEP_valid": true,
+      "solids": 1,
+      "STL_closed": true,
+      "STL_connected_shells": 1,
+      "triangles": 25506
+    },
+    "base-external": {
+      "STEP_valid": true,
+      "solids": 1,
+      "STL_closed": true,
+      "STL_connected_shells": 1,
+      "triangles": 6004
+    },
+    "common-base": {
+      "STEP_valid": true,
+      "solids": 1,
+      "STL_closed": true,
+      "STL_connected_shells": 1,
+      "triangles": 4012
+    },
+    "D6-BUS": {
+      "STEP_valid": true,
+      "solids": 1,
+      "STL_closed": true,
+      "STL_connected_shells": 1,
+      "triangles": 1026
+    },
+    "lid-c6-external": {
+      "STEP_valid": true,
+      "solids": 1,
+      "STL_closed": true,
+      "STL_connected_shells": 1,
+      "triangles": 32080
+    },
+    "D4-WIFI": {
+      "STEP_valid": true,
+      "solids": 1,
+      "STL_closed": true,
+      "STL_connected_shells": 1,
+      "triangles": 1026
+    },
+    "lid-c3-external": {
+      "STEP_valid": true,
+      "solids": 1,
+      "STL_closed": true,
+      "STL_connected_shells": 1,
+      "triangles": 31916
+    },
+    "lid-c6-onboard": {
+      "STEP_valid": true,
+      "solids": 1,
+      "STL_closed": true,
+      "STL_connected_shells": 1,
+      "triangles": 24354
+    },
+    "lid-c3-fpc": {
+      "STEP_valid": true,
+      "solids": 1,
+      "STL_closed": true,
+      "STL_connected_shells": 1,
+      "triangles": 24248
+    },
+    "D5-AUX": {
+      "STEP_valid": true,
+      "solids": 1,
+      "STL_closed": true,
+      "STL_connected_shells": 1,
+      "triangles": 1026
+    }
+  },
+  "assemblies": {
+    "lid-c6-fpc": {
+      "outer_xyz_mm": [
+        67.144,
+        35.432,
+        31.9
+      ],
+      "guide_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closure_volume_mm3": 0.279,
+      "closure_regions": [
+        {
+          "v": 0.04,
+          "bb": [
+            10.0,
+            11.0,
+            -3.35,
+            -3.25,
+            7.25,
+            7.65
+          ]
+        },
+        {
+          "v": 0.029,
+          "bb": [
+            50.944,
+            51.944,
+            -3.35,
+            -3.25,
+            7.25,
+            7.54
+          ]
+        },
+        {
+          "v": 0.105,
+          "bb": [
+            50.944,
+            51.944,
+            28.682,
+            28.782,
+            7.25,
+            8.3
+          ]
+        },
+        {
+          "v": 0.105,
+          "bb": [
+            10.0,
+            11.0,
+            28.682,
+            28.782,
+            7.25,
+            8.3
+          ]
+        }
+      ],
+      "all_printed_xyz_mm": [
+        67.144,
+        35.432,
+        31.92
+      ],
+      "conservative_OCC_BoundBox_xyz_mm": [
+        67.63835,
+        35.92635,
+        31.9
+      ]
+    },
+    "lid-c6-external": {
+      "outer_xyz_mm": [
+        67.144,
+        35.432,
+        31.9
+      ],
+      "guide_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closure_volume_mm3": 0.279,
+      "closure_regions": [
+        {
+          "v": 0.04,
+          "bb": [
+            10.0,
+            11.0,
+            -3.35,
+            -3.25,
+            7.25,
+            7.65
+          ]
+        },
+        {
+          "v": 0.029,
+          "bb": [
+            50.944,
+            51.944,
+            -3.35,
+            -3.25,
+            7.25,
+            7.54
+          ]
+        },
+        {
+          "v": 0.105,
+          "bb": [
+            50.944,
+            51.944,
+            28.682,
+            28.782,
+            7.25,
+            8.3
+          ]
+        },
+        {
+          "v": 0.105,
+          "bb": [
+            10.0,
+            11.0,
+            28.682,
+            28.782,
+            7.25,
+            8.3
+          ]
+        }
+      ],
+      "all_printed_xyz_mm": [
+        67.144,
+        35.432,
+        31.92
+      ],
+      "conservative_OCC_BoundBox_xyz_mm": [
+        67.63835,
+        35.92635,
+        31.9
+      ],
+      "with_nominal_SMA_hardware_without_mated_antenna_xyz_mm": [
+        75.894,
+        35.432,
+        31.92
+      ]
+    },
+    "lid-c3-external": {
+      "outer_xyz_mm": [
+        67.144,
+        35.432,
+        31.9
+      ],
+      "guide_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closure_volume_mm3": 0.279,
+      "closure_regions": [
+        {
+          "v": 0.04,
+          "bb": [
+            10.0,
+            11.0,
+            -3.35,
+            -3.25,
+            7.25,
+            7.65
+          ]
+        },
+        {
+          "v": 0.029,
+          "bb": [
+            50.944,
+            51.944,
+            -3.35,
+            -3.25,
+            7.25,
+            7.54
+          ]
+        },
+        {
+          "v": 0.105,
+          "bb": [
+            50.944,
+            51.944,
+            28.682,
+            28.782,
+            7.25,
+            8.3
+          ]
+        },
+        {
+          "v": 0.105,
+          "bb": [
+            10.0,
+            11.0,
+            28.682,
+            28.782,
+            7.25,
+            8.3
+          ]
+        }
+      ],
+      "all_printed_xyz_mm": [
+        67.144,
+        35.432,
+        31.92
+      ],
+      "conservative_OCC_BoundBox_xyz_mm": [
+        67.63835,
+        35.92635,
+        31.9
+      ],
+      "with_nominal_SMA_hardware_without_mated_antenna_xyz_mm": [
+        75.894,
+        35.432,
+        31.92
+      ]
+    },
+    "lid-c6-onboard": {
+      "outer_xyz_mm": [
+        67.144,
+        35.432,
+        31.9
+      ],
+      "guide_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closure_volume_mm3": 0.279,
+      "closure_regions": [
+        {
+          "v": 0.04,
+          "bb": [
+            10.0,
+            11.0,
+            -3.35,
+            -3.25,
+            7.25,
+            7.65
+          ]
+        },
+        {
+          "v": 0.029,
+          "bb": [
+            50.944,
+            51.944,
+            -3.35,
+            -3.25,
+            7.25,
+            7.54
+          ]
+        },
+        {
+          "v": 0.105,
+          "bb": [
+            50.944,
+            51.944,
+            28.682,
+            28.782,
+            7.25,
+            8.3
+          ]
+        },
+        {
+          "v": 0.105,
+          "bb": [
+            10.0,
+            11.0,
+            28.682,
+            28.782,
+            7.25,
+            8.3
+          ]
+        }
+      ],
+      "all_printed_xyz_mm": [
+        67.144,
+        35.432,
+        31.92
+      ],
+      "conservative_OCC_BoundBox_xyz_mm": [
+        67.63835,
+        35.92635,
+        31.9
+      ]
+    },
+    "lid-c3-fpc": {
+      "outer_xyz_mm": [
+        67.144,
+        35.432,
+        31.9
+      ],
+      "guide_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closure_volume_mm3": 0.279,
+      "closure_regions": [
+        {
+          "v": 0.04,
+          "bb": [
+            10.0,
+            11.0,
+            -3.35,
+            -3.25,
+            7.25,
+            7.65
+          ]
+        },
+        {
+          "v": 0.029,
+          "bb": [
+            50.944,
+            51.944,
+            -3.35,
+            -3.25,
+            7.25,
+            7.54
+          ]
+        },
+        {
+          "v": 0.105,
+          "bb": [
+            50.944,
+            51.944,
+            28.682,
+            28.782,
+            7.25,
+            8.3
+          ]
+        },
+        {
+          "v": 0.105,
+          "bb": [
+            10.0,
+            11.0,
+            28.682,
+            28.782,
+            7.25,
+            8.3
+          ]
+        }
+      ],
+      "all_printed_xyz_mm": [
+        67.144,
+        35.432,
+        31.92
+      ],
+      "conservative_OCC_BoundBox_xyz_mm": [
+        67.63835,
+        35.92635,
+        31.9
+      ]
+    }
+  },
+  "individual_fit": {
+    "lid-c6-fpc": {
+      "carrier_mm3": 0.0,
+      "bodies": {},
+      "port_gauges_mm3": {
+        "USB_IF_max_overmold": 0.0,
+        "actual_USB2AC1M_mold": 0.0,
+        "jack_body": 0.0,
+        "jack_boot_sleeve": 0.0,
+        "lower_guard": 0.0,
+        "unbooted_8P8C": 0.0
+      }
+    },
+    "base-external": {
+      "carrier_mm3": 0.0,
+      "bodies": {},
+      "port_gauges_mm3": {
+        "USB_IF_max_overmold": 0.0,
+        "actual_USB2AC1M_mold": 0.0,
+        "jack_body": 0.0,
+        "jack_boot_sleeve": 0.0,
+        "lower_guard": 0.0,
+        "unbooted_8P8C": 0.0
+      }
+    },
+    "common-base": {
+      "carrier_mm3": 0.0,
+      "bodies": {},
+      "port_gauges_mm3": {
+        "USB_IF_max_overmold": 0.0,
+        "actual_USB2AC1M_mold": 0.0,
+        "jack_body": 0.0,
+        "jack_boot_sleeve": 0.0,
+        "lower_guard": 0.0,
+        "unbooted_8P8C": 0.0
+      }
+    },
+    "D6-BUS": {
+      "carrier_mm3": 0.0,
+      "bodies": {},
+      "port_gauges_mm3": {
+        "USB_IF_max_overmold": 0.0,
+        "actual_USB2AC1M_mold": 0.0,
+        "jack_body": 0.0,
+        "jack_boot_sleeve": 0.0,
+        "lower_guard": 0.0,
+        "unbooted_8P8C": 0.0
+      }
+    },
+    "lid-c6-external": {
+      "carrier_mm3": 0.0,
+      "bodies": {},
+      "port_gauges_mm3": {
+        "USB_IF_max_overmold": 0.0,
+        "actual_USB2AC1M_mold": 0.0,
+        "jack_body": 0.0,
+        "jack_boot_sleeve": 0.0,
+        "lower_guard": 0.0,
+        "unbooted_8P8C": 0.0
+      }
+    },
+    "D4-WIFI": {
+      "carrier_mm3": 0.0,
+      "bodies": {},
+      "port_gauges_mm3": {
+        "USB_IF_max_overmold": 0.0,
+        "actual_USB2AC1M_mold": 0.0,
+        "jack_body": 0.0,
+        "jack_boot_sleeve": 0.0,
+        "lower_guard": 0.0,
+        "unbooted_8P8C": 0.0
+      }
+    },
+    "lid-c3-external": {
+      "carrier_mm3": 0.0,
+      "bodies": {},
+      "port_gauges_mm3": {
+        "USB_IF_max_overmold": 0.0,
+        "actual_USB2AC1M_mold": 0.0,
+        "jack_body": 0.0,
+        "jack_boot_sleeve": 0.0,
+        "lower_guard": 0.0,
+        "unbooted_8P8C": 0.0
+      }
+    },
+    "lid-c6-onboard": {
+      "carrier_mm3": 0.0,
+      "bodies": {},
+      "port_gauges_mm3": {
+        "USB_IF_max_overmold": 0.0,
+        "actual_USB2AC1M_mold": 0.0,
+        "jack_body": 0.0,
+        "jack_boot_sleeve": 0.0,
+        "lower_guard": 0.0,
+        "unbooted_8P8C": 0.0
+      }
+    },
+    "lid-c3-fpc": {
+      "carrier_mm3": 0.0,
+      "bodies": {},
+      "port_gauges_mm3": {
+        "USB_IF_max_overmold": 0.0,
+        "actual_USB2AC1M_mold": 0.0,
+        "jack_body": 0.0,
+        "jack_boot_sleeve": 0.0,
+        "lower_guard": 0.0,
+        "unbooted_8P8C": 0.0
+      }
+    },
+    "D5-AUX": {
+      "carrier_mm3": 0.0,
+      "bodies": {},
+      "port_gauges_mm3": {
+        "USB_IF_max_overmold": 0.0,
+        "actual_USB2AC1M_mold": 0.0,
+        "jack_body": 0.0,
+        "jack_boot_sleeve": 0.0,
+        "lower_guard": 0.0,
+        "unbooted_8P8C": 0.0
+      }
+    }
+  }
+}

@@ -6,6 +6,8 @@ Rev 3N fits the FirstBuild board outline, **59.944 × 27.432 mm**, with the [65 
 
 ## Review files
 
+[Download the complete Rev 3N engineering review](Rev3N-engineering-review.zip), including the standalone native project, BOM, CPL, CAM and validation reports.
+
 - Open [the native KiCad project](design/GEA-Adapter-Rev3N.kicad_pro). The PCB SHA-256 is `8e3b9a4e043446e6ad1a2b15b1e572fd0d9dcf400ecf4912eb25e60f47b80b73`. The project bundles the custom libraries and models. Install the standard KiCad 9 libraries to display the standard parts.
 - KiCad 9.0.9 reports **0 ERC findings, 0 DRC findings, 0 unconnected items and 0 schematic-parity issues**. The relocated-project check repeats the electrical checks and exports a populated STEP. See [ERC](evidence/ERC.json), [full DRC](evidence/DRC.json) and [portable project checks](evidence/portable-open-check.json).
 - The [placement map](evidence/placement.png) shows the actual routed board. Review the [18-probe fixture screen](evidence/probe-screen.csv), [BOM](manufacturing/BOM-Rev3N-review.csv), [placement file](manufacturing/CPL-Rev3N-review.csv) and [review CAM](manufacturing/CAM-Rev3N-review.zip). The four optional D8/C30 paste apertures are suppressed. Their copper and solder-mask openings remain available for manual assembly.
