@@ -1,0 +1,15 @@
+{
+  "cli": "9.0.9",
+  "board_sha256": "a1bb0570646b908ea9877855ae0d6007b64c9872360b556605383c639171f6bf",
+  "erc": 0,
+  "drc": 0,
+  "opens": 0,
+  "parity": 0,
+  "CAM_files": 14,
+  "fitted": 74,
+  "unique_LCSC": 32,
+  "BOM_matches_parent": true,
+  "CPL_changed": [
+    "C14"
+  ]
+}

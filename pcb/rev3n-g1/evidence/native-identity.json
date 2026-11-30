@@ -1,0 +1,61 @@
+{
+  "baseline_board_sha256": "8e3b9a4e043446e6ad1a2b15b1e572fd0d9dcf400ecf4912eb25e60f47b80b73",
+  "agreed_merge_sha256": "72ac0f9d078320a41cc8224ec32f8ff8deb407a82a6a840d2ffbdc876b302ed6",
+  "board_sha256": "a1bb0570646b908ea9877855ae0d6007b64c9872360b556605383c639171f6bf",
+  "electrical_copper_record_signature": {
+    "objects": 2149,
+    "sha256": "aaed72581d06e5cbf0127b6b38c209898c831d5f22ff9fe4fab8ded527c2fb8d"
+  },
+  "whitelisted_text_transform": {
+    "kicad_pcb": {
+      "source": "72ac0f9d078320a41cc8224ec32f8ff8deb407a82a6a840d2ffbdc876b302ed6",
+      "output": "a1bb0570646b908ea9877855ae0d6007b64c9872360b556605383c639171f6bf",
+      "literal_occurrence_counts": {
+        "GEA-Adapter-Rev3N": 68,
+        "Rev 3N": 1,
+        "rev \"3N ": 1,
+        "REV 3N / PROTO": 1
+      }
+    },
+    "kicad_sch": {
+      "source": "ff7d3c10d45003fe12a097c618bd127f32e9fb826fdacd05acbf11417ba7fb41",
+      "output": "b7a854afa919371e0d00257ced255388b13c0252f8f3dc12d6ac69a14098c876",
+      "literal_occurrence_counts": {
+        "GEA-Adapter-Rev3N": 72,
+        "Rev 3N": 1,
+        "rev \"3N ": 1,
+        "REV 3N / PROTO": 0
+      }
+    },
+    "kicad_pro": {
+      "source": "b7aa00c00a27c4a6e95b1ca130086a5efaec73b46b475de793009f6ed86f0c79",
+      "output": "7d4ba5eb3632a03d16996992067256d07dbacc558dd1a94a7d0741e6a6b8a441",
+      "literal_occurrence_counts": {
+        "GEA-Adapter-Rev3N": 1,
+        "Rev 3N": 0,
+        "rev \"3N ": 0,
+        "REV 3N / PROTO": 0
+      }
+    },
+    "kicad_dru": {
+      "source": "0a47b92aa8ba5053c67de458c9edfcabf2ed2b040c2dc5f726a8e1b390ffd421",
+      "output": "0a47b92aa8ba5053c67de458c9edfcabf2ed2b040c2dc5f726a8e1b390ffd421",
+      "literal_occurrence_counts": {
+        "GEA-Adapter-Rev3N": 0,
+        "Rev 3N": 0,
+        "rev \"3N ": 0,
+        "REV 3N / PROTO": 0
+      }
+    },
+    "silk.json": {
+      "source": "4962ec3b9b8e0d2eae3617c04e587f47ab6990a6bc5e9a852b3f6a3535af1feb",
+      "output": "ac91ae79dc054cd090f50b0ccf4c66c06f87af73434ee88bff5bbf33b048163e",
+      "literal_occurrence_counts": {
+        "GEA-Adapter-Rev3N": 0,
+        "Rev 3N": 0,
+        "rev \"3N ": 0,
+        "REV 3N / PROTO": 1
+      }
+    }
+  }
+}
