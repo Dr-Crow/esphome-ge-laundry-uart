@@ -1,0 +1,15 @@
+board,layer,object_at_TP6_42.65_25.65_mm,diameter_mm
+original,F_Cu,Gerber circle (D03),2.0
+original,In1_Cu,Gerber circle (D03),2.0
+original,In2_Cu,Gerber circle (D03),2.0
+original,B_Cu,Gerber circle (D03),2.0
+original,F_Mask,Gerber circle (D03),2.0
+original,B_Mask,Gerber circle (D03),2.0
+original,PTH drill,Excellon plated hit,1.0
+revised,F_Cu,Gerber circle (D03),2.0
+revised,In1_Cu,Gerber circle (D03),1.5
+revised,In2_Cu,Gerber circle (D03),1.5
+revised,B_Cu,Gerber circle (D03),2.0
+revised,F_Mask,Gerber circle (D03),2.0
+revised,B_Mask,Gerber circle (D03),2.0
+revised,PTH drill,Excellon plated hit,1.0

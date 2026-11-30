@@ -1,0 +1,2 @@
+source,sink,mesh_mm,inner_um,status,path_mOhm,drop_at_0p6A_mV,drop_at_1p01A_mV,loss_at_0p6A_mW,loss_at_1p01A_mW,connected_mesh_nodes,ground_contacts
+J1.8,J6.6,0.1,15.2,sampled,38.059779640410916,22.83586778424655,38.44037743681503,13.701520670547929,38.82478121118318,298886,43

@@ -1,0 +1,104 @@
+{
+  "normalized_plots_match_incoming_merge": true,
+  "selected": {
+    ".gbl": {
+      "objects": 678,
+      "sha256": "29bb96e15cc94f18fee6a540ee132bba7031c2690b6860f02836200c7bd2a222"
+    },
+    ".gbs": {
+      "objects": 42,
+      "sha256": "e553bcad94af0eb9eb27b6ad3c33548ee310c9d1328540be7e6de23cbf4d88fd"
+    },
+    ".gbp": {
+      "objects": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    ".gm1": {
+      "objects": 4,
+      "sha256": "7345442d979f1db060d43d5a6fb15662f7c0f844aa33c5d9162a2694f01ad8ee"
+    },
+    ".gtl": {
+      "objects": 1193,
+      "sha256": "1d0fd2816b9d506dd5ca21c6a41378887c988a5e08f7a957d3b0bd60feceea8a"
+    },
+    ".gts": {
+      "objects": 235,
+      "sha256": "03f946ab5355dc89e465ce76bf4f548b06778ed1b9bd75c68de68a577d986c6a"
+    },
+    ".gtp": {
+      "objects": 178,
+      "sha256": "f16fd0c2a9cadfd065b954f8f3aad1d2cdc9275dbc8a904228a7ee0e9e550309"
+    },
+    ".gto": {
+      "objects": 630,
+      "sha256": "ac227b3fd4ec9682aa53c5d34d5ecb67f5c747bfc1d635501fd9b3701f14413e"
+    },
+    ".g1": {
+      "objects": 441,
+      "sha256": "f12fbecc22ee63c5bb5523a70cdbf2cbfd25bc18b7e98e032a2e52b78bf81954"
+    },
+    ".g2": {
+      "objects": 816,
+      "sha256": "942c4a4591c7480ed778f11dd2ab46a5b65c02a7186d0b995de60e53a5fe01da"
+    },
+    "NPTH": {
+      "holes": 4,
+      "sha256": "b9f6252a179c6ca6dabf59d9887ecedd1b2eed8e91d8a8aa75726902755f7844"
+    },
+    "PTH": {
+      "holes": 217,
+      "sha256": "6ab73728cd9b296df268bc82b456db03bb1c3fd3b43f36588aa3d12c8f48a159"
+    }
+  },
+  "final": {
+    ".gbl": {
+      "objects": 678,
+      "sha256": "29bb96e15cc94f18fee6a540ee132bba7031c2690b6860f02836200c7bd2a222"
+    },
+    ".gbs": {
+      "objects": 42,
+      "sha256": "e553bcad94af0eb9eb27b6ad3c33548ee310c9d1328540be7e6de23cbf4d88fd"
+    },
+    ".gbp": {
+      "objects": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    ".gm1": {
+      "objects": 4,
+      "sha256": "7345442d979f1db060d43d5a6fb15662f7c0f844aa33c5d9162a2694f01ad8ee"
+    },
+    ".gtl": {
+      "objects": 1193,
+      "sha256": "1d0fd2816b9d506dd5ca21c6a41378887c988a5e08f7a957d3b0bd60feceea8a"
+    },
+    ".gts": {
+      "objects": 235,
+      "sha256": "03f946ab5355dc89e465ce76bf4f548b06778ed1b9bd75c68de68a577d986c6a"
+    },
+    ".gtp": {
+      "objects": 178,
+      "sha256": "f16fd0c2a9cadfd065b954f8f3aad1d2cdc9275dbc8a904228a7ee0e9e550309"
+    },
+    ".gto": {
+      "objects": 630,
+      "sha256": "ac227b3fd4ec9682aa53c5d34d5ecb67f5c747bfc1d635501fd9b3701f14413e"
+    },
+    ".g1": {
+      "objects": 441,
+      "sha256": "f12fbecc22ee63c5bb5523a70cdbf2cbfd25bc18b7e98e032a2e52b78bf81954"
+    },
+    ".g2": {
+      "objects": 816,
+      "sha256": "942c4a4591c7480ed778f11dd2ab46a5b65c02a7186d0b995de60e53a5fe01da"
+    },
+    "NPTH": {
+      "holes": 4,
+      "sha256": "b9f6252a179c6ca6dabf59d9887ecedd1b2eed8e91d8a8aa75726902755f7844"
+    },
+    "PTH": {
+      "holes": 217,
+      "sha256": "6ab73728cd9b296df268bc82b456db03bb1c3fd3b43f36588aa3d12c8f48a159"
+    }
+  },
+  "scope": "Actual emitted mm geometry with ordered Gerber polarity operations; B.Silkscreen contains the deliberately changed revision text."
+}

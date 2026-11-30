@@ -1,0 +1,22 @@
+{
+  "pcb_sha256": "a1bb0570646b908ea9877855ae0d6007b64c9872360b556605383c639171f6bf",
+  "inner_hole_pair_count": 434,
+  "minimum_via_hole_to_other_net_copper_mm": 0.2905,
+  "minimum_PTH_pad_hole_to_other_net_copper_mm": 0.54127,
+  "below_threshold_including_null_margin": [],
+  "below_limit_after_1um_polygon_tolerance": [],
+  "all_vias_screened": 184,
+  "closest_SMD_land": [
+    0.09368,
+    0.24368,
+    "C32",
+    "2",
+    "F.Cu",
+    27.3,
+    11.1,
+    "GND",
+    "GND"
+  ],
+  "source": "https://jlcpcb.com/capabilities/Capabilities?type=1",
+  "scope": "Nominal native selected geometry; 0.2 mm via bore, 0.3 mm plated component/test pad bore to unrelated copper. Surface distance includes same nets. No vendor acceptance."
+}

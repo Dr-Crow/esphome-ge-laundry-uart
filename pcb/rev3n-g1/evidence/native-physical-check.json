@@ -1,0 +1,528 @@
+{
+  "baseline_sha": "8e3b9a4e043446e6ad1a2b15b1e572fd0d9dcf400ecf4912eb25e60f47b80b73",
+  "candidate_sha": "a1bb0570646b908ea9877855ae0d6007b64c9872360b556605383c639171f6bf",
+  "native_reader": "9.0.2",
+  "footprints": 100,
+  "pad_count": 236,
+  "fitted_top_count": 74,
+  "footprint_differences": {
+    "C14": [
+      "pose",
+      "pads",
+      "body_courtyard_sha"
+    ],
+    "TP6": [
+      "value_id",
+      "pads"
+    ]
+  },
+  "same_edge_cuts": true,
+  "exact_edge_count": 4,
+  "dims_mm": [
+    59.944,
+    27.432
+  ],
+  "thickness_mm": 1.6,
+  "thickness_same": true,
+  "rule_area_changes": [],
+  "rf_rule_exact_match": true,
+  "copper_intersection_with_antenna_keepout_mm2": {
+    "F.Cu": {},
+    "In1.Cu": {},
+    "In2.Cu": {},
+    "B.Cu": {}
+  },
+  "cpl": {
+    "count": 74,
+    "top_only": true,
+    "native_corrected_CPL_records_match": false,
+    "changed": [
+      "C14"
+    ]
+  },
+  "TP6_padstack": {
+    "parent_candidate_native_land_nm": {
+      "F.Cu": [
+        [
+          2000000,
+          2000000
+        ],
+        [
+          2000000,
+          2000000
+        ]
+      ],
+      "In1.Cu": [
+        [
+          2000000,
+          2000000
+        ],
+        [
+          1500000,
+          1500000
+        ]
+      ],
+      "In2.Cu": [
+        [
+          2000000,
+          2000000
+        ],
+        [
+          1500000,
+          1500000
+        ]
+      ],
+      "B.Cu": [
+        [
+          2000000,
+          2000000
+        ],
+        [
+          2000000,
+          2000000
+        ]
+      ]
+    },
+    "plated_drill_mm": 1.0,
+    "nominal_inner_annulus_mm": 0.25,
+    "outer_copper_and_mask_polygons_identical": true,
+    "outer_land_diameter_mm": 2.0,
+    "reference_position_and_net_unchanged": true
+  },
+  "intentional_moves": {
+    "C14": {
+      "from": [
+        [
+          40930000,
+          7580000
+        ],
+        180.0,
+        "F.Cu"
+      ],
+      "to": [
+        [
+          56280000,
+          6050000
+        ],
+        -90.0,
+        "F.Cu"
+      ],
+      "footprint_local_geometry_identical": true
+    }
+  },
+  "probes": {
+    "TP1": {
+      "board_xy_mm": [
+        31.45,
+        4.45
+      ],
+      "side": "F.Cu",
+      "net": "+5V",
+      "next_via_boundary_from_center_mm": 1.2681,
+      "archived_external_2mm_shaft_radial_clearance_mm": {
+        "C3": 0.9126,
+        "C6": 0.9126
+      }
+    },
+    "TP2": {
+      "board_xy_mm": [
+        49.55,
+        25.65
+      ],
+      "side": "F.Cu",
+      "net": "+3V3",
+      "next_via_boundary_from_center_mm": 1.2741,
+      "archived_external_2mm_shaft_radial_clearance_mm": {
+        "C3": 0.749,
+        "C6": 0.749
+      }
+    },
+    "TP3": {
+      "board_xy_mm": [
+        12.45,
+        25.65
+      ],
+      "side": "F.Cu",
+      "net": "/V_INPUT",
+      "next_via_boundary_from_center_mm": 2.0936,
+      "archived_external_2mm_shaft_radial_clearance_mm": {
+        "C3": 0.8917,
+        "C6": 0.8917
+      }
+    },
+    "TP4": {
+      "board_xy_mm": [
+        15.65,
+        25.65
+      ],
+      "side": "F.Cu",
+      "net": "Net-(D9-K2)",
+      "next_via_boundary_from_center_mm": 2.0132,
+      "archived_external_2mm_shaft_radial_clearance_mm": {
+        "C3": 0.8328,
+        "C6": 0.8328
+      }
+    },
+    "TP5": {
+      "board_xy_mm": [
+        26.55,
+        17.45
+      ],
+      "side": "F.Cu",
+      "net": "Net-(JP4-B)",
+      "next_via_boundary_from_center_mm": 1.7324,
+      "archived_external_2mm_shaft_radial_clearance_mm": {
+        "C3": 0.7335,
+        "C6": 1.0973
+      }
+    },
+    "TP6": {
+      "board_xy_mm": [
+        42.65,
+        25.65
+      ],
+      "side": "F.Cu",
+      "net": "Net-(R21-Pad1)",
+      "next_via_boundary_from_center_mm": 1.2268,
+      "archived_external_2mm_shaft_radial_clearance_mm": {
+        "C3": 1.2698,
+        "C6": 1.2698
+      }
+    },
+    "TP7": {
+      "board_xy_mm": [
+        46.35,
+        25.75
+      ],
+      "side": "F.Cu",
+      "net": "GND",
+      "next_via_boundary_from_center_mm": 1.5863,
+      "archived_external_2mm_shaft_radial_clearance_mm": {
+        "C3": 2.0197,
+        "C6": 2.0197
+      }
+    },
+    "TP8": {
+      "board_xy_mm": [
+        3.975,
+        1.775
+      ],
+      "side": "F.Cu",
+      "net": "VDC",
+      "next_via_boundary_from_center_mm": 5.8236,
+      "archived_external_2mm_shaft_radial_clearance_mm": {
+        "C3": 0.9265,
+        "C6": 0.9265
+      }
+    },
+    "TP9": {
+      "board_xy_mm": [
+        1.375,
+        1.775
+      ],
+      "side": "F.Cu",
+      "net": "/ALT_PWR",
+      "next_via_boundary_from_center_mm": 8.392,
+      "archived_external_2mm_shaft_radial_clearance_mm": {
+        "C3": 0.9265,
+        "C6": 0.9265
+      }
+    },
+    "TP10": {
+      "board_xy_mm": [
+        34.275,
+        3.775
+      ],
+      "side": "F.Cu",
+      "net": "/PIN1_ILM",
+      "next_via_boundary_from_center_mm": 0.733,
+      "archived_external_2mm_shaft_radial_clearance_mm": {
+        "C3": 1.0048,
+        "C6": 1.0048
+      }
+    },
+    "TP11": {
+      "board_xy_mm": [
+        32.675,
+        25.075
+      ],
+      "side": "F.Cu",
+      "net": "/PIN3_ILM",
+      "next_via_boundary_from_center_mm": 0.7145,
+      "archived_external_2mm_shaft_radial_clearance_mm": {
+        "C3": 0.4575,
+        "C6": 0.4575
+      }
+    },
+    "TP12": {
+      "board_xy_mm": [
+        24.275,
+        25.475
+      ],
+      "side": "F.Cu",
+      "net": "/BUCK_5V",
+      "next_via_boundary_from_center_mm": 1.5915,
+      "archived_external_2mm_shaft_radial_clearance_mm": {
+        "C3": 0.6918,
+        "C6": 0.6918
+      }
+    },
+    "TP13": {
+      "board_xy_mm": [
+        31.575,
+        1.375
+      ],
+      "side": "F.Cu",
+      "net": "/AUXOFF1",
+      "next_via_boundary_from_center_mm": 0.8102,
+      "archived_external_2mm_shaft_radial_clearance_mm": {
+        "C3": 0.995065,
+        "C6": 0.995065
+      }
+    },
+    "TP14": {
+      "board_xy_mm": [
+        31.25,
+        9.75
+      ],
+      "side": "B.Cu",
+      "net": "/PIN3_OV",
+      "next_via_boundary_from_center_mm": 1.4632,
+      "archived_external_2mm_shaft_radial_clearance_mm": {
+        "C3": 1.8645,
+        "C6": 1.8645
+      }
+    },
+    "TP15": {
+      "board_xy_mm": [
+        34.6,
+        6.4
+      ],
+      "side": "F.Cu",
+      "net": "GND",
+      "next_via_boundary_from_center_mm": 1.1007,
+      "archived_external_2mm_shaft_radial_clearance_mm": {
+        "C3": 0.7248,
+        "C6": 0.7248
+      }
+    },
+    "TP16": {
+      "board_xy_mm": [
+        26.875,
+        25.175
+      ],
+      "side": "F.Cu",
+      "net": "GND",
+      "next_via_boundary_from_center_mm": 0.7055,
+      "archived_external_2mm_shaft_radial_clearance_mm": {
+        "C3": 0.4085,
+        "C6": 1.0068
+      }
+    },
+    "TP17": {
+      "board_xy_mm": [
+        23.675,
+        17.775
+      ],
+      "side": "F.Cu",
+      "net": "/PIN1_FLT_N",
+      "next_via_boundary_from_center_mm": 1.2082,
+      "archived_external_2mm_shaft_radial_clearance_mm": {
+        "C3": 1.0125,
+        "C6": 1.0125
+      }
+    },
+    "TP18": {
+      "board_xy_mm": [
+        20.0,
+        16.75
+      ],
+      "side": "B.Cu",
+      "net": "/PIN3_FLT_N",
+      "next_via_boundary_from_center_mm": 2.5906,
+      "archived_external_2mm_shaft_radial_clearance_mm": {
+        "C3": 0.7348,
+        "C6": 0.7348
+      }
+    }
+  },
+  "top_probes": [
+    "TP1",
+    "TP2",
+    "TP3",
+    "TP4",
+    "TP5",
+    "TP6",
+    "TP7",
+    "TP8",
+    "TP9",
+    "TP10",
+    "TP11",
+    "TP12",
+    "TP13",
+    "TP15",
+    "TP16",
+    "TP17"
+  ],
+  "bottom_probes": [
+    "TP14",
+    "TP18"
+  ],
+  "J7": {
+    "pose": [
+      [
+        35375000,
+        21585000
+      ],
+      180.0,
+      "F.Cu"
+    ],
+    "value_id": [
+      "BUS_MON_3V3",
+      "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+    ],
+    "assembly": [
+      1,
+      false,
+      false
+    ],
+    "pads": [
+      [
+        "1",
+        "GND",
+        [
+          35375000,
+          21585000
+        ],
+        180.0,
+        0,
+        "00000000_00000000_55555555_5555555f",
+        [
+          1000000,
+          1000000
+        ],
+        1,
+        1,
+        [
+          1700000,
+          1700000
+        ],
+        [
+          0,
+          0
+        ],
+        0,
+        0,
+        "3d836740a7ed6fe97b233a31edac9d4b3e9f1281d95190934f33d29fb0ce3899"
+      ],
+      [
+        "2",
+        "Net-(J7-Pin_2)",
+        [
+          35375000,
+          19045000
+        ],
+        180.0,
+        0,
+        "00000000_00000000_55555555_5555555f",
+        [
+          1000000,
+          1000000
+        ],
+        1,
+        0,
+        [
+          1700000,
+          1700000
+        ],
+        [
+          0,
+          0
+        ],
+        0,
+        0,
+        "f6d6b4f1bbb81f7f736eaeea24fae5cb0ea89b66bf74ad51c9c7961952cdc175"
+      ],
+      [
+        "3",
+        "Net-(J7-Pin_3)",
+        [
+          35375000,
+          16505000
+        ],
+        180.0,
+        0,
+        "00000000_00000000_55555555_5555555f",
+        [
+          1000000,
+          1000000
+        ],
+        1,
+        0,
+        [
+          1700000,
+          1700000
+        ],
+        [
+          0,
+          0
+        ],
+        0,
+        0,
+        "5ad3cec9d04c37a35db381033b68786935a2658b9ce1883c5f1622f2ddeeacf7"
+      ],
+      [
+        "4",
+        "Net-(J7-Pin_4)",
+        [
+          35375000,
+          13965000
+        ],
+        180.0,
+        0,
+        "00000000_00000000_55555555_5555555f",
+        [
+          1000000,
+          1000000
+        ],
+        1,
+        0,
+        [
+          1700000,
+          1700000
+        ],
+        [
+          0,
+          0
+        ],
+        0,
+        0,
+        "d544a3d015ee4d07f6f3b1e206b127d15594b3d74bcfbfbd3431269836557e48"
+      ]
+    ],
+    "body_courtyard_sha": "601d30f57922d2173073a8e00cca1f29d54f39b48245133317dcd5df680c293d",
+    "3D": [
+      [
+        "${KICAD9_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x04_P2.54mm_Vertical.step",
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        true
+      ]
+    ]
+  },
+  "footprint_record_sha256": "c5aefb35bbd9cbf8105666e8b13c71fc033b970db22ffb7b518270a894e28bf3",
+  "unchanged_case_interface_and_probe_datums": true
+}

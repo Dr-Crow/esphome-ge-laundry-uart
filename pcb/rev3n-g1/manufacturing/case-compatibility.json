@@ -1,0 +1,69 @@
+{
+  "board_sha256": "a1bb0570646b908ea9877855ae0d6007b64c9872360b556605383c639171f6bf",
+  "reference_board_sha256": "8e3b9a4e043446e6ad1a2b15b1e572fd0d9dcf400ecf4912eb25e60f47b80b73",
+  "published_case_archive_sha256": "896bf6822d92b0660f382bce7224629c3cd6b9e2c8da66e670f4df975d88367e",
+  "board_mm": [
+    59.944,
+    27.432,
+    1.6
+  ],
+  "retained_case_shell_mm": [
+    67.144,
+    35.432,
+    31.9
+  ],
+  "case_with_guides_mm": [
+    67.144,
+    35.432,
+    31.92
+  ],
+  "case_with_bulkhead_and_guides_no_screwed_antenna_mm": [
+    75.894,
+    35.432,
+    31.92
+  ],
+  "fitted_body_count": 74,
+  "fitted_below_2_5_mm_edge": 17,
+  "moved_body_data": {
+    "C14": {
+      "body_xy_mm": [
+        55.83,
+        5.2,
+        56.73,
+        6.9
+      ],
+      "body_z_case_mm": [
+        5.25,
+        7.5
+      ],
+      "to_RF_reservation_planar_mm": 14.3533,
+      "to_J7_plug_planar_mm": 18.956,
+      "to_J5_socket_body_planar_mm": 1.9275,
+      "to_J6_socket_body_planar_mm": 8.9625,
+      "physical_intersections_mm3": {
+        "D4-WIFI": 0.0,
+        "D5-AUX": 0.0,
+        "D6-BUS": 0.0,
+        "base-external": 0.0,
+        "common-base": 0.0,
+        "lid-c3-external": 0.0,
+        "lid-c3-fpc": 0.0,
+        "lid-c6-external": 0.0,
+        "lid-c6-fpc": 0.0,
+        "lid-c6-onboard": 0.0
+      },
+      "minimum_module_clearance_mm": {
+        "c3": 8.065,
+        "c6": 8.065
+      },
+      "closest_fitted_body_planar_mm": {
+        "ref": "C11",
+        "gap_mm": 0.8066
+      }
+    }
+  },
+  "front_probe_minimum_lower_bound_mm": 0.4085,
+  "rear_probe_minimum_lower_bound_mm": 0.7348,
+  "samples": 36,
+  "fixture_note": "Two module options, 18 lands each. Full case removed. Inherited unpowered open-frame study uses 2 mm vertical shaft, upright J7, isolated harness and service antenna position. This minimum takes the lower of published control and distances to all moved bodies."
+}
