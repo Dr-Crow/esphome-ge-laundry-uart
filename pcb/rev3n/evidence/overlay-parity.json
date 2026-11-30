@@ -1,0 +1,25 @@
+{
+  "identical_after_timestamp_normalization": [
+    "GEA-Adapter-Rev3N-B_Cu.gbl",
+    "GEA-Adapter-Rev3N-B_Mask.gbs",
+    "GEA-Adapter-Rev3N-B_Paste.gbp",
+    "GEA-Adapter-Rev3N-Edge_Cuts.gm1",
+    "GEA-Adapter-Rev3N-F_Cu.gtl",
+    "GEA-Adapter-Rev3N-F_Mask.gts",
+    "GEA-Adapter-Rev3N-In1_Cu.g1",
+    "GEA-Adapter-Rev3N-In2_Cu.g2",
+    "GEA-Adapter-Rev3N-NPTH.drl",
+    "GEA-Adapter-Rev3N-PTH.drl",
+    "GEA-Adapter-Rev3N-job.gbrjob"
+  ],
+  "changed_types": [
+    ".gbo",
+    ".gtp",
+    ".gto"
+  ],
+  "deleted_F_Paste_objects": {
+    "D8": 2,
+    "C30": 2
+  },
+  "other_top_stencil_geometry_exact": true
+}

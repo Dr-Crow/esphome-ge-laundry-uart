@@ -1,0 +1,45 @@
+{
+  "native_kicad_cli": "9.0.9",
+  "board_sha256": "8e3b9a4e043446e6ad1a2b15b1e572fd0d9dcf400ecf4912eb25e60f47b80b73",
+  "canonical_native_zip_sha256": "037f105825df867a4004cb658c2604a92920325a2a656e3f814922c668034478",
+  "CAM_sha256": "4ace24a8fdee58a1807278b3391fef03edba7d5730a90fe7b5f3d776afd8cfe7",
+  "standalone_native_step_export_SHA256": "7bebfa85c9b1bea7e8b81ac4d3d896036c4285c099ee7da1a85ab64d566c17ca",
+  "step_model_instances_added": 76,
+  "model_resolution_failures": [],
+  "relocated_ERC_zero": true,
+  "relocated_DRC_equals_reference": true,
+  "published_inner_hole_limits_mm": {
+    "0.2": 0.2905,
+    "0.3": 0.54186
+  },
+  "inner_hole_layer_pairs": 410,
+  "below_published_min_without_rounding_allowance": 0,
+  "below_published_min_after_0p001_mm_numeric_allowance": 0,
+  "portable_project_model_sha256": {
+    "models/J1-EVERCOM-5301-8P8C-envelope.step": "03a28148c84beaf004460aaef33205c5a1f4e89be26e73916ac617c809b33539",
+    "models/RJ45_EVERCOM_5301-8P8C-RevA-drawing-detail.step": "2dd0fad1b3f731095d418325b7213b68477a9fc6b63a950a9d7fed368039e809",
+    "models/Socket_1x07_P2.54mm_HCTL_PM254.step": "ffc7112aad0ee3b6457b50cc4adc58366581d3a5c1c4cf1c174850ba5db299ec",
+    "models/Socket_HCTL_PM254-1-07-Z-8.5-drawing-detail.step": "4567f7426543c3946b75e5153f8eed87556cc254caa2858d83bfffe307479394",
+    "models/U.FL_Hirose_U.FL-R-SMT-1_Vertical-kicad-9.0.9.step": "bb861ac13b1fa3709690e81d82a64544b02d4420ea410f7334fc7a4b57f8e71a",
+    "models/VQFN-10_L2.0-W2.0-P0.45-TL.step": "0025f1dedc381f5f41c45293bb158eed1acdcfda3c3bba5184aa83503f3e1576",
+    "models/XIAO_ESP32C3_v1.3_vendor_pcb_visual_reference.step": "8ba2b9fd52c2a292f9fb0f3c2214738c83b830287490eef49d0962ddfbd56c80"
+  },
+  "standard_KiCad_9_0_9_models_sha256": {
+    "Capacitor_SMD.3dshapes/C_0603_1608Metric.step": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+    "Capacitor_SMD.3dshapes/C_0805_2012Metric.step": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+    "Capacitor_SMD.3dshapes/C_1206_3216Metric.step": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a",
+    "Capacitor_SMD.3dshapes/C_1210_3225Metric.step": "f8510481c5044113cf49b0fa6dd54ddab9224508bd6808e1afab8ef0cefdefc9",
+    "Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x04_P2.54mm_Vertical.step": "a74079b8d06bda78847623b39ee1855ffd1d9a8c1e896b349e4f1dc2056d44d9",
+    "Diode_SMD.3dshapes/D_SOD-123.step": "b3dc4065573abc72e3d5b4cca0e908f72a24205a41b6284b1f75ccacbe99adf8",
+    "Diode_SMD.3dshapes/D_SOD-123F.step": "132323445e3d1f9231e81c083cd88a33cd204dd8b96063bb2ed1f3ab4470c7e7",
+    "Diode_SMD.3dshapes/Nexperia_CFP3_SOD-123W.step": "b7e56594bfc2e4eec42ca2b7b7911cc7eff91c1f55a3c8db11ddfba2e5ce21d7",
+    "Inductor_SMD.3dshapes/L_Sunlord_SWPA5040S.step": "1ebed6145fe89275b44052cd1a815b178ede95c8a5088941df5884251e2f6135",
+    "LED_SMD.3dshapes/LED_0805_2012Metric.step": "0aa8b791804f5d72a2fc7d1bf231dd9959207d83df8ad801176fbc459f575b98",
+    "Package_TO_SOT_SMD.3dshapes/SOT-23-6.step": "c9fe686b4d1b56927a41fa84a9bc1efb61d8a45a123a3db43bcaa05c2891d635",
+    "Package_TO_SOT_SMD.3dshapes/SOT-23.step": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0",
+    "Package_TO_SOT_SMD.3dshapes/TSOT-23-6.step": "1007b8f67a3e81e2c5182bfd1fd27afe4d8d3710e0bfa1a14b8a91db8b595eb5",
+    "Resistor_SMD.3dshapes/R_0603_1608Metric.step": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+    "Resistor_SMD.3dshapes/R_0805_2012Metric.step": "ded342cdb394fb45395227beaaa75cc390613cf2581b29cd6d22c12abd6103b2"
+  },
+  "standard_model_source": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/tags/9.0.9"
+}

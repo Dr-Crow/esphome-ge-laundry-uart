@@ -114,7 +114,7 @@
 		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
 	)
-	(model "${KIPRJMOD}/../../rev3e/design/models/Socket_1x07_P2.54mm_HCTL_PM254.step"
+	(model "${KIPRJMOD}/models/Socket_1x07_P2.54mm_HCTL_PM254.step"
 		(offset (xyz 0 0 0))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))

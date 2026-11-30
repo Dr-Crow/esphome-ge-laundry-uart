@@ -274,7 +274,7 @@
 		(remove_unused_layers no)
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../../rev3e/design/models/J1-EVERCOM-5301-8P8C-envelope.step"
+	(model "${KIPRJMOD}/models/J1-EVERCOM-5301-8P8C-envelope.step"
 		(offset
 			(xyz 0 0 0)
 		)

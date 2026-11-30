@@ -1,37 +1,37 @@
-ref,side,module,x_mm,y_mm,limiting_object,clearance_to_2mm_vertical_shaft_mm
-TP1,F.Cu,C3,31.45,4.45,R34,0.9128
-TP1,F.Cu,C6,31.45,4.45,R34,0.9128
-TP2,F.Cu,C3,49.55,25.65,H2 fixture,0.7492
-TP2,F.Cu,C6,49.55,25.65,H2 fixture,0.7492
-TP3,F.Cu,C3,12.45,25.65,U8,0.8919
-TP3,F.Cu,C6,12.45,25.65,U8,0.8919
-TP4,F.Cu,C3,15.65,25.65,L1,0.833
-TP4,F.Cu,C6,15.65,25.65,L1,0.833
-TP5,F.Cu,C3,26.55,17.45,coax section 12,0.7337
-TP5,F.Cu,C6,26.55,17.45,C1,1.0975
-TP6,F.Cu,C3,42.65,25.65,R14,1.27
-TP6,F.Cu,C6,42.65,25.65,R14,1.27
-TP7,F.Cu,C3,46.35,25.75,D5,2.0199
-TP7,F.Cu,C6,46.35,25.75,D5,2.0199
-TP8,F.Cu,C3,3.975,1.775,J1,0.9267
-TP8,F.Cu,C6,3.975,1.775,J1,0.9267
-TP9,F.Cu,C3,1.375,1.775,J1,0.9267
-TP9,F.Cu,C6,1.375,1.775,J1,0.9267
-TP10,F.Cu,C3,34.275,3.775,R44,1.005
-TP10,F.Cu,C6,34.275,3.775,R44,1.005
-TP11,F.Cu,C3,32.675,25.075,J7 plug,0.4577
-TP11,F.Cu,C6,32.675,25.075,J7 plug,0.4577
-TP12,F.Cu,C3,24.275,25.475,L1,0.692
-TP12,F.Cu,C6,24.275,25.475,L1,0.692
-TP13,F.Cu,C3,31.575,1.375,R32,0.9953
-TP13,F.Cu,C6,31.575,1.375,R32,0.9953
-TP14,B.Cu,C3,31.25,9.75,J7,1.8647
-TP14,B.Cu,C6,31.25,9.75,J7,1.8647
-TP15,F.Cu,C3,34.6,6.4,R1,0.725
-TP15,F.Cu,C6,34.6,6.4,R1,0.725
-TP16,F.Cu,C3,26.875,25.175,coax section 12,0.4087
-TP16,F.Cu,C6,26.875,25.175,C17,1.007
-TP17,F.Cu,C3,23.675,17.775,C21,1.0127
-TP17,F.Cu,C6,23.675,17.775,C21,1.0127
-TP18,B.Cu,C3,20.0,16.75,J1,0.735
-TP18,B.Cu,C6,20.0,16.75,J1,0.735
+ref,side,module,x_mm,y_mm,conservative_limiting_constraint,clearance_lower_bound_mm
+TP1,F.Cu,C3,31.45,4.45,archived obstacles including R34,0.9126
+TP1,F.Cu,C6,31.45,4.45,archived obstacles including R34,0.9126
+TP2,F.Cu,C3,49.55,25.65,archived obstacles including H2 fixture,0.749
+TP2,F.Cu,C6,49.55,25.65,archived obstacles including H2 fixture,0.749
+TP3,F.Cu,C3,12.45,25.65,archived obstacles including U8,0.8917
+TP3,F.Cu,C6,12.45,25.65,archived obstacles including U8,0.8917
+TP4,F.Cu,C3,15.65,25.65,archived obstacles including L1,0.8328
+TP4,F.Cu,C6,15.65,25.65,archived obstacles including L1,0.8328
+TP5,F.Cu,C3,26.55,17.45,archived obstacles including coax section 12,0.7335
+TP5,F.Cu,C6,26.55,17.45,archived obstacles including C1,1.0973
+TP6,F.Cu,C3,42.65,25.65,archived obstacles including R14,1.2698
+TP6,F.Cu,C6,42.65,25.65,archived obstacles including R14,1.2698
+TP7,F.Cu,C3,46.35,25.75,archived obstacles including D5,2.0197
+TP7,F.Cu,C6,46.35,25.75,archived obstacles including D5,2.0197
+TP8,F.Cu,C3,3.975,1.775,archived obstacles including J1,0.9265
+TP8,F.Cu,C6,3.975,1.775,archived obstacles including J1,0.9265
+TP9,F.Cu,C3,1.375,1.775,archived obstacles including J1,0.9265
+TP9,F.Cu,C6,1.375,1.775,archived obstacles including J1,0.9265
+TP10,F.Cu,C3,34.275,3.775,archived obstacles including R44,1.0048
+TP10,F.Cu,C6,34.275,3.775,archived obstacles including R44,1.0048
+TP11,F.Cu,C3,32.675,25.075,archived obstacles including J7 plug,0.4575
+TP11,F.Cu,C6,32.675,25.075,archived obstacles including J7 plug,0.4575
+TP12,F.Cu,C3,24.275,25.475,archived obstacles including L1,0.6918
+TP12,F.Cu,C6,24.275,25.475,archived obstacles including L1,0.6918
+TP13,F.Cu,C3,31.575,1.375,moved top body R32,0.995065
+TP13,F.Cu,C6,31.575,1.375,moved top body R32,0.995065
+TP14,B.Cu,C3,31.25,9.75,archived obstacles including J7,1.8645
+TP14,B.Cu,C6,31.25,9.75,archived obstacles including J7,1.8645
+TP15,F.Cu,C3,34.6,6.4,archived obstacles including R1,0.7248
+TP15,F.Cu,C6,34.6,6.4,archived obstacles including R1,0.7248
+TP16,F.Cu,C3,26.875,25.175,archived obstacles including coax section 12,0.4085
+TP16,F.Cu,C6,26.875,25.175,archived obstacles including C17,1.0068
+TP17,F.Cu,C3,23.675,17.775,archived obstacles including C21,1.0125
+TP17,F.Cu,C6,23.675,17.775,archived obstacles including C21,1.0125
+TP18,B.Cu,C3,20.0,16.75,archived obstacles including J1,0.7348
+TP18,B.Cu,C6,20.0,16.75,archived obstacles including J1,0.7348

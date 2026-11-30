@@ -1,0 +1,3 @@
+source,sink,series_track_mm,status,centerline_layers,via_positions,min_width_mm,land_edge_to_edge_mm,cap_GND_center_to_via_via_track_mm,efuse_GND_center_to_via_via_track_mm,cap_GND_via,efuse_GND_via,return_via_separation_lower_bound_mm
+U9.6,C31.1,2.9336,connected,0,,0.3,1.406,1.3437,1.9425,"(23.345, 8.91)","(27.290348, 5.636719)",5.1264
+U10.6,C32.1,2.6955,connected,0,,0.26,1.089,1.4104,2.4299,"(29.288564, 9.518861)","(27.424157, 15.132093)",5.9148

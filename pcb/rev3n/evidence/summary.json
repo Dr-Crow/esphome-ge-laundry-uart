@@ -1,0 +1,10 @@
+{
+  "frozen_routed_board_sha256": "56df320a9d3a89636ca7264c2027bf7030a4171c996a897e2c4045cab27b0f53",
+  "frozen_working_copy_sha256": "56df320a9d3a89636ca7264c2027bf7030a4171c996a897e2c4045cab27b0f53",
+  "review_board_sha256": "8e3b9a4e043446e6ad1a2b15b1e572fd0d9dcf400ecf4912eb25e60f47b80b73",
+  "ERC": {},
+  "DRC": {},
+  "unconnected_items": 0,
+  "parity_issues": 0,
+  "scope": "Prototype only. Manufacturing and optical evidence is specific to this native board hash. Read DRC and ERC; factory, print, bench and thermal checks remain open."
+}

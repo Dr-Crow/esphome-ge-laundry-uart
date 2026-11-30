@@ -1,0 +1,15 @@
+net,trace_layer,nearest_inner_layer,external_trace_mm,projected_filled_GND_percent,longest_single_segment_gap_mm,filled_plane_available
++3V3,F.Cu,In1.Cu,46.843,57.52,3.485,True
++3V3,B.Cu,In2.Cu,11.952,41.72,1.681,True
++5V,F.Cu,In1.Cu,30.841,19.29,3.094,True
++5V,B.Cu,In2.Cu,55.913,37.15,4.192,True
+/ALT_PWR,F.Cu,In1.Cu,63.71,81.07,1.215,True
+/ALT_PWR,B.Cu,In2.Cu,26.378,64.62,2.075,True
+/BUCK_5V,F.Cu,In1.Cu,17.366,65.78,1.201,True
+/BUCK_5V,B.Cu,In2.Cu,9.512,68.96,0.899,True
+/BUCK_SW,F.Cu,In1.Cu,8.497,100.0,0.0,True
+/D11_K,F.Cu,In1.Cu,1.259,43.75,0.551,True
+/V_INPUT,F.Cu,In1.Cu,27.636,75.76,1.176,True
+/V_INPUT,B.Cu,In2.Cu,42.717,56.16,4.7,True
+VDC,F.Cu,In1.Cu,26.556,76.41,1.192,True
+VDC,B.Cu,In2.Cu,21.461,10.14,4.725,True

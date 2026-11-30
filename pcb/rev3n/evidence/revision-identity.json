@@ -1,0 +1,88 @@
+{
+  ".kicad_pcb": {
+    "source_sha256": "d79f36a9328579089de80d038f30a9800d49fd34d2d4c99e2f50f027bf5d7330",
+    "final_sha256": "56df320a9d3a89636ca7264c2027bf7030a4171c996a897e2c4045cab27b0f53",
+    "changes": {
+      "(title \"GE Appliance Adapter - Rev 3L-C2\")": 1,
+      "(rev \"3L-C2 dual local output bypass prototype\")": 1,
+      "GEA-Adapter-Rev3L-C2": 68,
+      "${KIPRJMOD}/../../rev3e/design/models/": 7
+    }
+  },
+  ".kicad_sch": {
+    "source_sha256": "d023c171cd02153ff9479e53371128662f78497fc3dd9eb0488dd9cd1c270ff4",
+    "final_sha256": "084c3639a04b2ff1d07bdcf7301f645ce66fa50df7addf305b21226fb00f2890",
+    "changes": {
+      "(title \"GE Appliance Adapter - experimental Rev 3L-C2 dual local capacitors\")": 1,
+      "(rev \"3L-C2 experimental\")": 1,
+      "GEA-Adapter-Rev3L-C2": 72
+    }
+  },
+  ".kicad_pro": {
+    "source_sha256": "453458ea1b0269a0b0332460b8d5033931ffbcb3f4cbdc5f1a33994fd1770358",
+    "final_sha256": "b7aa00c00a27c4a6e95b1ca130086a5efaec73b46b475de793009f6ed86f0c79",
+    "changes": {
+      "GEA-Adapter-Rev3L-C2": 1
+    }
+  },
+  ".kicad_dru": {
+    "source_sha256": "0a47b92aa8ba5053c67de458c9edfcabf2ed2b040c2dc5f726a8e1b390ffd421",
+    "final_sha256": "0a47b92aa8ba5053c67de458c9edfcabf2ed2b040c2dc5f726a8e1b390ffd421",
+    "changes": {
+      "GEA-Adapter-Rev3L-C2": 0
+    }
+  },
+  "footprints/GEA_Rev3C.pretty/Socket_1x07_P2.54mm_HCTL_PM254.kicad_mod": {
+    "source_sha256": "5542b78b475dfaa42b05178367e0805fd871109fa88f4ab91ea12b233a757466",
+    "final_sha256": "aacc36540766be36302443fa89092423e977debb3032dd61d925a3258fb4472d",
+    "model_prefix_changes": 1
+  },
+  "footprints/OnionStraws.pretty/RJ45_EVERCOM_5301-8P8C_Horizontal.kicad_mod": {
+    "source_sha256": "113ecbab7d8bfcf76d9907aa3f845dd6ce18c6e7d4262b97a251cbc8f648c4fa",
+    "final_sha256": "7dc6debf533caab0abfa2a13fe5aa7732ec1b99ee2dafb986edabb74ff39b6bc",
+    "model_prefix_changes": 1
+  },
+  "footprints/GEA_Rev3D.pretty/TI_RPW0010A_VQFN-HR-10_2x2mm.kicad_mod": {
+    "source_sha256": "e5e8949095e1568fcc4edec04e20afb15c70b87c299030af6a782c81e26db0a2",
+    "final_sha256": "155fdd10386c1dd5489973e4cd55afa2a8ef0ca4dc57c8967377763c31ad8076",
+    "model_prefix_changes": 1
+  },
+  "portable_models": {
+    "J1-EVERCOM-5301-8P8C-envelope.step": {
+      "git_blob_sha": "046689e89109b921976b298c4da6d57ad3e2f4cb",
+      "sha256": "03a28148c84beaf004460aaef33205c5a1f4e89be26e73916ac617c809b33539"
+    },
+    "KICAD-LIBRARY-LICENSE.md": {
+      "git_blob_sha": "314afa8a91e3273f3e90203b8382315bbb40bbfb",
+      "sha256": "45d2bce75e5a4208f5afb01b8fb2c406e700371c4fe2b5f5cd5c443d46db4d8f"
+    },
+    "RJ45_EVERCOM_5301-8P8C-RevA-drawing-detail.step": {
+      "git_blob_sha": "4a0ec76256c4633590fbf7caf59a61c0f243f8e5",
+      "sha256": "2dd0fad1b3f731095d418325b7213b68477a9fc6b63a950a9d7fed368039e809"
+    },
+    "Socket_1x07_P2.54mm_HCTL_PM254.step": {
+      "git_blob_sha": "bca7665df7c979524d02587bd431b770eb118ec9",
+      "sha256": "ffc7112aad0ee3b6457b50cc4adc58366581d3a5c1c4cf1c174850ba5db299ec"
+    },
+    "Socket_HCTL_PM254-1-07-Z-8.5-drawing-detail.step": {
+      "git_blob_sha": "9e34d48910202374df4bb761c701fb41670119bd",
+      "sha256": "4567f7426543c3946b75e5153f8eed87556cc254caa2858d83bfffe307479394"
+    },
+    "U.FL_Hirose_U.FL-R-SMT-1_Vertical-kicad-9.0.9.step": {
+      "git_blob_sha": "fcfeb9e5ca216c9597ed1ea86ca39c0077650e19",
+      "sha256": "bb861ac13b1fa3709690e81d82a64544b02d4420ea410f7334fc7a4b57f8e71a"
+    },
+    "VQFN-10_L2.0-W2.0-P0.45-TL.step": {
+      "git_blob_sha": "7b7b93df13389005d2b660f53f218380796b2b70",
+      "sha256": "0025f1dedc381f5f41c45293bb158eed1acdcfda3c3bba5184aa83503f3e1576"
+    },
+    "XIAO-ASSET-LICENSE.md": {
+      "git_blob_sha": "ad6731e86b862c49246d919b87ddb818aab3acac",
+      "sha256": "9f3a73010ca359b3d54f388286b81f3b130ca3d75f8b9683ae717e4c5a1fe2a4"
+    },
+    "XIAO_ESP32C3_v1.3_vendor_pcb_visual_reference.step": {
+      "git_blob_sha": "6a6dbcd9c16cfe41c2eaa8dec2f53cfb4abb3cea",
+      "sha256": "8ba2b9fd52c2a292f9fb0f3c2214738c83b830287490eef49d0962ddfbd56c80"
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "J1": {
+    "basis": {
+      "manufacturer": "EVERCOM",
+      "mpn": "5301-8P8C",
+      "evidence": "pcb/rev3c/validation/placement-datum-sources.json",
+      "sha256": "8629c3a9e1349b26b58f77c5207dd9aa3254f77319f18036f72d83828dc5057d",
+      "source_url": "https://chinarj45.com/uploads/20260211/99f6f1d1acfb5da691ec9e117bc8ba1c.pdf",
+      "datum_description": "EVERCOM5301-880XXX RevA2025-09-23 nominal unshielded8P8C family; STEP body bounds x[-3.155,12.045],y[-14.35,3.70]. STEP Y mirrors footprint Y, giving local footprint body centre(4.445,5.325). Full material/plating suffix remains unverified."
+    },
+    "local_offset_kicad_mm": [
+      4.445,
+      5.325
+    ],
+    "native_cpl_anchor_mm": [
+      13.97,
+      -6.8567
+    ],
+    "rotation_deg": -90.0,
+    "center_cpl_mm": [
+      8.645,
+      -11.3017
+    ],
+    "footprint": "OnionStraws:RJ45_EVERCOM_5301-8P8C_Horizontal"
+  },
+  "J5": {
+    "basis": "midpoint of first/last native pin centers",
+    "end_pins_kicad_mm": [
+      [
+        56.1707,
+        1.9475
+      ],
+      [
+        40.9307,
+        1.9475
+      ]
+    ],
+    "native_cpl_anchor_mm": [
+      56.1707,
+      -1.9475
+    ],
+    "rotation_deg": 0.0,
+    "center_cpl_mm": [
+      48.5507,
+      -1.9475
+    ],
+    "footprint": "GEA_Rev3C:Socket_1x07_P2.54mm_HCTL_PM254"
+  },
+  "J6": {
+    "basis": "midpoint of first/last native pin centers",
+    "end_pins_kicad_mm": [
+      [
+        40.9307,
+        17.1875
+      ],
+      [
+        56.1707,
+        17.1875
+      ]
+    ],
+    "native_cpl_anchor_mm": [
+      40.9307,
+      -17.1875
+    ],
+    "rotation_deg": 180.0,
+    "center_cpl_mm": [
+      48.5507,
+      -17.1875
+    ],
+    "footprint": "GEA_Rev3C:Socket_1x07_P2.54mm_HCTL_PM254"
+  },
+  "J7": {
+    "basis": "midpoint of first/last native pin centers",
+    "end_pins_kicad_mm": [
+      [
+        35.375,
+        21.585
+      ],
+      [
+        35.375,
+        13.965
+      ]
+    ],
+    "native_cpl_anchor_mm": [
+      35.375,
+      -21.585
+    ],
+    "rotation_deg": 180.0,
+    "center_cpl_mm": [
+      35.375,
+      -17.775
+    ],
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "routed_freeze": {
+    "board_sha256": "d79f36a9328579089de80d038f30a9800d49fd34d2d4c99e2f50f027bf5d7330",
+    "native_zones": {
+      "F.Cu": {
+        "polygons": 27,
+        "sha256": "039f11144fd92c3d6f9ca50c2a32c0a5d1229cadee1c0100bbec6e5373c48ab0"
+      },
+      "B.Cu": {
+        "polygons": 20,
+        "sha256": "4d083c27dea2286d72f7a9d04b180bbdd392f4b2771c96aea7a0b31a7cad8295"
+      },
+      "In1.Cu": {
+        "polygons": 18,
+        "sha256": "1e4cec6da9a26173eadf2c02f1e0abfef007e9a17e6d27456e1a5741a4a655c9"
+      },
+      "In2.Cu": {
+        "polygons": 24,
+        "sha256": "afa3b2bf1af2c17ea65ee22fc21c978665ae4bcdea846c3c79a616221a6c7521"
+      }
+    },
+    "power_and_ground_land_track_and_via_digest": "8b862e5360112d4b9b96686d30840333401af7c09c74a0b5d66ccc23b3f82d8a"
+  },
+  "final_named_review": {
+    "board_sha256": "8e3b9a4e043446e6ad1a2b15b1e572fd0d9dcf400ecf4912eb25e60f47b80b73",
+    "native_zones": {
+      "F.Cu": {
+        "polygons": 27,
+        "sha256": "039f11144fd92c3d6f9ca50c2a32c0a5d1229cadee1c0100bbec6e5373c48ab0"
+      },
+      "B.Cu": {
+        "polygons": 20,
+        "sha256": "4d083c27dea2286d72f7a9d04b180bbdd392f4b2771c96aea7a0b31a7cad8295"
+      },
+      "In1.Cu": {
+        "polygons": 18,
+        "sha256": "1e4cec6da9a26173eadf2c02f1e0abfef007e9a17e6d27456e1a5741a4a655c9"
+      },
+      "In2.Cu": {
+        "polygons": 24,
+        "sha256": "afa3b2bf1af2c17ea65ee22fc21c978665ae4bcdea846c3c79a616221a6c7521"
+      }
+    },
+    "power_and_ground_land_track_and_via_digest": "8b862e5360112d4b9b96686d30840333401af7c09c74a0b5d66ccc23b3f82d8a"
+  },
+  "same_extracted_power_geometry_and_filled_ground_polygons": true
+}
