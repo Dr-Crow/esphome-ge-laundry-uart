@@ -1,0 +1,93 @@
+{
+  "centers_mm": [
+    [
+      11.75,
+      2.85
+    ],
+    [
+      25.0,
+      22.5
+    ],
+    [
+      46.0,
+      18.0
+    ]
+  ],
+  "pcb_underside_z_mm": 3.65,
+  "disc_mm": [
+    8,
+    2
+  ],
+  "glue_allowance_mm": 0.15,
+  "rim_mm": [
+    8.4,
+    10.2,
+    1.25
+  ],
+  "floor_mm": 1.4,
+  "models": {
+    "lid-c6-fpc-open": 0.279,
+    "lid-c6-onboard-open": 0.279,
+    "lid-c6-external-closed": 0.279,
+    "lid-c3-external-closed": 0.279,
+    "lid-c6-onboard-closed": 0.279,
+    "lid-c6-fpc-closed": 0.279,
+    "lid-c3-fpc-closed": 0.279,
+    "lid-c6-external-open": 0.279,
+    "lid-c3-fpc-open": 0.279,
+    "lid-c3-external-open": 0.279
+  },
+  "checks": [
+    {
+      "xy": [
+        11.75,
+        2.85
+      ],
+      "minimum_to_THT_pad_bounds_xy_mm": 1.106,
+      "nearest_THT": "J1.",
+      "minimum_to_underboard_model_xy_mm": 4.513,
+      "nearest_rear_pad": "TP4.1",
+      "bare_board_clearance_above_glued_disc_mm": 1.5,
+      "to_FPC_mm": 5.7583,
+      "to_C6_ceramic_mm": 28.6715
+    },
+    {
+      "xy": [
+        25.0,
+        22.5
+      ],
+      "minimum_to_THT_pad_bounds_xy_mm": 2.761,
+      "nearest_THT": "J1.2",
+      "minimum_to_underboard_model_xy_mm": 3.573,
+      "nearest_rear_pad": "TP14.1",
+      "bare_board_clearance_above_glued_disc_mm": 1.5,
+      "to_FPC_mm": 20.474,
+      "to_C6_ceramic_mm": 18.6824
+    },
+    {
+      "xy": [
+        46.0,
+        18.0
+      ],
+      "minimum_to_THT_pad_bounds_xy_mm": 0.962,
+      "nearest_THT": "J5.5",
+      "minimum_to_underboard_model_xy_mm": 2.035,
+      "nearest_rear_pad": "J5.5",
+      "bare_board_clearance_above_glued_disc_mm": 1.5,
+      "to_FPC_mm": 16.2045,
+      "to_C6_ceramic_mm": 15.7853
+    }
+  ],
+  "bounds_mm": [
+    -2.4000000999999997,
+    -5.0000001,
+    -1.4,
+    64.7440001,
+    30.4320001,
+    16.94
+  ],
+  "stl_triangles": 7170,
+  "step_sha256": "64ba51152dc81c833690bb355730d147ee157ea93a23a75ffe2f041ac2ccbf42",
+  "stl_sha256": "d85223084ebe9d2a620cb48ef544193d77394d8dc8049a35017cc2d69a3ea95c",
+  "scope": "Nominal CAD only. Pad discs use half-diagonal bounds plus a 5.25 mm radial ring screen. Bare underside probe lands are vertically separated. Check sticking force through the floor, adhesive cure, actual pin tails, clearances, radio range and converter operation with magnets fitted."
+}

@@ -6,7 +6,7 @@ Choose a lid for the installed XIAO, the antenna, and USB access. Choose a base 
 
 1. Print one frosted white or clear lid. Choose **c3-external** or **c6-external** for the side SMA, **c3-fpc** or **c6-fpc** for an internal flat antenna, or **c6-onboard** for the module’s ceramic antenna. The C3 needs an antenna connected to its miniature socket.
 2. Choose **open** to plug a cable into the assembled case, or **closed** for a continuous wall at the USB end. The closed version needs its lid removed for USB service. Disconnect the appliance lead and any powered debug equipment before connecting a computer.
-3. Print **base-plain**, **base-glue**, or **base-embedded** in smoky black. Print one each of **D4-WIFI**, **D5-AUX**, and **D6-BUS** in undyed clear. The light guides and printed BOOT/RESET controls stay in the lid. The three light guides are separate pieces.
+3. Print **base-common** in smoky black for either an empty base or top-loaded glue-in magnets. Choose **base-embedded** only for the pause-print option. Print one each of **D4-WIFI**, **D5-AUX**, and **D6-BUS** in undyed clear. The light guides and printed BOOT/RESET controls stay in the lid. The three light guides are separate pieces.
 4. Consult the button-fit section before choosing the stack-height variant. The STL download buttons in the Atlas select the nominal 11.00 mm version. STEP and STL use assembly coordinates in millimetres. Orient each part appropriately in the slicer.
 
 ## Connector openings
@@ -29,7 +29,11 @@ The Atlas **Explode** control lifts the carrier and lid for inspection. It hides
 
 ## Magnet bases
 
-The plain floor is the simplest option. The two magnetic bases add 2.6 mm beneath the original bottom surface. Each takes three **8 × 2 mm** discs supplied separately. The glue-in version has underside pockets. Check adhesive compatibility with the printed material and degrease according to the adhesive supplier’s directions. For a commercial resin print, choose plain or glue-in.
+The standard print is **base-common.stl**. Three integral circular rims rise 1.25 mm from the inside of the original floor. The inside diameter is 8.4 mm. The outside floor stays smooth and the assembled exterior remains 67.144 × 35.432 × 31.9 mm. Leave the rings empty or install three separately purchased 8 × 2 mm discs in the same print.
+
+For magnets, dry-fit the discs with the PCB out. Apply a small amount of adhesive suitable for the magnet coating and printed material to each seat, press the disc flat, and let it cure fully. Check that all three discs are secure, then lower the PCB onto its locating pegs and close the lid. The 1.4 mm plastic floor separates the magnets from the appliance. Check holding force and sliding on the intended surface before relying on it. Check radio range and power-converter behavior on the fitted prototype.
+
+The modeled 2.0 mm disc and 0.15 mm cured glue leave **1.50 mm** below the carrier. Both registered module assemblies and through-hole pad envelopes were screened at all three rings. Inspect actual lead lengths, solder and glue height before closing the first print. The two original PCB support posts still carry the board. A disc or rim touching the PCB indicates a fit problem. For a manufacturer-printed case with magnets, use this top-loading common base. The previously published smooth base and underside-pocket base remain in the archive as historical options.
 
 The embedded design has enclosed cavities for a paused filament print. Slice with the bottom down. Check the layer preview and pause after the pockets are tall enough for the actual magnets and before their first roof layer. Seat each disc below the nozzle path, secure it against movement, and resume. Test for pull-out, slip, clearance, and radio performance on the actual mounting surface. Keep loose magnets away from children.
 
@@ -55,7 +59,7 @@ These are three single-color LEDs driven by separate PWM channels. Firmware can 
 
 ## CAD checks and rebuild
 
-The archive contains 36 matching STEP/STL pairs, the assembly fit reports and editable generators. The checks read the exported files back, tested closure on all 30 nominal configurations, and compared lid geometry against the registered connector, antenna and guide models. Slight contact at the existing friction detents and the modeled external washer seating face is documented in the evidence. For detailed stack measurements and independent calibration of BOOT and RESET tips, see MECHANICAL.md in the archive.
+The archive contains the common base plus the previous 36 matching STEP/STL pairs, the assembly fit reports and editable generators. The checks read the exported files back, tested closure on all 30 nominal configurations, and compared lid geometry against the registered connector, antenna and guide models. Slight contact at the existing friction detents and the modeled external washer seating face is documented in the evidence. For detailed stack measurements and independent calibration of BOOT and RESET tips, see MECHANICAL.md in the archive.
 
 For a rebuild, extract the pinned [Rev 3N stock](https://github.com/Dr-Crow/esphome-ge-laundry-uart/tree/f38f94cb06475664713c0ba7486d475deff526b8/case/rev3n), [side hardware](https://github.com/Dr-Crow/esphome-ge-laundry-uart/tree/8a5627ce148d87886fdb38be22e918d268d4de7f/case/rev3n-g1-side) and [direct-SMA case](https://github.com/Dr-Crow/esphome-ge-laundry-uart/tree/e98fee6e2c0d07b72de6eb859e29880cd86a6a4f/case/rev3n-g1-simple) ZIPs. Set GE_CASE_INPUTS to a directory containing stock/3N/common-base.step, prior/reference/ and simple/build.py from those archives. In a Python environment with cadquery-ocp and NumPy, use these commands from the archive root.
 
@@ -63,4 +67,10 @@ For a rebuild, extract the pinned [Rev 3N stock](https://github.com/Dr-Crow/esph
 python source/build_family.py models --stack 10.35 11.00 11.65
 python source/validate_family.py models
 python source/integrated_fit.py models
+```
+
+The base update is a postprocess on the exported plain base. The exact common-base STEP, STL, CAD checks and generator are included. After the original family build, run the following command from the archive root.
+
+```sh
+python source/common_base.py models/base-plain.step models/base-common
 ```
