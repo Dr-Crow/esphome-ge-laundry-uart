@@ -1,0 +1,77 @@
+{
+  "purpose": "prototype-only solid-wall candidate; not an order release",
+  "source_base_sha256": "bc6d8876046beb4f218c38e03648913bf62b9b39d7db45b49fed3aad7df57386",
+  "base": {
+    "outer_y_mm": -3.25,
+    "lower_inner_y_mm": -1.2,
+    "carrier_edge_clearance_mm": 1.2,
+    "lower_outer_y_mm": -3.0,
+    "lower_wall_thickness_mm": 1.8,
+    "new_material_to_carrier_box_intersection_mm3": 0.0
+  },
+  "lid": {
+    "outer_y_mm": -3.25,
+    "inner_y_mm": -2.02,
+    "wall_thickness_mm": 1.23,
+    "note": "No FPC/roof/feed/coax translation. External SMA barrel needs only an axial-length/outer-face recheck, not a Y-axis move."
+  },
+  "base_inner_region_added_material_mm3": 68.6,
+  "mesh_watertight": {
+    "base": true,
+    "c3-external": true,
+    "c3-fpc": true,
+    "c6-external": true,
+    "c6-fpc": true,
+    "c6-onboard": true
+  },
+  "cases": {
+    "c3-external": {
+      "source_sha256": "bbe8e7184238c63d98f997898f040b9888cd70d9e99dc59863e41c88e749e768",
+      "native_valid": true,
+      "lid_outer_y_mm": -3.25,
+      "lid_inner_wall_unchanged_region_delta_mm3": 0.0,
+      "closure_before_mm3": 0.279,
+      "closure_after_mm3": 0.279
+    },
+    "c3-fpc": {
+      "source_sha256": "16fcf4c72e06505b26cb6a8e9fc396ceab8f69762f9997ad04ea8cdb4f6f30d4",
+      "native_valid": true,
+      "lid_outer_y_mm": -3.25,
+      "lid_inner_wall_unchanged_region_delta_mm3": 0.0,
+      "closure_before_mm3": 0.279,
+      "closure_after_mm3": 0.279
+    },
+    "c6-external": {
+      "source_sha256": "6548ec260a1d3b34d63889cc5c82c299d10e81a20dec6cb855a06ca1e7a8892f",
+      "native_valid": true,
+      "lid_outer_y_mm": -3.25,
+      "lid_inner_wall_unchanged_region_delta_mm3": 0.0,
+      "closure_before_mm3": 0.279,
+      "closure_after_mm3": 0.279
+    },
+    "c6-fpc": {
+      "source_sha256": "cfd0ebfe93d28dc23c7766dea23514390057eccc5f47a95ce0ed27a688cfbd07",
+      "native_valid": true,
+      "lid_outer_y_mm": -3.25,
+      "lid_inner_wall_unchanged_region_delta_mm3": 0.0,
+      "closure_before_mm3": 0.279,
+      "closure_after_mm3": 0.279
+    },
+    "c6-onboard": {
+      "source_sha256": "51cffe59762eeb2e93e65b7f19fd9aac9251f51848e02d3156e3a14754103b5e",
+      "native_valid": true,
+      "lid_outer_y_mm": -3.25,
+      "lid_inner_wall_unchanged_region_delta_mm3": 0.0,
+      "closure_before_mm3": 0.279,
+      "closure_after_mm3": 0.279
+    }
+  },
+  "output_sha256": {
+    "c3-external.step": "364159ad128d38e2141963bdb6410f28a03d90462d0a40de5133568a1fbf528f",
+    "c3-fpc.step": "8d635a60fd306ad30f2ab5343934b4b87cecf2fc279d3b41df02c417d993944e",
+    "c6-external.step": "756e6314d77bbdd3424ae63100bea82a09cf3daceb8e0d62b45ddb7f95bc5481",
+    "c6-fpc.step": "e8e613725b048fb28ea9c0f7a1f3a5a6fc2fc525f4e714933b896a3c5274a7ad",
+    "c6-onboard.step": "d84ddbaa5349cc1a01b7358cfe5a1e489122e6a595f1221daf78654e0ab2bd72",
+    "common-base.step": "5ac9d080608d1361dd659edc97e215684849521b94c1d9e4c6eb2361b8dd2818"
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "purpose": "plain solid USB prototype; not a release or order",
+  "source": {
+    "base": "/tmp/ge-simple2/width/common-base-rj45-fpc-1p30/common-base.step",
+    "base_sha256": "457b1b5f98d6274143a6b4a5a94df053ba45e6a43923a520a9a584b50f569c3b",
+    "lids": {
+      "c3-external": "a7e8cba183d72db4d59b9ec592ea941285e7c34f2b37a4f5397093f76329aab5",
+      "c3-fpc": "7b75f84fc162ced6fdfe8fffdf0edea8e085014dc2ce188d41aad6708577323c",
+      "c6-external": "4f7e8642fdde2b255559a4f97c94faac484685fc2b6180893d16697c1ca2fbf2",
+      "c6-fpc": "960d767fd0fe606b6452d5c74f1ecd59e14f6144f9549e7cf88c55db9a92b066",
+      "c6-onboard": "7decc34b0fce4faa680756e8582d87ecbd613efbfd0de807a3f8c6a7ed35cad2"
+    }
+  },
+  "datums": {
+    "source_base_bounds_mm": [
+      -2.42,
+      -3.7,
+      -1.4,
+      64.744,
+      30.432,
+      16.94
+    ],
+    "output_base_bounds_mm": [
+      -2.42,
+      -3.7,
+      -1.4,
+      64.744,
+      30.432,
+      8.9
+    ],
+    "source_width_mm": 34.132,
+    "board_carrier_xyz_mm": [
+      0,
+      59.944,
+      0,
+      27.432,
+      3.65,
+      5.25
+    ],
+    "note": "Supplied source is 34.132 mm wide (Y=-3.700..30.432); no width transform was applied."
+  },
+  "base_screen_removed_mm3": 166.32513,
+  "base_screen_removed_to_board_mm3": 0.0,
+  "cases": {
+    "c3-external": {
+      "chip": "c3",
+      "native_valid": true,
+      "single_solid": true,
+      "added_plain_wall_mm3": 400.005479,
+      "removed_usb_features_mm3": 223.438941,
+      "added_plain_wall_to_board_mm3": 0.0,
+      "control_motion_zone_change_mm3": 0.0,
+      "uniform_end_wall_probe": {
+        "x_thickness_mm": 1.8,
+        "probe_volume_mm3": 386.6904,
+        "expected_full_volume_mm3": 386.6904,
+        "delta_mm3": -0.0
+      },
+      "closure_before_mm3": 0.279,
+      "closure_after_mm3": 0.279,
+      "closure_delta_mm3": 0.0,
+      "closure_location_bounds_mm": [
+        10.0,
+        -2.05,
+        7.25,
+        51.944,
+        28.782,
+        8.3
+      ],
+      "rj45_body_clearance_mm": 0.5,
+      "rj45_guard_clearance_mm": 0.41,
+      "usb_plug_gauge_intersection_mm3": 206.87625,
+      "module_installation_sweep_contacts": {
+        "-0.65": 0,
+        "0.0": 0,
+        "0.65": 0
+      }
+    },
+    "c3-fpc": {
+      "chip": "c3",
+      "native_valid": true,
+      "single_solid": true,
+      "added_plain_wall_mm3": 400.005479,
+      "removed_usb_features_mm3": 223.438941,
+      "added_plain_wall_to_board_mm3": 0.0,
+      "control_motion_zone_change_mm3": 0.0,
+      "uniform_end_wall_probe": {
+        "x_thickness_mm": 1.8,
+        "probe_volume_mm3": 386.6904,
+        "expected_full_volume_mm3": 386.6904,
+        "delta_mm3": -0.0
+      },
+      "closure_before_mm3": 0.279,
+      "closure_after_mm3": 0.279,
+      "closure_delta_mm3": 0.0,
+      "closure_location_bounds_mm": [
+        10.0,
+        -2.05,
+        7.25,
+        51.944,
+        28.782,
+        8.3
+      ],
+      "rj45_body_clearance_mm": 0.5,
+      "rj45_guard_clearance_mm": 0.41,
+      "usb_plug_gauge_intersection_mm3": 206.87625,
+      "module_installation_sweep_contacts": {
+        "-0.65": 0,
+        "0.0": 0,
+        "0.65": 0
+      }
+    },
+    "c6-external": {
+      "chip": "c6",
+      "native_valid": true,
+      "single_solid": true,
+      "added_plain_wall_mm3": 398.001387,
+      "removed_usb_features_mm3": 187.499465,
+      "added_plain_wall_to_board_mm3": 0.0,
+      "control_motion_zone_change_mm3": 0.0,
+      "uniform_end_wall_probe": {
+        "x_thickness_mm": 1.8,
+        "probe_volume_mm3": 386.6904,
+        "expected_full_volume_mm3": 386.6904,
+        "delta_mm3": -0.0
+      },
+      "closure_before_mm3": 0.279,
+      "closure_after_mm3": 0.279,
+      "closure_delta_mm3": 0.0,
+      "closure_location_bounds_mm": [
+        10.0,
+        -2.05,
+        7.25,
+        51.944,
+        28.782,
+        8.3
+      ],
+      "rj45_body_clearance_mm": 0.5,
+      "rj45_guard_clearance_mm": 0.41,
+      "usb_plug_gauge_intersection_mm3": 206.87625,
+      "module_installation_sweep_contacts": {
+        "-0.65": 0,
+        "0.0": 0,
+        "0.65": 0
+      }
+    },
+    "c6-fpc": {
+      "chip": "c6",
+      "native_valid": true,
+      "single_solid": true,
+      "added_plain_wall_mm3": 398.001387,
+      "removed_usb_features_mm3": 187.499465,
+      "added_plain_wall_to_board_mm3": 0.0,
+      "control_motion_zone_change_mm3": 0.0,
+      "uniform_end_wall_probe": {
+        "x_thickness_mm": 1.8,
+        "probe_volume_mm3": 386.6904,
+        "expected_full_volume_mm3": 386.6904,
+        "delta_mm3": -0.0
+      },
+      "closure_before_mm3": 0.279,
+      "closure_after_mm3": 0.279,
+      "closure_delta_mm3": 0.0,
+      "closure_location_bounds_mm": [
+        10.0,
+        -2.05,
+        7.25,
+        51.944,
+        28.782,
+        8.3
+      ],
+      "rj45_body_clearance_mm": 0.5,
+      "rj45_guard_clearance_mm": 0.41,
+      "usb_plug_gauge_intersection_mm3": 206.87625,
+      "module_installation_sweep_contacts": {
+        "-0.65": 0,
+        "0.0": 0,
+        "0.65": 0
+      }
+    },
+    "c6-onboard": {
+      "chip": "c6",
+      "native_valid": true,
+      "single_solid": true,
+      "added_plain_wall_mm3": 398.001387,
+      "removed_usb_features_mm3": 187.499465,
+      "added_plain_wall_to_board_mm3": 0.0,
+      "control_motion_zone_change_mm3": 0.0,
+      "uniform_end_wall_probe": {
+        "x_thickness_mm": 1.8,
+        "probe_volume_mm3": 386.6904,
+        "expected_full_volume_mm3": 386.6904,
+        "delta_mm3": -0.0
+      },
+      "closure_before_mm3": 0.279,
+      "closure_after_mm3": 0.279,
+      "closure_delta_mm3": 0.0,
+      "closure_location_bounds_mm": [
+        10.0,
+        -2.05,
+        7.25,
+        51.944,
+        28.782,
+        8.3
+      ],
+      "rj45_body_clearance_mm": 0.5,
+      "rj45_guard_clearance_mm": 0.41,
+      "usb_plug_gauge_intersection_mm3": 206.87625,
+      "module_installation_sweep_contacts": {
+        "-0.65": 0,
+        "0.0": 0,
+        "0.65": 0
+      }
+    }
+  },
+  "exports_sha256": {
+    "c3-external-plain-usb.step": "bc09f9c654eb4725e06502a5f6605d2769919358d2bc3caacdf7b8c8d7ab1cc9",
+    "c3-fpc-plain-usb.step": "5ab8e187d53a96b97bf8b4a4da93306cef954e3462d1a4ef4ff4bf863de0f687",
+    "c6-external-plain-usb.step": "63e68366f31ef6e1e661dfc1fedb439b4443760d979535a4d7458fbdba890071",
+    "c6-fpc-plain-usb.step": "166c73419ef94d372e86b4fb4571a4ed6a47ba76d54c851d128f0b69d79a4e4c",
+    "c6-onboard-plain-usb.step": "a0f043a1b02b743f867649d1b52cfe6be29d07f9ab1969602b8ad7204eba8771",
+    "common-base-plain-usb.step": "a29df35553457dc90b187d688ddc96f01c58de4deb7bde82852c5f4b6f70c849",
+    "c3-external-plain-usb.stl": "ce0184345cdc6d078d124d3a6b281ae0a785b9cc31e2d70d663a923a1c2ffe1e",
+    "c3-fpc-plain-usb.stl": "cd84269d12182bfbb96fd561ef0743964d71803a543e424d7ad537df02eaf518",
+    "c6-external-plain-usb.stl": "7b3c06a099974bea91bfc4520024b0032429bf3ca40d64c83b1ddfdd1bb46e39",
+    "c6-fpc-plain-usb.stl": "e6b0467fbf5fd7c6b8b71e113402b4ee78f35efa0d258dfbd3ee547719b8d0c2",
+    "c6-onboard-plain-usb.stl": "dc1e65c4a9af235bf2d7e0017eb2396198888fc1415fb78d3d683edf298d37f7",
+    "common-base-plain-usb.stl": "d3cfcc1ed83aab1cab251aa3945a4322be6ad1495d2683d721728b7ea67ebfdd"
+  }
+}

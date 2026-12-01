@@ -1,0 +1,24 @@
+{
+  "invalid_void_in_wall_mm3__and_leftover_projections_in_center_lane_mm3": {
+    "lid-c6-external-closed": [
+      0.0,
+      0.0
+    ],
+    "lid-c3-external-closed": [
+      0.0,
+      0.0
+    ],
+    "lid-c6-onboard-closed": [
+      0.0,
+      0.0
+    ],
+    "lid-c6-fpc-closed": [
+      0.0,
+      0.0
+    ],
+    "lid-c3-fpc-closed": [
+      0.0,
+      0.0
+    ]
+  }
+}

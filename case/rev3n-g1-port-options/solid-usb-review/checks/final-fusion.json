@@ -1,0 +1,62 @@
+{
+  "c3-external": {
+    "no_clip_step": "364159ad128d38e2141963bdb6410f28a03d90462d0a40de5133568a1fbf528f",
+    "guide_step": "35196535b2c8716118b62a398bb5437b30f128699d5dab0d257affcfd4f1c5e2",
+    "root_overlap_mm3": 7.99122,
+    "clip_bounds": [
+      10.85,
+      -3.23,
+      18.45,
+      13.15,
+      3.6,
+      28.75
+    ],
+    "final_step_sha256": "0dc0b50df34f18cc57a46234fc03688a2695f802b0f650654e32aa983674bb75"
+  },
+  "c3-fpc": {
+    "no_clip_step": "3bba9c2832b300490cd370e2bbfce72c4ccea7f3428d5b7181d47215795e5002",
+    "guide_step": "35196535b2c8716118b62a398bb5437b30f128699d5dab0d257affcfd4f1c5e2",
+    "root_overlap_mm3": 7.99122,
+    "clip_bounds": [
+      10.85,
+      -3.23,
+      18.45,
+      13.15,
+      3.6,
+      28.75
+    ],
+    "final_step_sha256": "62e6758eac99417ae20f978fddd4b85eef70bff0ad50d5915c8386d110f9f8d8"
+  },
+  "c6-external": {
+    "no_clip_step": "756e6314d77bbdd3424ae63100bea82a09cf3daceb8e0d62b45ddb7f95bc5481",
+    "guide_step": "35196535b2c8716118b62a398bb5437b30f128699d5dab0d257affcfd4f1c5e2",
+    "root_overlap_mm3": 8.03802,
+    "clip_bounds": [
+      10.85,
+      -3.23,
+      18.45,
+      13.15,
+      3.6,
+      28.75
+    ],
+    "final_step_sha256": "29ab64a4cca154f3d31a6480beefdc76bc0aebf2c2309eb730dbac33b5ee610a"
+  },
+  "c6-fpc": {
+    "no_clip_step": "e8e613725b048fb28ea9c0f7a1f3a5a6fc2fc525f4e714933b896a3c5274a7ad",
+    "guide_step": "35196535b2c8716118b62a398bb5437b30f128699d5dab0d257affcfd4f1c5e2",
+    "root_overlap_mm3": 7.99122,
+    "clip_bounds": [
+      10.85,
+      -3.23,
+      18.45,
+      13.15,
+      3.6,
+      28.75
+    ],
+    "final_step_sha256": "b01e044ca02ccf9ec0faea9194052a37a8797cf34a0f66742c07db3a591206f4"
+  },
+  "c6-onboard": {
+    "no_clip_step": "d84ddbaa5349cc1a01b7358cfe5a1e489122e6a595f1221daf78654e0ab2bd72",
+    "final_step_sha256": "3ef99a2d7b2cf5327c425a8b59fa19fe3d73464bf6e00294a765bade89c491a4"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "purpose": "prototype-only solid-wall candidate; not an order release",
+  "source_base_sha256": "bc6d8876046beb4f218c38e03648913bf62b9b39d7db45b49fed3aad7df57386",
+  "base": {
+    "outer_y_mm": -3.25,
+    "lower_inner_y_mm": -1.2,
+    "carrier_edge_clearance_mm": 1.2,
+    "lower_outer_y_mm": -3.0,
+    "lower_wall_thickness_mm": 1.8,
+    "new_material_to_carrier_box_intersection_mm3": 0.0
+  },
+  "lid": {
+    "outer_y_mm": -3.25,
+    "inner_y_mm": -2.02,
+    "wall_thickness_mm": 1.23,
+    "note": "No FPC/roof/feed/coax translation. External SMA barrel needs only an axial-length/outer-face recheck, not a Y-axis move."
+  },
+  "base_inner_region_added_material_mm3": 68.6,
+  "mesh_watertight": {
+    "base": true,
+    "c3-external": true
+  },
+  "cases": {
+    "c3-external": {
+      "source_sha256": "bbe8e7184238c63d98f997898f040b9888cd70d9e99dc59863e41c88e749e768",
+      "native_valid": true,
+      "lid_outer_y_mm": -3.25,
+      "lid_inner_wall_unchanged_region_delta_mm3": 0.0,
+      "closure_before_mm3": 0.279,
+      "closure_after_mm3": 0.279
+    }
+  },
+  "output_sha256": {
+    "c3-external.step": "73f8848192ab2dd92a9887e747b29d55e4862ea7b03d05420a8f815e999e1e9a",
+    "c3-fpc.step": "3bba9c2832b300490cd370e2bbfce72c4ccea7f3428d5b7181d47215795e5002",
+    "c6-external.step": "96492d8cc905429326cc9123fabb4b7746ba8d6b21d31ff4210c3d7154770d4d",
+    "c6-fpc.step": "51377ca9e8c5955023d3c6f2e446e962904fe854267b2faa4b2b02dd11730af0",
+    "c6-onboard.step": "d84ddbaa5349cc1a01b7358cfe5a1e489122e6a595f1221daf78654e0ab2bd72",
+    "common-base.step": "585bf06bf0dc8a71e9a7860e0dc1e576fd2899ae9ded64c1aaefb569138d65b5"
+  }
+}
