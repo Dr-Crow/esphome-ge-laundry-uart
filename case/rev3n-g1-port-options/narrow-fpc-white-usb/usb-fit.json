@@ -1,0 +1,36 @@
+{
+  "c3": {
+    "USB_end_vertical_stroke_mm": 35,
+    "module_stack_mm_and_contacts": {
+      "10.35": 0,
+      "11.0": 0,
+      "11.65": 0
+    },
+    "plug_gauge_to_lid_mm": 0.3374,
+    "plug_gauge_to_base_mm": 7.6554,
+    "closure_intersection_mm3": 0.279,
+    "parent_closure_intersection_mm3": 0.279,
+    "exterior_mm": [
+      67.144,
+      34.432,
+      31.9
+    ]
+  },
+  "c6": {
+    "USB_end_vertical_stroke_mm": 35,
+    "module_stack_mm_and_contacts": {
+      "10.35": 0,
+      "11.0": 0,
+      "11.65": 0
+    },
+    "plug_gauge_to_lid_mm": 0.3374,
+    "plug_gauge_to_base_mm": 7.6554,
+    "closure_intersection_mm3": 0.279,
+    "parent_closure_intersection_mm3": 0.279,
+    "exterior_mm": [
+      67.144,
+      34.432,
+      31.9
+    ]
+  }
+}
