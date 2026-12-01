@@ -11,6 +11,8 @@ Choose a lid for the installed XIAO, the antenna, and USB access. Choose a base 
 
 ## Connector openings
 
+![Unplugged RJ45 and USB-C ends before and after the change](port-comparison.png)
+
 The appliance end has a contoured lip beside and above the RJ45 body, a blind return below the board, and a lower pocket for the latch guard. The open USB end admits the molded cable shoulder and has a narrower opening at the metal receiver. Running clearance accommodates cable overmolds, plug release and the supported socket stack. Choose the solid USB wall for the least exposure. The PCB, appliance jack, module sockets and USB receptacle are unchanged.
 
 CAD clearance or an obstructed sightline does not establish protection against cooking oil, dust, drips or cleaning fluid. The appliance jack still has an open contact cavity and the shells have a seam and printed button slots. Keep the unit away from splash and drip paths. No IP rating, gasket test or environmental qualification is claimed.
