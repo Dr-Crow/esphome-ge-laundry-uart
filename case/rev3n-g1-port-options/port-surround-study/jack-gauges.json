@@ -1,0 +1,41 @@
+{
+  "base-trial": {
+    "sha256": "1283571c04437dbc8233b1e46524ddba406865de5bcd6c72aa8b0f5347fc6111",
+    "measurements": {
+      "body": {
+        "min_clearance_mm": 0.5,
+        "overlap_mm3": 0.0
+      },
+      "guard": {
+        "min_clearance_mm": 0.41,
+        "overlap_mm3": 0.0
+      }
+    }
+  },
+  "lid-c3-trial": {
+    "sha256": "b1154e9c3113318f3c2abeeb4ea7d0905c4025fe7925cdb4e35b26d8cdeb20a0",
+    "measurements": {
+      "body": {
+        "min_clearance_mm": 0.5,
+        "overlap_mm3": 0.0
+      },
+      "guard": {
+        "min_clearance_mm": 3.4,
+        "overlap_mm3": 0.0
+      }
+    }
+  },
+  "lid-c6-trial": {
+    "sha256": "0aafbab6b7ff5e7c9ee0e9f91be4aa0130fe0bd776122df6d085c30931a007af",
+    "measurements": {
+      "body": {
+        "min_clearance_mm": 0.5,
+        "overlap_mm3": 0.0
+      },
+      "guard": {
+        "min_clearance_mm": 3.4,
+        "overlap_mm3": 0.0
+      }
+    }
+  }
+}
