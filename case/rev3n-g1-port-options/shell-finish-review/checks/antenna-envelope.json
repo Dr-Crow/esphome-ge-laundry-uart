@@ -1,0 +1,17 @@
+{
+  "common-base.step": {
+    "envelope_clearance_before_mm": 0.36,
+    "envelope_clearance_after_mm": 0.36,
+    "interference_after_mm3": 0.0
+  },
+  "lid-c3-fpc-closed.step": {
+    "envelope_clearance_before_mm": 0.2625,
+    "envelope_clearance_after_mm": 0.2625,
+    "interference_after_mm3": 0.0
+  },
+  "lid-c6-fpc-closed.step": {
+    "envelope_clearance_before_mm": 0.2625,
+    "envelope_clearance_after_mm": 0.2625,
+    "interference_after_mm3": 0.0
+  }
+}

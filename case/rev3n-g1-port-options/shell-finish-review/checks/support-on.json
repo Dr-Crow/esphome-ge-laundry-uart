@@ -1,0 +1,101 @@
+{
+  "tool": "PrusaSlicer 2.9.7",
+  "nozzle_mm": 0.4,
+  "layer_mm": 0.2,
+  "supports": true,
+  "material": "PETG",
+  "walls": 3,
+  "fill_percent": 15,
+  "parts": {
+    "D4-WIFI": {
+      "source_sha256": "511869aa146d0017a65f381c8ab0a39a4bc620f2ab79413880245056e5b03c88",
+      "orientation": "as supplied on bed",
+      "layers": 18,
+      "time": "1m 38s",
+      "grams": 0.14,
+      "alert": null,
+      "same_material_supports": true
+    },
+    "D5-AUX": {
+      "source_sha256": "2e294beb6fe33699a74d7f31091dc3d07927de43772ba4bf453c6f38724971f4",
+      "orientation": "as supplied on bed",
+      "layers": 15,
+      "time": "1m 23s",
+      "grams": 0.13,
+      "alert": null,
+      "same_material_supports": true
+    },
+    "D6-BUS": {
+      "source_sha256": "8fb7081691a6b51d006b5743096b0c6dedc36d69e8b71cf1fcfecb58fd9f300c",
+      "orientation": "as supplied on bed",
+      "layers": 14,
+      "time": "1m 33s",
+      "grams": 0.15,
+      "alert": null,
+      "same_material_supports": true
+    },
+    "common-base": {
+      "source_sha256": "a95119ae82365bce0f5eae845f9d90486ed3f7f2aba23466a669414e05220632",
+      "orientation": "as supplied on bed",
+      "layers": 63,
+      "time": "49m 23s",
+      "grams": 7.41,
+      "alert": null,
+      "same_material_supports": true
+    },
+    "guide-carrier": {
+      "source_sha256": "eef0015bb20ba89b8046354d0f6827bbd45dabb0dfa511b62d01388083c86de4",
+      "orientation": "as supplied on bed",
+      "layers": 35,
+      "time": "5m 18s",
+      "grams": 0.51,
+      "alert": null,
+      "same_material_supports": true
+    },
+    "lid-c3-external-closed": {
+      "source_sha256": "f783df3d4f592b7cb56377a7865c2e673f0152720fc37ad328f14683be1eca29",
+      "orientation": "as supplied on bed",
+      "layers": 137,
+      "time": "1h 37m 19s",
+      "grams": 14.32,
+      "alert": null,
+      "same_material_supports": true
+    },
+    "lid-c3-fpc-closed": {
+      "source_sha256": "a7e0d184b940d81a6e13615885a1bb09fc8bbdbc88947da280ad250025374e62",
+      "orientation": "as supplied on bed",
+      "layers": 153,
+      "time": "1h 34m 8s",
+      "grams": 14.43,
+      "alert": null,
+      "same_material_supports": true
+    },
+    "lid-c6-external-closed": {
+      "source_sha256": "300e3a6fee01fc2af987f6a3deda1b6f4c2bab6ccb2707d891d585aa14085be5",
+      "orientation": "as supplied on bed",
+      "layers": 137,
+      "time": "1h 36m 53s",
+      "grams": 14.37,
+      "alert": null,
+      "same_material_supports": true
+    },
+    "lid-c6-fpc-closed": {
+      "source_sha256": "78f94a11ee60a05ea9309c3e6e3645c3a6aa23a724e863876a684240b1470f14",
+      "orientation": "as supplied on bed",
+      "layers": 153,
+      "time": "1h 34m 30s",
+      "grams": 14.39,
+      "alert": null,
+      "same_material_supports": true
+    },
+    "lid-c6-onboard-closed": {
+      "source_sha256": "b9d05155733bf442051d7d20375876af4bb77d73a436f69a8de611b585c94872",
+      "orientation": "as supplied on bed",
+      "layers": 145,
+      "time": "1h 31m 0s",
+      "grams": 14.24,
+      "alert": null,
+      "same_material_supports": true
+    }
+  }
+}

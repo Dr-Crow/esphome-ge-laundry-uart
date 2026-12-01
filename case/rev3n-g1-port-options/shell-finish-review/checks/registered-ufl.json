@@ -1,0 +1,168 @@
+{
+  "c3": [
+    {
+      "length": 98,
+      "stack": -0.65,
+      "registered_angle": 38.414,
+      "conservative_distance_to_both_controls_mm": [
+        1.3698,
+        1.9604
+      ]
+    },
+    {
+      "length": 98,
+      "stack": 0,
+      "registered_angle": 38.318,
+      "conservative_distance_to_both_controls_mm": [
+        1.3732,
+        1.9592
+      ]
+    },
+    {
+      "length": 98,
+      "stack": 0.65,
+      "registered_angle": 38.244,
+      "conservative_distance_to_both_controls_mm": [
+        1.3758,
+        1.9584
+      ]
+    },
+    {
+      "length": 100,
+      "stack": -0.65,
+      "registered_angle": 36.934,
+      "conservative_distance_to_both_controls_mm": [
+        1.4225,
+        1.944
+      ]
+    },
+    {
+      "length": 100,
+      "stack": 0,
+      "registered_angle": 36.847,
+      "conservative_distance_to_both_controls_mm": [
+        1.4257,
+        1.9431
+      ]
+    },
+    {
+      "length": 100,
+      "stack": 0.65,
+      "registered_angle": 36.778,
+      "conservative_distance_to_both_controls_mm": [
+        1.4282,
+        1.9424
+      ]
+    },
+    {
+      "length": 102,
+      "stack": -0.65,
+      "registered_angle": 47.285,
+      "conservative_distance_to_both_controls_mm": [
+        1.0876,
+        2.0892
+      ]
+    },
+    {
+      "length": 102,
+      "stack": 0,
+      "registered_angle": 47.06,
+      "conservative_distance_to_both_controls_mm": [
+        1.0939,
+        2.0853
+      ]
+    },
+    {
+      "length": 102,
+      "stack": 0.65,
+      "registered_angle": 46.887,
+      "conservative_distance_to_both_controls_mm": [
+        1.0988,
+        2.0824
+      ]
+    }
+  ],
+  "c6": [
+    {
+      "length": 98,
+      "stack": -0.65,
+      "registered_angle": 47.857,
+      "conservative_distance_to_both_controls_mm": [
+        9.2839,
+        8.4
+      ]
+    },
+    {
+      "length": 98,
+      "stack": 0,
+      "registered_angle": 47.738,
+      "conservative_distance_to_both_controls_mm": [
+        8.6991,
+        7.75
+      ]
+    },
+    {
+      "length": 98,
+      "stack": 0.65,
+      "registered_angle": 47.644,
+      "conservative_distance_to_both_controls_mm": [
+        8.123,
+        7.1
+      ]
+    },
+    {
+      "length": 100,
+      "stack": -0.65,
+      "registered_angle": 46.002,
+      "conservative_distance_to_both_controls_mm": [
+        9.3218,
+        8.4
+      ]
+    },
+    {
+      "length": 100,
+      "stack": 0,
+      "registered_angle": 45.892,
+      "conservative_distance_to_both_controls_mm": [
+        8.7392,
+        7.75
+      ]
+    },
+    {
+      "length": 100,
+      "stack": 0.65,
+      "registered_angle": 45.806,
+      "conservative_distance_to_both_controls_mm": [
+        8.1657,
+        7.1
+      ]
+    },
+    {
+      "length": 102,
+      "stack": -0.65,
+      "registered_angle": 44.293,
+      "conservative_distance_to_both_controls_mm": [
+        9.3591,
+        8.4
+      ]
+    },
+    {
+      "length": 102,
+      "stack": 0,
+      "registered_angle": 44.191,
+      "conservative_distance_to_both_controls_mm": [
+        8.7788,
+        7.75
+      ]
+    },
+    {
+      "length": 102,
+      "stack": 0.65,
+      "registered_angle": 44.112,
+      "conservative_distance_to_both_controls_mm": [
+        8.2077,
+        7.1
+      ]
+    }
+  ]
+}

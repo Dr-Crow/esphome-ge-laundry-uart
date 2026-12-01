@@ -1,0 +1,145 @@
+{
+  "purpose": "prototype-only base repair; no fabrication/order authorization",
+  "source": {
+    "path": "/tmp/ge-solid3/work/export/shells/common-base.step",
+    "sha256": "5ac9d080608d1361dd659edc97e215684849521b94c1d9e4c6eb2361b8dd2818",
+    "bounds_mm": [
+      -2.42,
+      -3.25,
+      -1.4,
+      64.744,
+      30.432,
+      8.9
+    ],
+    "volume_mm3": 5842.32876
+  },
+  "candidate": {
+    "bounds_mm": [
+      -2.42,
+      -3.25,
+      -1.4,
+      64.744,
+      30.432,
+      8.9
+    ],
+    "volume_mm3": 5670.04012,
+    "native_valid": true,
+    "solid_count": 1,
+    "mesh_watertight": true,
+    "step_sha256": "5cd4ea8f6e57fb62361cbceb80c5ba28cda8f75a9da2897a3d3bea4356914d9c",
+    "stl_sha256": "a31c65a73cf27a1153da87c2639921edbeefc0582bad6bdddd2208d31dadb9e9"
+  },
+  "antenna_wall_indent_repair": {
+    "added_band_bounds_mm": [
+      2,
+      58,
+      -3.25,
+      -3,
+      3.65,
+      5.55
+    ],
+    "section_x20_z4_y_intervals_before": [
+      [
+        -3.0,
+        -1.2
+      ],
+      [
+        28.632,
+        30.432
+      ]
+    ],
+    "section_x20_z4_y_intervals_after": [
+      [
+        -3.25,
+        -1.2
+      ],
+      [
+        28.632,
+        30.432
+      ]
+    ],
+    "carrier_inner_face_y_mm": -1.2,
+    "outer_face_y_mm": -3.25
+  },
+  "usb_upright_removal": {
+    "tool_bounds_mm": [
+      60,
+      62.7,
+      9.2,
+      26.55,
+      0,
+      7.1
+    ],
+    "removed_material_mm3": 195.43864,
+    "tool_to_carrier_box_mm3": 0.0,
+    "residual_upright_mm3": 0.0,
+    "floor_preserved_probe_mm3": 65.583,
+    "note": "X>60 keeps the PCB carrier and its real locating supports intact."
+  },
+  "board_and_closure": {
+    "new_material_to_carrier_box_mm3": 0.0,
+    "closures": {
+      "lid-c3-external-closed": {
+        "before_mm3": 0.279,
+        "after_mm3": 0.279
+      },
+      "lid-c3-fpc-closed": {
+        "before_mm3": 0.279,
+        "after_mm3": 0.279
+      },
+      "lid-c6-external-closed": {
+        "before_mm3": 0.279,
+        "after_mm3": 0.279
+      },
+      "lid-c6-fpc-closed": {
+        "before_mm3": 0.279,
+        "after_mm3": 0.279
+      },
+      "lid-c6-onboard-closed": {
+        "before_mm3": 0.279,
+        "after_mm3": 0.279
+      }
+    }
+  },
+  "magnet_seats": [
+    {
+      "index": 1,
+      "center_xy_mm": [
+        11.75,
+        2.85
+      ],
+      "nominal_r4_disc_to_base_intersection_mm3": 0.0,
+      "disc_to_pcb_underside_clearance_mm": 1.65,
+      "outer_ring_to_antenna_side_skin_mm": 1.0,
+      "hypothetical_plus_y0p5_ring_to_skin_mm": 1.5,
+      "hypothetical_disc_to_existing_base_intersection_mm3": 1.26219,
+      "decision": "retained; inward seat would not reduce shared lid-controlled width and requires a new qualified cavity."
+    },
+    {
+      "index": 2,
+      "center_xy_mm": [
+        25.0,
+        22.5
+      ],
+      "nominal_r4_disc_to_base_intersection_mm3": 0.0,
+      "disc_to_pcb_underside_clearance_mm": 1.65,
+      "outer_ring_to_antenna_side_skin_mm": 20.65,
+      "hypothetical_plus_y0p5_ring_to_skin_mm": 21.15,
+      "hypothetical_disc_to_existing_base_intersection_mm3": 1.26219,
+      "decision": "retained; inward seat would not reduce shared lid-controlled width and requires a new qualified cavity."
+    },
+    {
+      "index": 3,
+      "center_xy_mm": [
+        46.0,
+        18.0
+      ],
+      "nominal_r4_disc_to_base_intersection_mm3": 0.0,
+      "disc_to_pcb_underside_clearance_mm": 1.65,
+      "outer_ring_to_antenna_side_skin_mm": 16.15,
+      "hypothetical_plus_y0p5_ring_to_skin_mm": 16.65,
+      "hypothetical_disc_to_existing_base_intersection_mm3": 1.26219,
+      "decision": "retained; inward seat would not reduce shared lid-controlled width and requires a new qualified cavity."
+    }
+  ]
+}

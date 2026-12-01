@@ -1,0 +1,54 @@
+[
+  {
+    "printed_detent_center_mm": [
+      10.5,
+      -2.0,
+      7.45
+    ],
+    "modeled_engagement_mm": [
+      1.0,
+      0.1,
+      0.4
+    ],
+    "volume_mm3": 0.04
+  },
+  {
+    "printed_detent_center_mm": [
+      51.444,
+      -2.0,
+      7.395
+    ],
+    "modeled_engagement_mm": [
+      1.0,
+      0.1,
+      0.29
+    ],
+    "volume_mm3": 0.029
+  },
+  {
+    "printed_detent_center_mm": [
+      51.444,
+      28.732,
+      7.775
+    ],
+    "modeled_engagement_mm": [
+      1.0,
+      0.1,
+      1.05
+    ],
+    "volume_mm3": 0.105
+  },
+  {
+    "printed_detent_center_mm": [
+      10.5,
+      28.732,
+      7.775
+    ],
+    "modeled_engagement_mm": [
+      1.0,
+      0.1,
+      1.05
+    ],
+    "volume_mm3": 0.105
+  }
+]

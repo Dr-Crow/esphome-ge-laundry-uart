@@ -1,0 +1,241 @@
+{
+  "purpose": "USB-end exterior flush repair only; prototype CAD",
+  "source_base_sha256": "e3e8a3ea62e8ff7a091af83da4798ba099021a370c7cadd95673ac6afc8d8798",
+  "shared_clip_sha256_unchanged": "35196535b2c8716118b62a398bb5437b30f128699d5dab0d257affcfd4f1c5e2",
+  "native_button_sweep_receipt_sha256": "c5de932c0aea166827bc6c18625a75ff961b9a3392a1034acad772e78d57ec62",
+  "native_end_x_mm": 64.744,
+  "cases": {
+    "c3-external": {
+      "source_sha256": "73f8848192ab2dd92a9887e747b29d55e4862ea7b03d05420a8f815e999e1e9a",
+      "source_bounds_mm": [
+        -2.4,
+        -3.25,
+        5.62,
+        64.85,
+        30.432,
+        30.5
+      ],
+      "step_bounds_mm": [
+        -2.4,
+        -3.25,
+        5.62,
+        64.744,
+        30.432,
+        30.5
+      ],
+      "stl_bounds_mm": [
+        [
+          -2.4,
+          -3.25,
+          5.62
+        ],
+        [
+          64.744,
+          30.432,
+          30.5
+        ]
+      ],
+      "removed_beyond_native_face_mm3": 5.5809,
+      "native_usb_face": {
+        "x_min_mm": 62.944,
+        "x_max_mm": 64.744,
+        "probe_volume_mm3": 409.445501,
+        "expected_solid_probe_mm3": 409.445501,
+        "delta_mm3": -0.0,
+        "solid_beyond_x64p744_mm3": 0.0
+      },
+      "control_zone_change_mm3": 0.0,
+      "closure_before_mm3": 0.279,
+      "closure_after_mm3": 0.279,
+      "closure_delta_mm3": 0.0
+    },
+    "c3-fpc": {
+      "source_sha256": "ba1d74a949226a9a9b46d2e14982cb9fed7c4c0e6de8573e764b1ebcce3baaa5",
+      "source_bounds_mm": [
+        -2.4,
+        -3.25,
+        5.62,
+        64.85,
+        30.432,
+        30.5
+      ],
+      "step_bounds_mm": [
+        -2.4,
+        -3.25,
+        5.62,
+        64.744,
+        30.432,
+        30.5
+      ],
+      "stl_bounds_mm": [
+        [
+          -2.4,
+          -3.25,
+          5.62
+        ],
+        [
+          64.744,
+          30.432,
+          30.5
+        ]
+      ],
+      "removed_beyond_native_face_mm3": 5.5809,
+      "native_usb_face": {
+        "x_min_mm": 62.944,
+        "x_max_mm": 64.744,
+        "probe_volume_mm3": 409.445501,
+        "expected_solid_probe_mm3": 409.445501,
+        "delta_mm3": -0.0,
+        "solid_beyond_x64p744_mm3": 0.0
+      },
+      "control_zone_change_mm3": 0.0,
+      "closure_before_mm3": 0.279,
+      "closure_after_mm3": 0.279,
+      "closure_delta_mm3": 0.0
+    },
+    "c6-external": {
+      "source_sha256": "fa6f88ff8b840ccd804ac45d811ac12a6b08982b07f0f9a4ee5b47a38c30bec7",
+      "source_bounds_mm": [
+        -2.4,
+        -3.25,
+        5.62,
+        64.85,
+        30.432,
+        30.5
+      ],
+      "step_bounds_mm": [
+        -2.4,
+        -3.25,
+        5.62,
+        64.744,
+        30.432,
+        30.5
+      ],
+      "stl_bounds_mm": [
+        [
+          -2.4,
+          -3.25,
+          5.62
+        ],
+        [
+          64.744,
+          30.432,
+          30.5
+        ]
+      ],
+      "removed_beyond_native_face_mm3": 5.5809,
+      "native_usb_face": {
+        "x_min_mm": 62.944,
+        "x_max_mm": 64.744,
+        "probe_volume_mm3": 409.445501,
+        "expected_solid_probe_mm3": 409.445501,
+        "delta_mm3": -0.0,
+        "solid_beyond_x64p744_mm3": 0.0
+      },
+      "control_zone_change_mm3": 0.0,
+      "closure_before_mm3": 0.279,
+      "closure_after_mm3": 0.279,
+      "closure_delta_mm3": 0.0
+    },
+    "c6-fpc": {
+      "source_sha256": "b6375c3db5e1700e27faea990d11b0834a30d8d299f286cf15d0aff3d4770e7a",
+      "source_bounds_mm": [
+        -2.4,
+        -3.25,
+        5.62,
+        64.85,
+        30.432,
+        30.5
+      ],
+      "step_bounds_mm": [
+        -2.4,
+        -3.25,
+        5.62,
+        64.744,
+        30.432,
+        30.5
+      ],
+      "stl_bounds_mm": [
+        [
+          -2.4,
+          -3.25,
+          5.62
+        ],
+        [
+          64.744,
+          30.432,
+          30.5
+        ]
+      ],
+      "removed_beyond_native_face_mm3": 5.5809,
+      "native_usb_face": {
+        "x_min_mm": 62.944,
+        "x_max_mm": 64.744,
+        "probe_volume_mm3": 409.445501,
+        "expected_solid_probe_mm3": 409.445501,
+        "delta_mm3": -0.0,
+        "solid_beyond_x64p744_mm3": 0.0
+      },
+      "control_zone_change_mm3": 0.0,
+      "closure_before_mm3": 0.279,
+      "closure_after_mm3": 0.279,
+      "closure_delta_mm3": 0.0
+    },
+    "c6-onboard": {
+      "source_sha256": "f0ee1c7679dd1b4388aaf85e3ea42ab13b39d9b8362e6a8914daf9e7062a5378",
+      "source_bounds_mm": [
+        -2.4,
+        -3.25,
+        5.62,
+        64.85,
+        30.432,
+        30.5
+      ],
+      "step_bounds_mm": [
+        -2.4,
+        -3.25,
+        5.62,
+        64.744,
+        30.432,
+        30.5
+      ],
+      "stl_bounds_mm": [
+        [
+          -2.4,
+          -3.25,
+          5.62
+        ],
+        [
+          64.744,
+          30.432,
+          30.5
+        ]
+      ],
+      "removed_beyond_native_face_mm3": 5.5809,
+      "native_usb_face": {
+        "x_min_mm": 62.944,
+        "x_max_mm": 64.744,
+        "probe_volume_mm3": 409.445501,
+        "expected_solid_probe_mm3": 409.445501,
+        "delta_mm3": -0.0,
+        "solid_beyond_x64p744_mm3": 0.0
+      },
+      "control_zone_change_mm3": 0.0,
+      "closure_before_mm3": 0.279,
+      "closure_after_mm3": 0.279,
+      "closure_delta_mm3": 0.0
+    }
+  },
+  "exports_sha256": {
+    "lid-c3-external-closed.step": "d3ecef5970083785e9c73cc79074363a73514abeddc846bba9fe2e725e6c92d4",
+    "lid-c3-fpc-closed.step": "5e81e23db37f726a8b6cfa701a89a8a6fbdaed20e3e499f616045ce737309570",
+    "lid-c6-external-closed.step": "237c25ca144bea7b658af1edd2768219a23f2383962daa338fc4c8ad5f0bef71",
+    "lid-c6-fpc-closed.step": "4a1653ea43c31ea604ac8af14e9a6095c7ada55425e8118e204c0ae3f148fd7f",
+    "lid-c6-onboard-closed.step": "3c5030ca888b56f23fa536c837592d0bee05fb2890d6d0aa459c25747da8d965",
+    "lid-c3-external-closed.stl": "186ed87afcce7431238d33a867125bffc7ccb46ac06f7c244e1c6def96081eb8",
+    "lid-c3-fpc-closed.stl": "3ceb37f7bf8dcfc860ae28866929df2ffd2262cde4c360e3f57656849a90af7a",
+    "lid-c6-external-closed.stl": "93820b3a2658a7ce56d50d4fcd4e0ccf11eaee1e9810b5bde926b9f740d99cbb",
+    "lid-c6-fpc-closed.stl": "4b715680b0b696a70d1d83da2acca0af2d880475bd9a1f92dd1a33618679d6a7",
+    "lid-c6-onboard-closed.stl": "496fcc712f563d274520bb15dfed21e87e6c6df0c9346b7ca96f1b79eba5315e"
+  }
+}

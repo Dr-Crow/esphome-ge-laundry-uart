@@ -1,0 +1,72 @@
+{
+  "lid-c3-external-closed": {
+    "base_sha256": "5cd4ea8f6e57fb62361cbceb80c5ba28cda8f75a9da2897a3d3bea4356914d9c",
+    "lid_sha256": "edc3caa7795cf066732e4061185c58c0b66a592296bd121d517fe218864788ce",
+    "existing_friction_detents_overlap_mm3": 0.279,
+    "ports": {
+      "boot_body": 0.5,
+      "boot_guard": 0.41
+    },
+    "outside_mm": [
+      67.164,
+      33.682,
+      31.9
+    ]
+  },
+  "lid-c3-fpc-closed": {
+    "base_sha256": "5cd4ea8f6e57fb62361cbceb80c5ba28cda8f75a9da2897a3d3bea4356914d9c",
+    "lid_sha256": "6dce2131a426c8364f91063285e3b2153796a3e98d165f2d39113fe3b49fda0f",
+    "existing_friction_detents_overlap_mm3": 0.279,
+    "ports": {
+      "boot_body": 0.5,
+      "boot_guard": 0.41
+    },
+    "outside_mm": [
+      67.164,
+      33.682,
+      31.9
+    ]
+  },
+  "lid-c6-external-closed": {
+    "base_sha256": "5cd4ea8f6e57fb62361cbceb80c5ba28cda8f75a9da2897a3d3bea4356914d9c",
+    "lid_sha256": "0afa7e6fa8bcc6a785029b9346eeede6227ecd8d8023ce3ed71b91705e72e75f",
+    "existing_friction_detents_overlap_mm3": 0.279,
+    "ports": {
+      "boot_body": 0.5,
+      "boot_guard": 0.41
+    },
+    "outside_mm": [
+      67.164,
+      33.682,
+      31.9
+    ]
+  },
+  "lid-c6-fpc-closed": {
+    "base_sha256": "5cd4ea8f6e57fb62361cbceb80c5ba28cda8f75a9da2897a3d3bea4356914d9c",
+    "lid_sha256": "3096097636f9312fbf1c61534a4cbe08cd179eefacd877ccc05c3f1aa1291b92",
+    "existing_friction_detents_overlap_mm3": 0.279,
+    "ports": {
+      "boot_body": 0.5,
+      "boot_guard": 0.41
+    },
+    "outside_mm": [
+      67.164,
+      33.682,
+      31.9
+    ]
+  },
+  "lid-c6-onboard-closed": {
+    "base_sha256": "5cd4ea8f6e57fb62361cbceb80c5ba28cda8f75a9da2897a3d3bea4356914d9c",
+    "lid_sha256": "3c5030ca888b56f23fa536c837592d0bee05fb2890d6d0aa459c25747da8d965",
+    "existing_friction_detents_overlap_mm3": 0.279,
+    "ports": {
+      "boot_body": 0.5,
+      "boot_guard": 0.41
+    },
+    "outside_mm": [
+      67.164,
+      33.682,
+      31.9
+    ]
+  }
+}

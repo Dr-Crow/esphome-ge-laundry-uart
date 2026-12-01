@@ -1,0 +1,142 @@
+{
+  "common-base": {
+    "registered": "common-base.stl",
+    "print_stl": "common-base.stl",
+    "vertical_axis": "Z",
+    "sign": 1,
+    "bed_contact_mm2": 2118.494,
+    "print_bounds_mm": [
+      67.16,
+      33.68,
+      10.3
+    ],
+    "source_sha256": "a31c65a73cf27a1153da87c2639921edbeefc0582bad6bdddd2208d31dadb9e9",
+    "print_sha256": "a95119ae82365bce0f5eae845f9d90486ed3f7f2aba23466a669414e05220632"
+  },
+  "lid-c3-external-closed": {
+    "registered": "lid-c3-external-closed.stl",
+    "print_stl": "lid-c3-external-closed.stl",
+    "vertical_axis": "Z",
+    "sign": -1,
+    "bed_contact_mm2": 1837.917,
+    "print_bounds_mm": [
+      67.14,
+      33.68,
+      24.88
+    ],
+    "source_sha256": "21ec1ea837f4e1667c52958a7baecc31912b1efcb76493dfdfef779765600504",
+    "print_sha256": "f783df3d4f592b7cb56377a7865c2e673f0152720fc37ad328f14683be1eca29"
+  },
+  "lid-c3-fpc-closed": {
+    "registered": "lid-c3-fpc-closed.stl",
+    "print_stl": "lid-c3-fpc-closed.stl",
+    "vertical_axis": "Z",
+    "sign": -1,
+    "bed_contact_mm2": 1837.917,
+    "print_bounds_mm": [
+      67.14,
+      33.68,
+      24.88
+    ],
+    "source_sha256": "7525f6927fa3b06641c5967611f379e567db14eda0ceea01772fefb6702af241",
+    "print_sha256": "a7e0d184b940d81a6e13615885a1bb09fc8bbdbc88947da280ad250025374e62"
+  },
+  "lid-c6-external-closed": {
+    "registered": "lid-c6-external-closed.stl",
+    "print_stl": "lid-c6-external-closed.stl",
+    "vertical_axis": "Z",
+    "sign": -1,
+    "bed_contact_mm2": 1838.186,
+    "print_bounds_mm": [
+      67.14,
+      33.68,
+      24.88
+    ],
+    "source_sha256": "ae5d1ce5998aab0c8a402b0407b3b832c79088f9f55e16584bc0d3cd76e19c3a",
+    "print_sha256": "300e3a6fee01fc2af987f6a3deda1b6f4c2bab6ccb2707d891d585aa14085be5"
+  },
+  "lid-c6-fpc-closed": {
+    "registered": "lid-c6-fpc-closed.stl",
+    "print_stl": "lid-c6-fpc-closed.stl",
+    "vertical_axis": "Z",
+    "sign": -1,
+    "bed_contact_mm2": 1836.246,
+    "print_bounds_mm": [
+      67.14,
+      33.68,
+      24.88
+    ],
+    "source_sha256": "be918edc5f109b20b3a05f1775e9857396240818e71af139b66520f05e3ed8e3",
+    "print_sha256": "78f94a11ee60a05ea9309c3e6e3645c3a6aa23a724e863876a684240b1470f14"
+  },
+  "lid-c6-onboard-closed": {
+    "registered": "lid-c6-onboard-closed.stl",
+    "print_stl": "lid-c6-onboard-closed.stl",
+    "vertical_axis": "Z",
+    "sign": -1,
+    "bed_contact_mm2": 1838.186,
+    "print_bounds_mm": [
+      67.14,
+      33.68,
+      24.88
+    ],
+    "source_sha256": "496fcc712f563d274520bb15dfed21e87e6c6df0c9346b7ca96f1b79eba5315e",
+    "print_sha256": "b9d05155733bf442051d7d20375876af4bb77d73a436f69a8de611b585c94872"
+  },
+  "D4-WIFI": {
+    "registered": "D4-WIFI.stl",
+    "print_stl": "D4-WIFI.stl",
+    "vertical_axis": "Y",
+    "sign": 1,
+    "bed_contact_mm2": 0.0,
+    "print_bounds_mm": [
+      23.62,
+      11.29,
+      3.42
+    ],
+    "source_sha256": "a7de99f4d6a8d2f8157437e6aa8dd31474a67824ac9cc1098be02eb44865d045",
+    "print_sha256": "511869aa146d0017a65f381c8ab0a39a4bc620f2ab79413880245056e5b03c88"
+  },
+  "D5-AUX": {
+    "registered": "D5-AUX.stl",
+    "print_stl": "D5-AUX.stl",
+    "vertical_axis": "Y",
+    "sign": 1,
+    "bed_contact_mm2": 0.0,
+    "print_bounds_mm": [
+      23.62,
+      4.53,
+      3.05
+    ],
+    "source_sha256": "13596a8b3ee8ec5354afec1816b36cb86dfa918873d300a5ac9324c84fa094eb",
+    "print_sha256": "2e294beb6fe33699a74d7f31091dc3d07927de43772ba4bf453c6f38724971f4"
+  },
+  "D6-BUS": {
+    "registered": "D6-BUS.stl",
+    "print_stl": "D6-BUS.stl",
+    "vertical_axis": "Y",
+    "sign": 1,
+    "bed_contact_mm2": 0.0,
+    "print_bounds_mm": [
+      23.62,
+      5.92,
+      2.8
+    ],
+    "source_sha256": "82263b08f249eb36e988088530f80021f993aa44fd432d95c814b0f2e751d921",
+    "print_sha256": "8fb7081691a6b51d006b5743096b0c6dedc36d69e8b71cf1fcfecb58fd9f300c"
+  },
+  "guide-carrier": {
+    "registered": "guide-carrier.stl",
+    "print_stl": "guide-carrier.stl",
+    "vertical_axis": "Y",
+    "sign": 1,
+    "bed_contact_mm2": 0.324,
+    "print_bounds_mm": [
+      23.62,
+      24.15,
+      6.92
+    ],
+    "source_sha256": "6b80b8a3c63e27a8272de2c50d620793b8659a44891cf0759401dc89e53f7476",
+    "print_sha256": "eef0015bb20ba89b8046354d0f6827bbd45dabb0dfa511b62d01388083c86de4"
+  }
+}

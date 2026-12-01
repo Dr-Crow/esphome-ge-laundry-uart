@@ -1,0 +1,59 @@
+{
+  "lid-c6-external-closed": {
+    "width_along_cable_mm": 1.6,
+    "flexing_thickness_mm": 0.6,
+    "section_y_mm": [
+      -3.25,
+      -1.9,
+      -1.1499,
+      3.6,
+      28.632,
+      30.432
+    ],
+    "nominal_entry_mm": 0.75,
+    "toe_below_cable": true
+  },
+  "lid-c3-external-closed": {
+    "width_along_cable_mm": 1.6,
+    "flexing_thickness_mm": 0.6,
+    "section_y_mm": [
+      -3.25,
+      -1.9,
+      -1.1499,
+      3.6,
+      28.632,
+      30.432
+    ],
+    "nominal_entry_mm": 0.75,
+    "toe_below_cable": true
+  },
+  "lid-c6-onboard-closed": null,
+  "lid-c6-fpc-closed": {
+    "width_along_cable_mm": 1.6,
+    "flexing_thickness_mm": 0.6,
+    "section_y_mm": [
+      -3.25,
+      -1.9,
+      -1.1499,
+      3.6,
+      28.632,
+      30.432
+    ],
+    "nominal_entry_mm": 0.75,
+    "toe_below_cable": true
+  },
+  "lid-c3-fpc-closed": {
+    "width_along_cable_mm": 1.6,
+    "flexing_thickness_mm": 0.6,
+    "section_y_mm": [
+      -3.25,
+      -1.9,
+      -1.1499,
+      3.6,
+      28.632,
+      30.432
+    ],
+    "nominal_entry_mm": 0.75,
+    "toe_below_cable": true
+  }
+}

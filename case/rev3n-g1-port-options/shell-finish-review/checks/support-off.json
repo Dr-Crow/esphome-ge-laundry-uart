@@ -1,0 +1,101 @@
+{
+  "tool": "PrusaSlicer 2.9.7",
+  "nozzle_mm": 0.4,
+  "layer_mm": 0.2,
+  "supports": false,
+  "material": "PETG",
+  "walls": 3,
+  "fill_percent": 15,
+  "parts": {
+    "D4-WIFI": {
+      "source_sha256": "511869aa146d0017a65f381c8ab0a39a4bc620f2ab79413880245056e5b03c88",
+      "orientation": "as supplied on bed",
+      "layers": 17,
+      "time": "1m 10s",
+      "grams": 0.08,
+      "alert": "Detected print stability issues:\n\nD4-WIFI.stl\nFloating object part, Loose extrusions\n\nConsider enabling supports.",
+      "same_material_supports": false
+    },
+    "D5-AUX": {
+      "source_sha256": "2e294beb6fe33699a74d7f31091dc3d07927de43772ba4bf453c6f38724971f4",
+      "orientation": "as supplied on bed",
+      "layers": 15,
+      "time": "1m 4s",
+      "grams": 0.08,
+      "alert": "Detected print stability issues:\n\nD5-AUX.stl\nFloating object part, Loose extrusions\n\nConsider enabling supports.",
+      "same_material_supports": false
+    },
+    "D6-BUS": {
+      "source_sha256": "8fb7081691a6b51d006b5743096b0c6dedc36d69e8b71cf1fcfecb58fd9f300c",
+      "orientation": "as supplied on bed",
+      "layers": 14,
+      "time": "1m 0s",
+      "grams": 0.08,
+      "alert": "Detected print stability issues:\n\nD6-BUS.stl\nLow bed adhesion, Loose extrusions\n\nConsider enabling supports.\nAlso consider enabling brim.",
+      "same_material_supports": false
+    },
+    "common-base": {
+      "source_sha256": "a95119ae82365bce0f5eae845f9d90486ed3f7f2aba23466a669414e05220632",
+      "orientation": "as supplied on bed",
+      "layers": 51,
+      "time": "46m 33s",
+      "grams": 6.97,
+      "alert": null,
+      "same_material_supports": false
+    },
+    "guide-carrier": {
+      "source_sha256": "eef0015bb20ba89b8046354d0f6827bbd45dabb0dfa511b62d01388083c86de4",
+      "orientation": "as supplied on bed",
+      "layers": 35,
+      "time": "3m 35s",
+      "grams": 0.3,
+      "alert": "Detected print stability issues:\n\nguide-carrier.stl\nFloating object part, Loose extrusions\n\nConsider enabling supports.",
+      "same_material_supports": false
+    },
+    "lid-c3-external-closed": {
+      "source_sha256": "f783df3d4f592b7cb56377a7865c2e673f0152720fc37ad328f14683be1eca29",
+      "orientation": "as supplied on bed",
+      "layers": 124,
+      "time": "1h 33m 49s",
+      "grams": 13.84,
+      "alert": "Detected print stability issues:\n\nlid-c3-external-closed.stl\nFloating bridge anchors\n\nConsider enabling supports.",
+      "same_material_supports": false
+    },
+    "lid-c3-fpc-closed": {
+      "source_sha256": "a7e0d184b940d81a6e13615885a1bb09fc8bbdbc88947da280ad250025374e62",
+      "orientation": "as supplied on bed",
+      "layers": 124,
+      "time": "1h 29m 20s",
+      "grams": 13.82,
+      "alert": "Detected print stability issues:\n\nlid-c3-fpc-closed.stl\nFloating bridge anchors\n\nConsider enabling supports.",
+      "same_material_supports": false
+    },
+    "lid-c6-external-closed": {
+      "source_sha256": "300e3a6fee01fc2af987f6a3deda1b6f4c2bab6ccb2707d891d585aa14085be5",
+      "orientation": "as supplied on bed",
+      "layers": 124,
+      "time": "1h 33m 21s",
+      "grams": 13.9,
+      "alert": "Detected print stability issues:\n\nlid-c6-external-closed.stl\nCollapsing overhang, Long bridging extrusions\n\nConsider enabling supports.",
+      "same_material_supports": false
+    },
+    "lid-c6-fpc-closed": {
+      "source_sha256": "78f94a11ee60a05ea9309c3e6e3645c3a6aa23a724e863876a684240b1470f14",
+      "orientation": "as supplied on bed",
+      "layers": 124,
+      "time": "1h 29m 48s",
+      "grams": 13.78,
+      "alert": "Detected print stability issues:\n\nlid-c6-fpc-closed.stl\nCollapsing overhang, Long bridging extrusions\n\nConsider enabling supports.",
+      "same_material_supports": false
+    },
+    "lid-c6-onboard-closed": {
+      "source_sha256": "b9d05155733bf442051d7d20375876af4bb77d73a436f69a8de611b585c94872",
+      "orientation": "as supplied on bed",
+      "layers": 124,
+      "time": "1h 28m 34s",
+      "grams": 13.88,
+      "alert": "Detected print stability issues:\n\nlid-c6-onboard-closed.stl\nFloating bridge anchors, Long bridging extrusions\n\nConsider enabling supports.",
+      "same_material_supports": false
+    }
+  }
+}

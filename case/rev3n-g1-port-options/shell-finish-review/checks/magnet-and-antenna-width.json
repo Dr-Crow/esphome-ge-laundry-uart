@@ -1,0 +1,32 @@
+{
+  "shift_magnet_only_mm": 0.5,
+  "trial_center_xy_mm": [
+    11.75,
+    3.35
+  ],
+  "width_before_after_mm": [
+    33.682,
+    33.682
+  ],
+  "moved_disc_interference_mm3": 0.0,
+  "moved_disc_to_carrier_mm": 1.65,
+  "notes": "Investigative relocated socket w/ nominal 8 x 2 mm magnet. The common base and lid exterior and antenna position stay fixed in this trial.",
+  "wall_and_fpc_inward_together_at_current_height": {
+    "0": {
+      "clearance_to_L1_mm": 0.3973,
+      "overlap_with_L1_mm3": 0.0
+    },
+    "0.25": {
+      "clearance_to_L1_mm": 0.1473,
+      "overlap_with_L1_mm3": 0.0
+    },
+    "0.5": {
+      "clearance_to_L1_mm": 0.0,
+      "overlap_with_L1_mm3": 0.75947
+    },
+    "0.7": {
+      "clearance_to_L1_mm": 0.0,
+      "overlap_with_L1_mm3": 2.23847
+    }
+  }
+}

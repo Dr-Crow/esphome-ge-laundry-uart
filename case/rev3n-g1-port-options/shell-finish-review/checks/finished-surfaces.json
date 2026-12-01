@@ -1,0 +1,148 @@
+{
+  "lids": {
+    "lid-c3-external-closed": {
+      "previous_step": "0dc0b50df34f18cc57a46234fc03688a2695f802b0f650654e32aa983674bb75",
+      "final_step": "edc3caa7795cf066732e4061185c58c0b66a592296bd121d517fe218864788ce",
+      "outward_usb_face_x_mm": {
+        "8.7": 64.744,
+        "10.0": 64.744,
+        "12": 64.744,
+        "15": 64.744,
+        "18": 64.744,
+        "21": 64.744,
+        "24": 64.744,
+        "26.8": 64.744,
+        "28.0": 64.744
+      },
+      "changed_volume_outside_usb_and_clip_added_removed_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    "lid-c3-fpc-closed": {
+      "previous_step": "62e6758eac99417ae20f978fddd4b85eef70bff0ad50d5915c8386d110f9f8d8",
+      "final_step": "6dce2131a426c8364f91063285e3b2153796a3e98d165f2d39113fe3b49fda0f",
+      "outward_usb_face_x_mm": {
+        "8.7": 64.744,
+        "10.0": 64.744,
+        "12": 64.744,
+        "15": 64.744,
+        "18": 64.744,
+        "21": 64.744,
+        "24": 64.744,
+        "26.8": 64.744,
+        "28.0": 64.744
+      },
+      "changed_volume_outside_usb_and_clip_added_removed_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    "lid-c6-external-closed": {
+      "previous_step": "29ab64a4cca154f3d31a6480beefdc76bc0aebf2c2309eb730dbac33b5ee610a",
+      "final_step": "0afa7e6fa8bcc6a785029b9346eeede6227ecd8d8023ce3ed71b91705e72e75f",
+      "outward_usb_face_x_mm": {
+        "8.7": 64.744,
+        "10.0": 64.744,
+        "12": 64.744,
+        "15": 64.744,
+        "18": 64.744,
+        "21": 64.744,
+        "24": 64.744,
+        "26.8": 64.744,
+        "28.0": 64.744
+      },
+      "changed_volume_outside_usb_and_clip_added_removed_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    "lid-c6-fpc-closed": {
+      "previous_step": "b01e044ca02ccf9ec0faea9194052a37a8797cf34a0f66742c07db3a591206f4",
+      "final_step": "3096097636f9312fbf1c61534a4cbe08cd179eefacd877ccc05c3f1aa1291b92",
+      "outward_usb_face_x_mm": {
+        "8.7": 64.744,
+        "10.0": 64.744,
+        "12": 64.744,
+        "15": 64.744,
+        "18": 64.744,
+        "21": 64.744,
+        "24": 64.744,
+        "26.8": 64.744,
+        "28.0": 64.744
+      },
+      "changed_volume_outside_usb_and_clip_added_removed_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    "lid-c6-onboard-closed": {
+      "previous_step": "3ef99a2d7b2cf5327c425a8b59fa19fe3d73464bf6e00294a765bade89c491a4",
+      "final_step": "3c5030ca888b56f23fa536c837592d0bee05fb2890d6d0aa459c25747da8d965",
+      "outward_usb_face_x_mm": {
+        "8.7": 64.744,
+        "10.0": 64.744,
+        "12": 64.744,
+        "15": 64.744,
+        "18": 64.744,
+        "21": 64.744,
+        "24": 64.744,
+        "26.8": 64.744,
+        "28.0": 64.744
+      },
+      "changed_volume_outside_usb_and_clip_added_removed_mm3": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "base": {
+    "previous_upright_in_full_lane_mm3": 195.43834,
+    "final_upright_in_full_lane_mm3": 0.0,
+    "flat_side_scanned_xz_points": 36,
+    "board_height": {
+      "2.01": {
+        "outer_y": -3.25,
+        "carrier_edge_gap_mm": [
+          1.2,
+          1.2
+        ]
+      },
+      "3": {
+        "outer_y": -3.25,
+        "carrier_edge_gap_mm": [
+          1.2,
+          1.2
+        ]
+      },
+      "15": {
+        "outer_y": -3.25,
+        "carrier_edge_gap_mm": [
+          1.2,
+          1.2
+        ]
+      },
+      "30": {
+        "outer_y": -3.25,
+        "carrier_edge_gap_mm": [
+          1.2,
+          1.2
+        ]
+      },
+      "48": {
+        "outer_y": -3.25,
+        "carrier_edge_gap_mm": [
+          1.2,
+          1.2
+        ]
+      },
+      "57.99": {
+        "outer_y": -3.25,
+        "carrier_edge_gap_mm": [
+          1.2,
+          1.2
+        ]
+      }
+    }
+  }
+}
