@@ -1,0 +1,28 @@
+{
+  "c3": {
+    "raised_slab_roof_intersection_at_midspan_mm3": 32.75999999999992,
+    "roof_at_x32_y0_mm": [
+      [
+        28.5,
+        30.5
+      ]
+    ],
+    "current_antenna_base_z_mm": 7.9,
+    "inductor_top_z_mm": 9.35,
+    "horizontal_trial_lid_overlap_mm3": 148.893,
+    "horizontal_trial_overlap_at_rib_mm3": 32.6025
+  },
+  "c6": {
+    "raised_slab_roof_intersection_at_midspan_mm3": 32.75999999999992,
+    "roof_at_x32_y0_mm": [
+      [
+        28.5,
+        30.5
+      ]
+    ],
+    "current_antenna_base_z_mm": 7.9,
+    "inductor_top_z_mm": 9.35,
+    "horizontal_trial_lid_overlap_mm3": 32.6025,
+    "horizontal_trial_overlap_at_rib_mm3": 32.6025
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "screen_x_interval_mm": [
+    59.45,
+    60.13
+  ],
+  "pcb_front_mm": 59.0917,
+  "usb_overmold_front_mm": 60.4246,
+  "screen_top_mm": 16.94,
+  "plug_to_screen_mm": 0.2946,
+  "cases": {
+    "sma-c3": {
+      "closure_before_mm3": 0.279,
+      "closure_after_mm3": 0.279,
+      "screen_to_seated_lid_mm": 0.24,
+      "lid_lift_contacts": 0,
+      "module_lift_contacts_-0.65": 0,
+      "module_lift_contacts_0.0": 0,
+      "module_lift_contacts_0.65": 0
+    },
+    "sma-c6": {
+      "closure_before_mm3": 0.279,
+      "closure_after_mm3": 0.279,
+      "screen_to_seated_lid_mm": 0.24,
+      "lid_lift_contacts": 0,
+      "module_lift_contacts_-0.65": 0,
+      "module_lift_contacts_0.0": 0,
+      "module_lift_contacts_0.65": 0
+    },
+    "fpc-c3": {
+      "closure_before_mm3": 0.279,
+      "closure_after_mm3": 0.279,
+      "screen_to_seated_lid_mm": 0.24,
+      "lid_lift_contacts": 0,
+      "module_lift_contacts_-0.65": 0,
+      "module_lift_contacts_0.0": 0,
+      "module_lift_contacts_0.65": 0
+    },
+    "fpc-c6": {
+      "closure_before_mm3": 0.279,
+      "closure_after_mm3": 0.279,
+      "screen_to_seated_lid_mm": 0.24,
+      "lid_lift_contacts": 0,
+      "module_lift_contacts_-0.65": 0,
+      "module_lift_contacts_0.0": 0,
+      "module_lift_contacts_0.65": 0
+    }
+  }
+}
