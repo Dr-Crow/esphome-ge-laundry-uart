@@ -9,6 +9,8 @@ Choose a lid for the installed XIAO, the antenna, and USB access. Choose a base 
 3. Print **base-common** in smoky black for either an empty base or top-loaded glue-in magnets. Choose **base-embedded** only for the pause-print option. Print one each of **D4-WIFI**, **D5-AUX**, and **D6-BUS** in undyed clear. The light guides and printed BOOT/RESET controls stay in the lid. The three light guides are separate pieces.
 4. Consult the button-fit section before choosing the stack-height variant. The STL download buttons in the Atlas select the nominal 11.00 mm version. STEP and STL use assembly coordinates in millimetres. Orient each part appropriately in the slicer.
 
+For a three-piece print submission, use the [optional clear guide carrier](print/guide-carrier/README.md) with the regular lid and base. Trim the carrier away before seating the three guides.
+
 ## Connector openings
 
 ![Previous and revised openings](port-comparison.png)
