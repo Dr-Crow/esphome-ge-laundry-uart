@@ -11,7 +11,11 @@ Choose a lid for the installed XIAO, the antenna, and USB access. Choose a base 
 
 ## Connector openings
 
-![Unplugged RJ45 and USB-C ends before and after the change](port-comparison.png)
+![Previous and revised openings](port-comparison.png)
+
+The RJ45 end is sized for a full-boot Monoprice Cat6 patch cable. The revised CAD gauge leaves 0.50 mm at the boot body and 0.41 mm at the latch guard. The first print must allow the cable to click in and release by fingertip. See [RJ45 full-boot fit](BOOT-FIT.md) for the engineering allowances and manufacturer drawing.
+
+
 
 The appliance end has a contoured lip beside and above the RJ45 body, a blind return below the board, and a lower pocket for the latch guard. The open USB end admits the molded cable shoulder and has a narrower opening at the metal receiver. Running clearance accommodates cable overmolds, plug release and the supported socket stack. Choose the solid USB wall for the least exposure. The PCB, appliance jack, module sockets and USB receptacle are unchanged.
 
@@ -73,4 +77,12 @@ The base update is a postprocess on the exported plain base. The exact common-ba
 
 ```sh
 python source/common_base.py models/base-plain.step models/base-common
+```
+
+Apply the full-boot finish to all base and lid variants after the common-base build. Use a separate output directory and print from it.
+
+```sh
+python source/fullboot.py models final-models
+python source/validate_family.py final-models
+python source/check_fullboot.py final-models/base-*.step final-models/lid-*.step
 ```

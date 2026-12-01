@@ -1,0 +1,184 @@
+{
+  "base-common": {
+    "sha256": "4e3348cd24b24d3be0b1ee04c8611333cd38cf360b2987d085215902c0f1557e",
+    "measurements": {
+      "body": {
+        "min_clearance_mm": 0.5,
+        "overlap_mm3": 0.0
+      },
+      "guard": {
+        "min_clearance_mm": 0.41,
+        "overlap_mm3": 0.0
+      }
+    }
+  },
+  "base-embedded": {
+    "sha256": "137b2f21c434be4af9e05752b5612d09ee3bdfb7bcd8a99bbe00bbc2b192b7bb",
+    "measurements": {
+      "body": {
+        "min_clearance_mm": 0.5,
+        "overlap_mm3": 0.0
+      },
+      "guard": {
+        "min_clearance_mm": 0.41,
+        "overlap_mm3": 0.0
+      }
+    }
+  },
+  "base-glue": {
+    "sha256": "16412773362129bc3e65c9409ce76e3e98ba501d4859c322ba5ec159e7ad298e",
+    "measurements": {
+      "body": {
+        "min_clearance_mm": 0.5,
+        "overlap_mm3": 0.0
+      },
+      "guard": {
+        "min_clearance_mm": 0.41,
+        "overlap_mm3": 0.0
+      }
+    }
+  },
+  "base-plain": {
+    "sha256": "0b98621ec48bdcf182a02b51f6526d0472178b779c543fff4b4b4de6303bf94f",
+    "measurements": {
+      "body": {
+        "min_clearance_mm": 0.5,
+        "overlap_mm3": 0.0
+      },
+      "guard": {
+        "min_clearance_mm": 0.41,
+        "overlap_mm3": 0.0
+      }
+    }
+  },
+  "lid-c3-external-closed": {
+    "sha256": "37aed063809b40fd64a61672ab7731aaca9a3216c27be868bab271a6e19e9b55",
+    "measurements": {
+      "body": {
+        "min_clearance_mm": 0.5,
+        "overlap_mm3": 0.0
+      },
+      "guard": {
+        "min_clearance_mm": 3.4,
+        "overlap_mm3": 0.0
+      }
+    }
+  },
+  "lid-c3-external-open": {
+    "sha256": "1a0c5e442ab924a4444cd5594770e6aa93941b1d010d83f70ffb1eafb15f3296",
+    "measurements": {
+      "body": {
+        "min_clearance_mm": 0.5,
+        "overlap_mm3": 0.0
+      },
+      "guard": {
+        "min_clearance_mm": 3.4,
+        "overlap_mm3": 0.0
+      }
+    }
+  },
+  "lid-c3-fpc-closed": {
+    "sha256": "967c3214686f74bddf63360e20ac70a04aa0b05cced3d1617ebfa96c20ca5b74",
+    "measurements": {
+      "body": {
+        "min_clearance_mm": 0.5,
+        "overlap_mm3": 0.0
+      },
+      "guard": {
+        "min_clearance_mm": 3.4,
+        "overlap_mm3": 0.0
+      }
+    }
+  },
+  "lid-c3-fpc-open": {
+    "sha256": "a284bb355444fd02b70374d6d7fccfcabd185482fb2ffd737aad4bb3936066f2",
+    "measurements": {
+      "body": {
+        "min_clearance_mm": 0.5,
+        "overlap_mm3": 0.0
+      },
+      "guard": {
+        "min_clearance_mm": 3.4,
+        "overlap_mm3": 0.0
+      }
+    }
+  },
+  "lid-c6-external-closed": {
+    "sha256": "0517339b6f9de60f6b805185d2d30373b5bb1e4cf804b3e98fbe657c9b255ec3",
+    "measurements": {
+      "body": {
+        "min_clearance_mm": 0.5,
+        "overlap_mm3": 0.0
+      },
+      "guard": {
+        "min_clearance_mm": 3.4,
+        "overlap_mm3": 0.0
+      }
+    }
+  },
+  "lid-c6-external-open": {
+    "sha256": "ac010887f33a70cf7a2c36e34518fcf0562fd2ac134daec49ea65dcd496cab2f",
+    "measurements": {
+      "body": {
+        "min_clearance_mm": 0.5,
+        "overlap_mm3": 0.0
+      },
+      "guard": {
+        "min_clearance_mm": 3.4,
+        "overlap_mm3": 0.0
+      }
+    }
+  },
+  "lid-c6-fpc-closed": {
+    "sha256": "3db1c3a4d2e7ba8d6a03ba28c206f661b6f52371d34741ea2573dc6e59ce151c",
+    "measurements": {
+      "body": {
+        "min_clearance_mm": 0.5,
+        "overlap_mm3": 0.0
+      },
+      "guard": {
+        "min_clearance_mm": 3.4,
+        "overlap_mm3": 0.0
+      }
+    }
+  },
+  "lid-c6-fpc-open": {
+    "sha256": "e5a863406e70d412bca358a9e624fe84adb7773f41875ac43643a1f615f0af1c",
+    "measurements": {
+      "body": {
+        "min_clearance_mm": 0.5,
+        "overlap_mm3": 0.0
+      },
+      "guard": {
+        "min_clearance_mm": 3.4,
+        "overlap_mm3": 0.0
+      }
+    }
+  },
+  "lid-c6-onboard-closed": {
+    "sha256": "dd5f09a0fe70ee91ab0a0696d9788b18ed1f61f49eddb7b6d45cdafbf4dc8c1d",
+    "measurements": {
+      "body": {
+        "min_clearance_mm": 0.5,
+        "overlap_mm3": 0.0
+      },
+      "guard": {
+        "min_clearance_mm": 3.4,
+        "overlap_mm3": 0.0
+      }
+    }
+  },
+  "lid-c6-onboard-open": {
+    "sha256": "9f39cfcae712bc31cbbb05e9da104081d3b923e0ae39de06aa58826599a42391",
+    "measurements": {
+      "body": {
+        "min_clearance_mm": 0.5,
+        "overlap_mm3": 0.0
+      },
+      "guard": {
+        "min_clearance_mm": 3.4,
+        "overlap_mm3": 0.0
+      }
+    }
+  }
+}

@@ -86,8 +86,8 @@
     30.4320001,
     16.94
   ],
-  "stl_triangles": 7170,
-  "step_sha256": "64ba51152dc81c833690bb355730d147ee157ea93a23a75ffe2f041ac2ccbf42",
-  "stl_sha256": "d85223084ebe9d2a620cb48ef544193d77394d8dc8049a35017cc2d69a3ea95c",
+  "stl_triangles": 6936,
+  "step_sha256": "4e3348cd24b24d3be0b1ee04c8611333cd38cf360b2987d085215902c0f1557e",
+  "stl_sha256": "bb0d91757054b1f9839f17226bba418213cc00944a78303bbe75692d2424f1ee",
   "scope": "Nominal CAD only. Pad discs use half-diagonal bounds plus a 5.25 mm radial ring screen. Bare underside probe lands are vertically separated. Check sticking force through the floor, adhesive cure, actual pin tails, clearances, radio range and converter operation with magnets fitted."
 }
