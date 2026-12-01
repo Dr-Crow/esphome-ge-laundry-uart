@@ -1,0 +1,182 @@
+{
+  "c3/78/-0.65": {
+    "lid": 0.617,
+    "base": 7.9075,
+    "jack": 1.6829,
+    "D6-BUS": 13.3426,
+    "D5-AUX": 8.3652,
+    "D4-WIFI": 5.2378,
+    "centerline_minimum_radius_lower_bound_mm": 7.0,
+    "length_mm": 78.0
+  },
+  "c3/78/0.0": {
+    "lid": 0.6141,
+    "base": 7.9075,
+    "jack": 1.7275,
+    "D6-BUS": 13.3426,
+    "D5-AUX": 8.3652,
+    "D4-WIFI": 5.2378,
+    "centerline_minimum_radius_lower_bound_mm": 7.0,
+    "length_mm": 78.0
+  },
+  "c3/78/0.65": {
+    "lid": 0.6129,
+    "base": 7.9075,
+    "jack": 1.7716,
+    "D6-BUS": 13.3426,
+    "D5-AUX": 8.3652,
+    "D4-WIFI": 5.2378,
+    "centerline_minimum_radius_lower_bound_mm": 7.0,
+    "length_mm": 78.0
+  },
+  "c3/80/-0.65": {
+    "lid": 0.5366,
+    "base": 7.9075,
+    "jack": 1.6346,
+    "D6-BUS": 13.3426,
+    "D5-AUX": 8.3652,
+    "D4-WIFI": 5.2378,
+    "centerline_minimum_radius_lower_bound_mm": 7.0,
+    "length_mm": 80.0
+  },
+  "c3/80/0.0": {
+    "lid": 0.5362,
+    "base": 7.9075,
+    "jack": 1.7003,
+    "D6-BUS": 13.3426,
+    "D5-AUX": 8.3652,
+    "D4-WIFI": 5.2378,
+    "centerline_minimum_radius_lower_bound_mm": 7.0,
+    "length_mm": 80.0
+  },
+  "c3/80/0.65": {
+    "lid": 0.5361,
+    "base": 7.9075,
+    "jack": 1.7653,
+    "D6-BUS": 13.3426,
+    "D5-AUX": 8.3652,
+    "D4-WIFI": 5.2378,
+    "centerline_minimum_radius_lower_bound_mm": 7.0,
+    "length_mm": 80.0
+  },
+  "c3/82/-0.65": {
+    "lid": 0.5352,
+    "base": 7.9075,
+    "jack": 3.5198,
+    "D6-BUS": 13.3426,
+    "D5-AUX": 8.3652,
+    "D4-WIFI": 5.2378,
+    "centerline_minimum_radius_lower_bound_mm": 7.0,
+    "length_mm": 82.0
+  },
+  "c3/82/0.0": {
+    "lid": 0.4879,
+    "base": 7.9075,
+    "jack": 3.524,
+    "D6-BUS": 13.3426,
+    "D5-AUX": 8.3652,
+    "D4-WIFI": 5.2378,
+    "centerline_minimum_radius_lower_bound_mm": 7.0,
+    "length_mm": 82.0
+  },
+  "c3/82/0.65": {
+    "lid": 0.3849,
+    "base": 7.9075,
+    "jack": 3.7817,
+    "D6-BUS": 13.3426,
+    "D5-AUX": 8.3652,
+    "D4-WIFI": 5.2378,
+    "centerline_minimum_radius_lower_bound_mm": 7.0,
+    "length_mm": 82.0
+  },
+  "c6/78/-0.65": {
+    "lid": 0.655,
+    "base": 7.9075,
+    "jack": 1.7658,
+    "D6-BUS": 13.3426,
+    "D5-AUX": 8.3652,
+    "D4-WIFI": 5.2378,
+    "centerline_minimum_radius_lower_bound_mm": 7.0,
+    "length_mm": 78.0
+  },
+  "c6/78/0.0": {
+    "lid": 0.655,
+    "base": 7.9075,
+    "jack": 1.7741,
+    "D6-BUS": 13.3426,
+    "D5-AUX": 8.3652,
+    "D4-WIFI": 5.2378,
+    "centerline_minimum_radius_lower_bound_mm": 7.0,
+    "length_mm": 78.0
+  },
+  "c6/78/0.65": {
+    "lid": 0.655,
+    "base": 7.9075,
+    "jack": 1.7825,
+    "D6-BUS": 13.3426,
+    "D5-AUX": 8.3652,
+    "D4-WIFI": 5.2378,
+    "centerline_minimum_radius_lower_bound_mm": 7.0,
+    "length_mm": 78.0
+  },
+  "c6/80/-0.65": {
+    "lid": 0.655,
+    "base": 7.9075,
+    "jack": 1.7325,
+    "D6-BUS": 13.3426,
+    "D5-AUX": 8.3652,
+    "D4-WIFI": 5.2378,
+    "centerline_minimum_radius_lower_bound_mm": 7.0,
+    "length_mm": 80.0
+  },
+  "c6/80/0.0": {
+    "lid": 0.655,
+    "base": 7.9075,
+    "jack": 1.7554,
+    "D6-BUS": 13.3426,
+    "D5-AUX": 8.3652,
+    "D4-WIFI": 5.2378,
+    "centerline_minimum_radius_lower_bound_mm": 7.0,
+    "length_mm": 80.0
+  },
+  "c6/80/0.65": {
+    "lid": 0.655,
+    "base": 7.9075,
+    "jack": 1.7781,
+    "D6-BUS": 13.3426,
+    "D5-AUX": 8.3652,
+    "D4-WIFI": 5.2378,
+    "centerline_minimum_radius_lower_bound_mm": 7.0,
+    "length_mm": 80.0
+  },
+  "c6/82/-0.65": {
+    "lid": 0.6398,
+    "base": 7.9075,
+    "jack": 1.69,
+    "D6-BUS": 13.3426,
+    "D5-AUX": 8.3652,
+    "D4-WIFI": 5.2378,
+    "centerline_minimum_radius_lower_bound_mm": 7.0,
+    "length_mm": 82.0
+  },
+  "c6/82/0.0": {
+    "lid": 0.6366,
+    "base": 7.9075,
+    "jack": 1.7315,
+    "D6-BUS": 13.3426,
+    "D5-AUX": 8.3652,
+    "D4-WIFI": 5.2378,
+    "centerline_minimum_radius_lower_bound_mm": 7.0,
+    "length_mm": 82.0
+  },
+  "c6/82/0.65": {
+    "lid": 0.6351,
+    "base": 7.9075,
+    "jack": 1.7726,
+    "D6-BUS": 13.3426,
+    "D5-AUX": 8.3652,
+    "D4-WIFI": 5.2378,
+    "centerline_minimum_radius_lower_bound_mm": 7.0,
+    "length_mm": 82.0
+  }
+}

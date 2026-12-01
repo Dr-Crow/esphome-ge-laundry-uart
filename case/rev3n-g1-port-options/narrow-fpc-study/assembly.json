@@ -1,0 +1,15 @@
+{
+  "magnet_disc_to_base_overlap_mm3": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "watertight_mesh": {
+    "base": true,
+    "lid-c3": true,
+    "lid-c6": true
+  },
+  "c3_added_side_material_lid_descent_body_hits": {},
+  "c6_added_side_material_lid_descent_body_hits": {},
+  "added_base_overlap_board_edge_box_mm3": 0.0
+}

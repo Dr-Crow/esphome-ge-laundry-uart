@@ -1,0 +1,97 @@
+{
+  "outer_bounds_mm": [
+    -2.4000000999999997,
+    -4.0000001,
+    -1.4,
+    64.7440001,
+    30.4320001,
+    16.94
+  ],
+  "side_shift_mm": 1.0,
+  "lower_clip_shift_along_wall_mm": 7.5,
+  "fitted_reference_count": 74,
+  "cases": {
+    "c3": {
+      "nearest_wall_to_fitted_body_mm_ref": [
+        [
+          1.8086,
+          "D11"
+        ],
+        [
+          1.8227,
+          "R14"
+        ],
+        [
+          2.6344,
+          "C5"
+        ],
+        [
+          2.7373,
+          "L1"
+        ]
+      ],
+      "added_wall_intersections_mm3": {},
+      "antenna_reservation_to_inductor_mm": 0.6973,
+      "antenna_reservation_to_lid_mm": 0.35,
+      "antenna_reservation_to_base_mm": 0.36,
+      "lid_base_intersection_before_after_mm3": [
+        0.279,
+        0.279
+      ],
+      "bounds_mm": [
+        -2.4000001999999996,
+        -4.0000002,
+        5.62,
+        64.74400019999999,
+        30.4320002,
+        30.5000001
+      ],
+      "antenna_reservation_to_any_fitted_body_mm_ref": [
+        0.6973,
+        "L1"
+      ],
+      "inductor_to_previous_clip_if_only_wall_moved_mm3": 0.64134
+    },
+    "c6": {
+      "nearest_wall_to_fitted_body_mm_ref": [
+        [
+          1.8086,
+          "D11"
+        ],
+        [
+          1.8227,
+          "R14"
+        ],
+        [
+          2.6344,
+          "C5"
+        ],
+        [
+          2.7373,
+          "L1"
+        ]
+      ],
+      "added_wall_intersections_mm3": {},
+      "antenna_reservation_to_inductor_mm": 0.6973,
+      "antenna_reservation_to_lid_mm": 0.35,
+      "antenna_reservation_to_base_mm": 0.36,
+      "lid_base_intersection_before_after_mm3": [
+        0.279,
+        0.279
+      ],
+      "bounds_mm": [
+        -2.4000001999999996,
+        -4.0000002,
+        5.62,
+        64.74400019999999,
+        30.4320002,
+        30.5000001
+      ],
+      "antenna_reservation_to_any_fitted_body_mm_ref": [
+        0.6973,
+        "L1"
+      ],
+      "inductor_to_previous_clip_if_only_wall_moved_mm3": 0.64134
+    }
+  }
+}
