@@ -1,0 +1,253 @@
+{
+  "status": "CAD FPC route screen only; no cable/print/RF acceptance",
+  "inputs": {
+    "base": "/tmp/ge-simple2/width/common-base-rj45-fpc-1p30/common-base.step",
+    "base_sha256": "457b1b5f98d6274143a6b4a5a94df053ba45e6a43923a520a9a584b50f569c3b",
+    "fpc_y_translation_mm": 1.3,
+    "fpc_feed_xyz": [
+      39.5,
+      -0.5,
+      15.45
+    ],
+    "ufl_fixed_xyz": {
+      "c3": [
+        39.53365,
+        17.864502,
+        19.85
+      ],
+      "c6": [
+        39.54315,
+        22.160502,
+        19.85
+      ]
+    },
+    "sma_reference_status": "Use /tmp/ge-simple2/integration/sma-option/{c3,c6}-visual.stl for the separately validated nominal SMA paths."
+  },
+  "fpc": {
+    "c3": [
+      {
+        "nominal_length_mm": 78.0,
+        "stack_delta_mm": -0.65,
+        "actual_length_mm": 78.0,
+        "variable_left_x_mm": 7.0244,
+        "minimum_arc_radius_mm": 7.0,
+        "clearance_to_base_mm": 7.9569,
+        "clearance_to_lid_mm": 0.6472,
+        "clearance_to_j1_mm": 3.0737,
+        "clearance_to_button_keepout_mm": 0.0,
+        "overlap_film_mm3": 0.0
+      },
+      {
+        "nominal_length_mm": 78.0,
+        "stack_delta_mm": 0.0,
+        "actual_length_mm": 78.0,
+        "variable_left_x_mm": 7.0039,
+        "minimum_arc_radius_mm": 7.0,
+        "clearance_to_base_mm": 7.9569,
+        "clearance_to_lid_mm": 0.6448,
+        "clearance_to_j1_mm": 3.1229,
+        "clearance_to_button_keepout_mm": 0.0,
+        "overlap_film_mm3": 0.0
+      },
+      {
+        "nominal_length_mm": 78.0,
+        "stack_delta_mm": 0.65,
+        "actual_length_mm": 78.0,
+        "variable_left_x_mm": 6.9947,
+        "minimum_arc_radius_mm": 7.0,
+        "clearance_to_base_mm": 7.9569,
+        "clearance_to_lid_mm": 0.6437,
+        "clearance_to_j1_mm": 3.1707,
+        "clearance_to_button_keepout_mm": 0.0,
+        "overlap_film_mm3": 0.0
+      },
+      {
+        "nominal_length_mm": 80.0,
+        "stack_delta_mm": -0.65,
+        "actual_length_mm": 80.0,
+        "variable_left_x_mm": 6.012,
+        "minimum_arc_radius_mm": 7.0,
+        "clearance_to_base_mm": 7.9569,
+        "clearance_to_lid_mm": 0.585,
+        "clearance_to_j1_mm": 3.0245,
+        "clearance_to_button_keepout_mm": 0.0,
+        "overlap_film_mm3": 0.0
+      },
+      {
+        "nominal_length_mm": 80.0,
+        "stack_delta_mm": 0.0,
+        "actual_length_mm": 80.0,
+        "variable_left_x_mm": 5.9924,
+        "minimum_arc_radius_mm": 7.0,
+        "clearance_to_base_mm": 7.9569,
+        "clearance_to_lid_mm": 0.585,
+        "clearance_to_j1_mm": 3.0953,
+        "clearance_to_button_keepout_mm": 0.0,
+        "overlap_film_mm3": 0.0
+      },
+      {
+        "nominal_length_mm": 80.0,
+        "stack_delta_mm": 0.65,
+        "actual_length_mm": 80.0,
+        "variable_left_x_mm": 5.9836,
+        "minimum_arc_radius_mm": 7.0,
+        "clearance_to_base_mm": 7.9569,
+        "clearance_to_lid_mm": 0.585,
+        "clearance_to_j1_mm": 3.1643,
+        "clearance_to_button_keepout_mm": 0.0,
+        "overlap_film_mm3": 0.0
+      },
+      {
+        "nominal_length_mm": 82.0,
+        "stack_delta_mm": -0.65,
+        "actual_length_mm": 82.0,
+        "variable_left_x_mm": 5.893,
+        "minimum_arc_radius_mm": 7.0,
+        "clearance_to_base_mm": 7.9569,
+        "clearance_to_lid_mm": 0.564,
+        "clearance_to_j1_mm": 4.7473,
+        "clearance_to_button_keepout_mm": 0.0,
+        "overlap_film_mm3": 0.0
+      },
+      {
+        "nominal_length_mm": 82.0,
+        "stack_delta_mm": 0.0,
+        "actual_length_mm": 82.0,
+        "variable_left_x_mm": 5.6535,
+        "minimum_arc_radius_mm": 7.0,
+        "clearance_to_base_mm": 7.9569,
+        "clearance_to_lid_mm": 0.3382,
+        "clearance_to_j1_mm": 5.8946,
+        "clearance_to_button_keepout_mm": 0.0,
+        "overlap_film_mm3": 0.0
+      },
+      {
+        "nominal_length_mm": 82.0,
+        "stack_delta_mm": 0.65,
+        "actual_length_mm": 82.0,
+        "variable_left_x_mm": 5.5903,
+        "minimum_arc_radius_mm": 7.0,
+        "clearance_to_base_mm": 7.9569,
+        "clearance_to_lid_mm": 0.2787,
+        "clearance_to_j1_mm": 5.9953,
+        "clearance_to_button_keepout_mm": 0.0,
+        "overlap_film_mm3": 0.0
+      }
+    ],
+    "c6": [
+      {
+        "nominal_length_mm": 78.0,
+        "stack_delta_mm": -0.65,
+        "actual_length_mm": 78.0,
+        "variable_left_x_mm": 9.2076,
+        "minimum_arc_radius_mm": 7.0,
+        "clearance_to_base_mm": 7.9569,
+        "clearance_to_lid_mm": 0.705,
+        "clearance_to_j1_mm": 3.161,
+        "clearance_to_button_keepout_mm": 15.2783,
+        "overlap_film_mm3": 0.0
+      },
+      {
+        "nominal_length_mm": 78.0,
+        "stack_delta_mm": 0.0,
+        "actual_length_mm": 78.0,
+        "variable_left_x_mm": 9.1849,
+        "minimum_arc_radius_mm": 7.0,
+        "clearance_to_base_mm": 7.9569,
+        "clearance_to_lid_mm": 0.705,
+        "clearance_to_j1_mm": 3.1715,
+        "clearance_to_button_keepout_mm": 15.2783,
+        "overlap_film_mm3": 0.0
+      },
+      {
+        "nominal_length_mm": 78.0,
+        "stack_delta_mm": 0.65,
+        "actual_length_mm": 78.0,
+        "variable_left_x_mm": 9.1747,
+        "minimum_arc_radius_mm": 7.0,
+        "clearance_to_base_mm": 7.9569,
+        "clearance_to_lid_mm": 0.705,
+        "clearance_to_j1_mm": 3.1819,
+        "clearance_to_button_keepout_mm": 15.2783,
+        "overlap_film_mm3": 0.0
+      },
+      {
+        "nominal_length_mm": 80.0,
+        "stack_delta_mm": -0.65,
+        "actual_length_mm": 80.0,
+        "variable_left_x_mm": 8.1928,
+        "minimum_arc_radius_mm": 7.0,
+        "clearance_to_base_mm": 7.9569,
+        "clearance_to_lid_mm": 0.705,
+        "clearance_to_j1_mm": 3.1252,
+        "clearance_to_button_keepout_mm": 15.2783,
+        "overlap_film_mm3": 0.0
+      },
+      {
+        "nominal_length_mm": 80.0,
+        "stack_delta_mm": 0.0,
+        "actual_length_mm": 80.0,
+        "variable_left_x_mm": 8.1711,
+        "minimum_arc_radius_mm": 7.0,
+        "clearance_to_base_mm": 7.9569,
+        "clearance_to_lid_mm": 0.705,
+        "clearance_to_j1_mm": 3.1516,
+        "clearance_to_button_keepout_mm": 15.2783,
+        "overlap_film_mm3": 0.0
+      },
+      {
+        "nominal_length_mm": 80.0,
+        "stack_delta_mm": 0.65,
+        "actual_length_mm": 80.0,
+        "variable_left_x_mm": 8.1614,
+        "minimum_arc_radius_mm": 7.0,
+        "clearance_to_base_mm": 7.9569,
+        "clearance_to_lid_mm": 0.705,
+        "clearance_to_j1_mm": 3.1773,
+        "clearance_to_button_keepout_mm": 15.2783,
+        "overlap_film_mm3": 0.0
+      },
+      {
+        "nominal_length_mm": 82.0,
+        "stack_delta_mm": -0.65,
+        "actual_length_mm": 82.0,
+        "variable_left_x_mm": 7.1791,
+        "minimum_arc_radius_mm": 7.0,
+        "clearance_to_base_mm": 7.9569,
+        "clearance_to_lid_mm": 0.6674,
+        "clearance_to_j1_mm": 3.081,
+        "clearance_to_button_keepout_mm": 15.2783,
+        "overlap_film_mm3": 0.0
+      },
+      {
+        "nominal_length_mm": 82.0,
+        "stack_delta_mm": 0.0,
+        "actual_length_mm": 82.0,
+        "variable_left_x_mm": 7.1584,
+        "minimum_arc_radius_mm": 7.0,
+        "clearance_to_base_mm": 7.9569,
+        "clearance_to_lid_mm": 0.6645,
+        "clearance_to_j1_mm": 3.127,
+        "clearance_to_button_keepout_mm": 15.2783,
+        "overlap_film_mm3": 0.0
+      },
+      {
+        "nominal_length_mm": 82.0,
+        "stack_delta_mm": 0.65,
+        "actual_length_mm": 82.0,
+        "variable_left_x_mm": 7.1492,
+        "minimum_arc_radius_mm": 7.0,
+        "clearance_to_base_mm": 7.9569,
+        "clearance_to_lid_mm": 0.6632,
+        "clearance_to_j1_mm": 3.1716,
+        "clearance_to_button_keepout_mm": 15.2783,
+        "overlap_film_mm3": 0.0
+      }
+    ],
+    "film_bounds_note": "Moved 1.30 mm total in Y; it must remain fixed to the lid/antenna hardware, while both U.FL datums remain fixed on the board."
+  },
+  "guide_recommendations": {
+    "fpc": "Reject X33..43/Y-0.50 runway: it intersects the moved maximum film envelope. The short left-side bend must remain open because C3/C6, length and stack cases occupy different portions of it.",
+    "sma": "Separately validated guide apex is X20.9, Y27.25, Z22.45; guide jacket only, not the 4.10 mm sleeve."
+  }
+}

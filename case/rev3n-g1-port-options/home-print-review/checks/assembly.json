@@ -1,0 +1,147 @@
+{
+  "lid-c3-external-closed": {
+    "base_sha256": "457b1b5f98d6274143a6b4a5a94df053ba45e6a43923a520a9a584b50f569c3b",
+    "lid_sha256": "b5d7231f1aaa7e9001d948d6d12ce66735d16ae9df58eaaf69cec498ecccada6",
+    "existing_friction_detents_overlap_mm3": 0.279,
+    "ports": {
+      "boot_body": 0.5,
+      "boot_guard": 0.41
+    },
+    "outside_mm": [
+      67.164,
+      34.132,
+      31.9
+    ]
+  },
+  "lid-c3-external-open": {
+    "base_sha256": "457b1b5f98d6274143a6b4a5a94df053ba45e6a43923a520a9a584b50f569c3b",
+    "lid_sha256": "1d0138b29b87519f294e561b32b4ec33f1efe94f67734bbabeed550b44d88187",
+    "existing_friction_detents_overlap_mm3": 0.279,
+    "ports": {
+      "boot_body": 0.5,
+      "boot_guard": 0.41,
+      "usb_plug_shoulder": 0.2946
+    },
+    "outside_mm": [
+      67.164,
+      34.132,
+      31.9
+    ]
+  },
+  "lid-c3-fpc-closed": {
+    "base_sha256": "457b1b5f98d6274143a6b4a5a94df053ba45e6a43923a520a9a584b50f569c3b",
+    "lid_sha256": "36909edd24f8e0a50c318be57ef25cdba27dc63224846166c905ff80325bdd77",
+    "existing_friction_detents_overlap_mm3": 0.279,
+    "ports": {
+      "boot_body": 0.5,
+      "boot_guard": 0.41
+    },
+    "outside_mm": [
+      67.164,
+      34.132,
+      31.9
+    ]
+  },
+  "lid-c3-fpc-open": {
+    "base_sha256": "457b1b5f98d6274143a6b4a5a94df053ba45e6a43923a520a9a584b50f569c3b",
+    "lid_sha256": "ff3558e40293a7ec9002813e00d087e2711263cace168ee1586ffb06c3af26d8",
+    "existing_friction_detents_overlap_mm3": 0.279,
+    "ports": {
+      "boot_body": 0.5,
+      "boot_guard": 0.41,
+      "usb_plug_shoulder": 0.2946
+    },
+    "outside_mm": [
+      67.164,
+      34.132,
+      31.9
+    ]
+  },
+  "lid-c6-external-closed": {
+    "base_sha256": "457b1b5f98d6274143a6b4a5a94df053ba45e6a43923a520a9a584b50f569c3b",
+    "lid_sha256": "a9517d68f886831adb6ef1284055829a7d50c309aa5dbb9e09d58740c3dba483",
+    "existing_friction_detents_overlap_mm3": 0.279,
+    "ports": {
+      "boot_body": 0.5,
+      "boot_guard": 0.41
+    },
+    "outside_mm": [
+      67.164,
+      34.132,
+      31.9
+    ]
+  },
+  "lid-c6-external-open": {
+    "base_sha256": "457b1b5f98d6274143a6b4a5a94df053ba45e6a43923a520a9a584b50f569c3b",
+    "lid_sha256": "7ce83399b389f05863b37e47dfe29023dc0b461594d4331da8d17f30f6d2893a",
+    "existing_friction_detents_overlap_mm3": 0.279,
+    "ports": {
+      "boot_body": 0.5,
+      "boot_guard": 0.41,
+      "usb_plug_shoulder": 0.2946
+    },
+    "outside_mm": [
+      67.164,
+      34.132,
+      31.9
+    ]
+  },
+  "lid-c6-fpc-closed": {
+    "base_sha256": "457b1b5f98d6274143a6b4a5a94df053ba45e6a43923a520a9a584b50f569c3b",
+    "lid_sha256": "7fb478223e3b4bd271cd1fe731061852abc952656cb4891a00554e8c4fb072bf",
+    "existing_friction_detents_overlap_mm3": 0.279,
+    "ports": {
+      "boot_body": 0.5,
+      "boot_guard": 0.41
+    },
+    "outside_mm": [
+      67.164,
+      34.132,
+      31.9
+    ]
+  },
+  "lid-c6-fpc-open": {
+    "base_sha256": "457b1b5f98d6274143a6b4a5a94df053ba45e6a43923a520a9a584b50f569c3b",
+    "lid_sha256": "59c6085c55e93bb596f5907bdfd0e94e0d71d2f3dd876fc8babdd1a0e423b508",
+    "existing_friction_detents_overlap_mm3": 0.279,
+    "ports": {
+      "boot_body": 0.5,
+      "boot_guard": 0.41,
+      "usb_plug_shoulder": 0.2946
+    },
+    "outside_mm": [
+      67.164,
+      34.132,
+      31.9
+    ]
+  },
+  "lid-c6-onboard-closed": {
+    "base_sha256": "457b1b5f98d6274143a6b4a5a94df053ba45e6a43923a520a9a584b50f569c3b",
+    "lid_sha256": "3afa3df736d85b3c44d706d7ed4a012f7e423471816bc9f52d410de93385cd04",
+    "existing_friction_detents_overlap_mm3": 0.279,
+    "ports": {
+      "boot_body": 0.5,
+      "boot_guard": 0.41
+    },
+    "outside_mm": [
+      67.164,
+      34.132,
+      31.9
+    ]
+  },
+  "lid-c6-onboard-open": {
+    "base_sha256": "457b1b5f98d6274143a6b4a5a94df053ba45e6a43923a520a9a584b50f569c3b",
+    "lid_sha256": "41ce4ab765c1b38aec0ab00c13aae3043a55c0128942a487a3f93a0281f7d968",
+    "existing_friction_detents_overlap_mm3": 0.279,
+    "ports": {
+      "boot_body": 0.5,
+      "boot_guard": 0.41,
+      "usb_plug_shoulder": 0.2946
+    },
+    "outside_mm": [
+      67.164,
+      34.132,
+      31.9
+    ]
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "meshes": {
+    "common-base": {
+      "role": "base",
+      "file": "shells/common-base.stl",
+      "label": "Common base \u00b7 drop-in magnet seats"
+    },
+    "lid-c3-external-closed": {
+      "role": "lid",
+      "file": "shells/lid-c3-external-closed.stl",
+      "label": "C3 lid \u00b7 Side SMA \u00b7 USB closed"
+    },
+    "lid-c3-external-open": {
+      "role": "lid",
+      "file": "shells/lid-c3-external-open.stl",
+      "label": "C3 lid \u00b7 Side SMA \u00b7 USB access"
+    },
+    "lid-c3-fpc-closed": {
+      "role": "lid",
+      "file": "shells/lid-c3-fpc-closed.stl",
+      "label": "C3 lid \u00b7 Internal flat antenna \u00b7 USB closed"
+    },
+    "lid-c3-fpc-open": {
+      "role": "lid",
+      "file": "shells/lid-c3-fpc-open.stl",
+      "label": "C3 lid \u00b7 Internal flat antenna \u00b7 USB access"
+    },
+    "lid-c6-external-closed": {
+      "role": "lid",
+      "file": "shells/lid-c6-external-closed.stl",
+      "label": "C6 lid \u00b7 Side SMA \u00b7 USB closed"
+    },
+    "lid-c6-external-open": {
+      "role": "lid",
+      "file": "shells/lid-c6-external-open.stl",
+      "label": "C6 lid \u00b7 Side SMA \u00b7 USB access"
+    },
+    "lid-c6-fpc-closed": {
+      "role": "lid",
+      "file": "shells/lid-c6-fpc-closed.stl",
+      "label": "C6 lid \u00b7 Internal flat antenna \u00b7 USB closed"
+    },
+    "lid-c6-fpc-open": {
+      "role": "lid",
+      "file": "shells/lid-c6-fpc-open.stl",
+      "label": "C6 lid \u00b7 Internal flat antenna \u00b7 USB access"
+    },
+    "lid-c6-onboard-closed": {
+      "role": "lid",
+      "file": "shells/lid-c6-onboard-closed.stl",
+      "label": "C6 lid \u00b7 Onboard antenna \u00b7 USB closed"
+    },
+    "lid-c6-onboard-open": {
+      "role": "lid",
+      "file": "shells/lid-c6-onboard-open.stl",
+      "label": "C6 lid \u00b7 Onboard antenna \u00b7 USB access"
+    },
+    "film": {
+      "role": "reference",
+      "file": "reference/film.stl",
+      "label": "Film"
+    },
+    "lead-c3-external": {
+      "role": "reference",
+      "file": "reference/lead-c3-external.stl",
+      "label": "Lead c3 external"
+    },
+    "lead-c3-fpc": {
+      "role": "reference",
+      "file": "reference/lead-c3-fpc.stl",
+      "label": "Lead c3 fpc"
+    },
+    "lead-c6-external": {
+      "role": "reference",
+      "file": "reference/lead-c6-external.stl",
+      "label": "Lead c6 external"
+    },
+    "lead-c6-fpc": {
+      "role": "reference",
+      "file": "reference/lead-c6-fpc.stl",
+      "label": "Lead c6 fpc"
+    }
+  },
+  "cases": {
+    "c3-external-closed": {
+      "lid": "lid-c3-external-closed",
+      "base": "common-base",
+      "size": [
+        67.164,
+        34.132,
+        31.9
+      ],
+      "marker": [
+        20.9,
+        27.25,
+        22.45
+      ],
+      "replace": {
+        "U.FL to SMA lead \u00b7 highlighted": "lead-c3-external"
+      },
+      "shift": {
+        "CAB.G11 bulkhead \u00b7 supplier model": [
+          0,
+          1.3,
+          0
+        ],
+        "CAB.G11 washer \u00b7 supplier model": [
+          0,
+          1.3,
+          0
+        ],
+        "CAB.G11 nut \u00b7 supplier model": [
+          0,
+          1.3,
+          0
+        ],
+        "Cable sleeve envelope": [
+          0,
+          1.3,
+          0
+        ],
+        "Example antenna \u00b7 upright": [
+          0,
+          1.3,
+          0
+        ],
+        "Example antenna \u00b7 straight": [
+          0,
+          1.3,
+          0
+        ]
+      },
+      "note": "Thread the bulkhead through the white sidewall. Its washer and nut carry the load. Lay the flexible jacket in the open guide on the opposite wall. Support the tethered lid on opening. The center divider is removed. One common base has three optional glue-in magnet seats. Printed button return, cable fit and RF still need a first article."
+    },
+    "c3-external-open": {
+      "lid": "lid-c3-external-open",
+      "base": "common-base",
+      "size": [
+        67.164,
+        34.132,
+        31.9
+      ],
+      "marker": [
+        20.9,
+        27.25,
+        22.45
+      ],
+      "replace": {
+        "U.FL to SMA lead \u00b7 highlighted": "lead-c3-external"
+      },
+      "shift": {
+        "CAB.G11 bulkhead \u00b7 supplier model": [
+          0,
+          1.3,
+          0
+        ],
+        "CAB.G11 washer \u00b7 supplier model": [
+          0,
+          1.3,
+          0
+        ],
+        "CAB.G11 nut \u00b7 supplier model": [
+          0,
+          1.3,
+          0
+        ],
+        "Cable sleeve envelope": [
+          0,
+          1.3,
+          0
+        ],
+        "Example antenna \u00b7 upright": [
+          0,
+          1.3,
+          0
+        ],
+        "Example antenna \u00b7 straight": [
+          0,
+          1.3,
+          0
+        ]
+      },
+      "note": "Thread the bulkhead through the white sidewall. Its washer and nut carry the load. Lay the flexible jacket in the open guide on the opposite wall. Support the tethered lid on opening. The center divider is removed. One common base has three optional glue-in magnet seats. Printed button return, cable fit and RF still need a first article."
+    },
+    "c3-fpc-closed": {
+      "lid": "lid-c3-fpc-closed",
+      "base": "common-base",
+      "size": [
+        67.164,
+        34.132,
+        31.9
+      ],
+      "marker": [
+        11.8,
+        -0.25,
+        20.0
+      ],
+      "replace": {
+        "Flexible antenna \u00b7 reference envelope": "film",
+        "Internal FPC coax \u00b7 modeled route": "lead-c3-fpc"
+      },
+      "note": "Seat the film in the raised side rails and dress the lead past the short open wall guide. Keep the coax clear of both springs. The center divider is removed. One common base has three optional glue-in magnet seats. Printed button return, cable fit and RF still need a first article."
+    },
+    "c3-fpc-open": {
+      "lid": "lid-c3-fpc-open",
+      "base": "common-base",
+      "size": [
+        67.164,
+        34.132,
+        31.9
+      ],
+      "marker": [
+        11.8,
+        -0.25,
+        20.0
+      ],
+      "replace": {
+        "Flexible antenna \u00b7 reference envelope": "film",
+        "Internal FPC coax \u00b7 modeled route": "lead-c3-fpc"
+      },
+      "note": "Seat the film in the raised side rails and dress the lead past the short open wall guide. Keep the coax clear of both springs. The center divider is removed. One common base has three optional glue-in magnet seats. Printed button return, cable fit and RF still need a first article."
+    },
+    "c6-external-closed": {
+      "lid": "lid-c6-external-closed",
+      "base": "common-base",
+      "size": [
+        67.164,
+        34.132,
+        31.9
+      ],
+      "marker": [
+        20.9,
+        27.25,
+        22.45
+      ],
+      "replace": {
+        "U.FL to SMA lead \u00b7 highlighted": "lead-c6-external"
+      },
+      "shift": {
+        "CAB.G11 bulkhead \u00b7 supplier model": [
+          0,
+          1.3,
+          0
+        ],
+        "CAB.G11 washer \u00b7 supplier model": [
+          0,
+          1.3,
+          0
+        ],
+        "CAB.G11 nut \u00b7 supplier model": [
+          0,
+          1.3,
+          0
+        ],
+        "Cable sleeve envelope": [
+          0,
+          1.3,
+          0
+        ],
+        "Example antenna \u00b7 upright": [
+          0,
+          1.3,
+          0
+        ],
+        "Example antenna \u00b7 straight": [
+          0,
+          1.3,
+          0
+        ]
+      },
+      "note": "Thread the bulkhead through the white sidewall. Its washer and nut carry the load. Lay the flexible jacket in the open guide on the opposite wall. Support the tethered lid on opening. The center divider is removed. One common base has three optional glue-in magnet seats. Printed button return, cable fit and RF still need a first article."
+    },
+    "c6-external-open": {
+      "lid": "lid-c6-external-open",
+      "base": "common-base",
+      "size": [
+        67.164,
+        34.132,
+        31.9
+      ],
+      "marker": [
+        20.9,
+        27.25,
+        22.45
+      ],
+      "replace": {
+        "U.FL to SMA lead \u00b7 highlighted": "lead-c6-external"
+      },
+      "shift": {
+        "CAB.G11 bulkhead \u00b7 supplier model": [
+          0,
+          1.3,
+          0
+        ],
+        "CAB.G11 washer \u00b7 supplier model": [
+          0,
+          1.3,
+          0
+        ],
+        "CAB.G11 nut \u00b7 supplier model": [
+          0,
+          1.3,
+          0
+        ],
+        "Cable sleeve envelope": [
+          0,
+          1.3,
+          0
+        ],
+        "Example antenna \u00b7 upright": [
+          0,
+          1.3,
+          0
+        ],
+        "Example antenna \u00b7 straight": [
+          0,
+          1.3,
+          0
+        ]
+      },
+      "note": "Thread the bulkhead through the white sidewall. Its washer and nut carry the load. Lay the flexible jacket in the open guide on the opposite wall. Support the tethered lid on opening. The center divider is removed. One common base has three optional glue-in magnet seats. Printed button return, cable fit and RF still need a first article."
+    },
+    "c6-fpc-closed": {
+      "lid": "lid-c6-fpc-closed",
+      "base": "common-base",
+      "size": [
+        67.164,
+        34.132,
+        31.9
+      ],
+      "marker": [
+        11.8,
+        0.8,
+        20.0
+      ],
+      "replace": {
+        "Flexible antenna \u00b7 reference envelope": "film",
+        "Internal FPC coax \u00b7 modeled route": "lead-c6-fpc"
+      },
+      "note": "Seat the film in the raised side rails and dress the lead past the short open wall guide. Keep the coax clear of both springs. The center divider is removed. One common base has three optional glue-in magnet seats. Printed button return, cable fit and RF still need a first article."
+    },
+    "c6-fpc-open": {
+      "lid": "lid-c6-fpc-open",
+      "base": "common-base",
+      "size": [
+        67.164,
+        34.132,
+        31.9
+      ],
+      "marker": [
+        11.8,
+        0.8,
+        20.0
+      ],
+      "replace": {
+        "Flexible antenna \u00b7 reference envelope": "film",
+        "Internal FPC coax \u00b7 modeled route": "lead-c6-fpc"
+      },
+      "note": "Seat the film in the raised side rails and dress the lead past the short open wall guide. Keep the coax clear of both springs. The center divider is removed. One common base has three optional glue-in magnet seats. Printed button return, cable fit and RF still need a first article."
+    },
+    "c6-onboard-closed": {
+      "lid": "lid-c6-onboard-closed",
+      "base": "common-base",
+      "size": [
+        67.164,
+        34.132,
+        31.9
+      ],
+      "note": "The onboard antenna needs no coax or cable guide. The center divider is removed. One common base has three optional glue-in magnet seats. Printed button return, cable fit and RF still need a first article."
+    },
+    "c6-onboard-open": {
+      "lid": "lid-c6-onboard-open",
+      "base": "common-base",
+      "size": [
+        67.164,
+        34.132,
+        31.9
+      ],
+      "note": "The onboard antenna needs no coax or cable guide. The center divider is removed. One common base has three optional glue-in magnet seats. Printed button return, cable fit and RF still need a first article."
+    }
+  }
+}

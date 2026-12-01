@@ -1,0 +1,38 @@
+{
+  "c3": {
+    "external-0": {
+      "estimated_nominal_jacket_mm": 5.973,
+      "nominal_lower_bound_mm": 5.762
+    },
+    "external-1": {
+      "estimated_nominal_jacket_mm": 1.901,
+      "nominal_lower_bound_mm": 1.69
+    },
+    "fpc-0": {
+      "estimated_nominal_jacket_mm": 3.362,
+      "nominal_lower_bound_mm": 3.161
+    },
+    "fpc-1": {
+      "estimated_nominal_jacket_mm": 3.362,
+      "nominal_lower_bound_mm": 3.161
+    }
+  },
+  "c6": {
+    "external-0": {
+      "estimated_nominal_jacket_mm": 10.923,
+      "nominal_lower_bound_mm": 10.723
+    },
+    "external-1": {
+      "estimated_nominal_jacket_mm": 7.936,
+      "nominal_lower_bound_mm": 7.735
+    },
+    "fpc-0": {
+      "estimated_nominal_jacket_mm": 10.528,
+      "nominal_lower_bound_mm": 10.337
+    },
+    "fpc-1": {
+      "estimated_nominal_jacket_mm": 7.725,
+      "nominal_lower_bound_mm": 7.534
+    }
+  }
+}

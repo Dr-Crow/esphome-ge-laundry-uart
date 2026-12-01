@@ -1,0 +1,10 @@
+{
+  "internal-fpc-radiator.step": {
+    "added_bulkhead_boss_overlap_mm3": 10.64022,
+    "separation_mm": 0.0
+  },
+  "internal-fpc-maximum-reservation.step": {
+    "added_bulkhead_boss_overlap_mm3": 32.07649,
+    "separation_mm": 0.0
+  }
+}

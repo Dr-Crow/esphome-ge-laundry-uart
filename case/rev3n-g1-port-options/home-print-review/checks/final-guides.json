@@ -1,0 +1,34 @@
+{
+  "c3-fpc": {
+    "min_distance_lower_bound_mm": [
+      12.4311,
+      18.9801
+    ],
+    "saddle_sha256": "290758c3249a4c9abb219e480e301414251196c867768ef4166d5fae51691b43",
+    "pre_guide_sha256": "7b75f84fc162ced6fdfe8fffdf0edea8e085014dc2ce188d41aad6708577323c"
+  },
+  "c3-external": {
+    "min_distance_lower_bound_mm": [
+      9.8956,
+      5.65
+    ],
+    "saddle_sha256": "2160bc6cefae7452187ceaa52a061e318abe6815c532cdf2a8dbd53fdbd6dc57",
+    "pre_guide_sha256": "a7e8cba183d72db4d59b9ec592ea941285e7c34f2b37a4f5397093f76329aab5"
+  },
+  "c6-fpc": {
+    "min_distance_lower_bound_mm": [
+      26.2958,
+      30.9986
+    ],
+    "saddle_sha256": "567fa054a3516bd195b637860c582cc93cc17d29846753298e2d07610af3b634",
+    "pre_guide_sha256": "960d767fd0fe606b6452d5c74f1ecd59e14f6144f9549e7cf88c55db9a92b066"
+  },
+  "c6-external": {
+    "min_distance_lower_bound_mm": [
+      19.7777,
+      16.8476
+    ],
+    "saddle_sha256": "2160bc6cefae7452187ceaa52a061e318abe6815c532cdf2a8dbd53fdbd6dc57",
+    "pre_guide_sha256": "4f7e8642fdde2b255559a4f97c94faac484685fc2b6180893d16697c1ca2fbf2"
+  }
+}

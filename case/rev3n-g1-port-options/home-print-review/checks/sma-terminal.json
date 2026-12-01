@@ -1,0 +1,18 @@
+{
+  "c3": {
+    "registered_plug_sha256": "3fe3fc0701a751ee43c72cc4f1a373bb140123b4ff64720442b074bd457e228b",
+    "fitted_plug_to_spring_by_cap_height_mm": {
+      "-0.65": 1.408298,
+      "0": 1.408298,
+      "0.65": 1.408298
+    }
+  },
+  "c6": {
+    "registered_plug_sha256": "9de1971084b9b643866b65bf492c712596e1141f2d63413633866549bdf4f843",
+    "fitted_plug_to_spring_by_cap_height_mm": {
+      "-0.65": 8.399999,
+      "0": 7.749999,
+      "0.65": 7.099999
+    }
+  }
+}

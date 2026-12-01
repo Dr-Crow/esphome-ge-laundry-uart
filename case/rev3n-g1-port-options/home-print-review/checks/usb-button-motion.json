@@ -1,0 +1,2434 @@
+{
+  "purpose": "Final-current naked-shell, actual moving leaf/pusher press sweep. Guide intentionally excluded until supplied.",
+  "status": "CAD-only. No print, switch electrical, USB service, or environmental acceptance implied.",
+  "units": "mm, mm3",
+  "sources": {
+    "common_width_base": {
+      "path": "/tmp/ge-simple2/width/common-base-rj45-fpc-1p30/common-base.step",
+      "sha256": "457b1b5f98d6274143a6b4a5a94df053ba45e6a43923a520a9a584b50f569c3b",
+      "valid": true
+    },
+    "official_switch_registration": {
+      "path": "/tmp/ge-simple2/integration/export/checks/seeed-switches.json",
+      "sha256": "85de0291060e77b09f5fe2610e3221c5bb192888176fb8b634e59aecf7eade1b"
+    }
+  },
+  "geometry_definition": {
+    "full_white_usb_tunnel_clip": "X=59.61..64.61, Y=-1..32, Z=17.18..25.54; includes hood/backing, not only sill",
+    "smoky_screen_clip": "X=59.40..61.90, Y=9.90..25.90, Z=10.40..17.00 on the exact common-width base",
+    "motion_model": "Actual clipped flexible leaf/plunger rigidly translated down through CAD hard stop; leaf flexure is not FEA."
+  },
+  "buttons": {
+    "c3": {
+      "axes": [
+        [
+          39.66065,
+          13.419502,
+          "RESET"
+        ],
+        [
+          39.66065,
+          22.309502,
+          "BOOT"
+        ]
+      ],
+      "tip_z": 19.6,
+      "cap_height": 14.1,
+      "stroke": 0.4
+    },
+    "c6": {
+      "axes": [
+        [
+          58.00895,
+          11.289302,
+          "BOOT"
+        ],
+        [
+          58.00895,
+          24.446502,
+          "RESET"
+        ]
+      ],
+      "tip_z": 18.63,
+      "cap_height": 13.13,
+      "stroke": 0.36
+    }
+  },
+  "lids": {
+    "c3-external": {
+      "source": {
+        "path": "/tmp/ge-simple2/integration/pre-guide/c3-external.step",
+        "sha256": "a7e8cba183d72db4d59b9ec592ea941285e7c34f2b37a4f5397093f76329aab5",
+        "valid": true
+      },
+      "full_white_usb_tunnel_bounds_mm": [
+        59.61,
+        -1.0,
+        17.18,
+        64.61,
+        30.432,
+        25.54
+      ],
+      "smoky_screen_bounds_mm": [
+        59.45,
+        9.914502,
+        10.4,
+        61.88,
+        25.814502,
+        16.94
+      ],
+      "buttons": [
+        {
+          "function": "RESET",
+          "axis_xyz_mm": [
+            39.66065,
+            13.419502,
+            19.6
+          ],
+          "moving_leaf_clip_bounds_mm": [
+            36.41065,
+            10.819502,
+            19.6,
+            42.26065,
+            16.019502,
+            30.4
+          ],
+          "cad_hard_stop_stroke_mm": 0.4,
+          "actual_leaf_press_sweep": [
+            {
+              "stroke_fraction": 0.0,
+              "downward_motion_mm": 0.0,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 17.818068,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  42.26065,
+                  13.419502,
+                  29.6
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  13.419502,
+                  25.54
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 19.452081,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  40.18065,
+                  13.419502,
+                  19.6
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  13.419502,
+                  16.94
+                ]
+              }
+            },
+            {
+              "stroke_fraction": 0.5,
+              "downward_motion_mm": 0.2,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 17.773563,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  42.26065,
+                  13.419502,
+                  29.4
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  13.419502,
+                  25.54
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 19.425742,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  40.18065,
+                  13.419502,
+                  19.4
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  13.419502,
+                  16.94
+                ]
+              }
+            },
+            {
+              "stroke_fraction": 1.0,
+              "downward_motion_mm": 0.4,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 17.731203,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  42.26065,
+                  13.419502,
+                  29.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  13.419502,
+                  25.54
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 19.401429,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  40.18065,
+                  13.419502,
+                  19.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  13.419502,
+                  16.94
+                ]
+              }
+            }
+          ],
+          "per_switch_height_cases": [
+            {
+              "switch_cap_height_delta_mm": -0.65,
+              "calibrated_tip_z_mm": 18.95,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.15,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 17.731203,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  42.26065,
+                  13.419502,
+                  29.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  13.419502,
+                  25.54
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 19.336493,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  40.18065,
+                  13.419502,
+                  18.55
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  13.419502,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": 0.9,
+              "uncalibrated_status": "cannot reach before hard stop"
+            },
+            {
+              "switch_cap_height_delta_mm": 0.0,
+              "calibrated_tip_z_mm": 19.6,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.15,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 17.731203,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  42.26065,
+                  13.419502,
+                  29.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  13.419502,
+                  25.54
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 19.401429,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  40.18065,
+                  13.419502,
+                  19.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  13.419502,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": 0.25,
+              "uncalibrated_status": "needs measured calibration"
+            },
+            {
+              "switch_cap_height_delta_mm": 0.65,
+              "calibrated_tip_z_mm": 20.25,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.15,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 17.731203,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  42.26065,
+                  13.419502,
+                  29.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  13.419502,
+                  25.54
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 19.401429,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  40.18065,
+                  13.419502,
+                  19.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  13.419502,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": -0.4,
+              "uncalibrated_status": "preloads switch"
+            }
+          ]
+        },
+        {
+          "function": "BOOT",
+          "axis_xyz_mm": [
+            39.66065,
+            22.309502,
+            19.6
+          ],
+          "moving_leaf_clip_bounds_mm": [
+            36.41065,
+            19.709502,
+            19.6,
+            42.26065,
+            24.909502,
+            30.4
+          ],
+          "cad_hard_stop_stroke_mm": 0.4,
+          "actual_leaf_press_sweep": [
+            {
+              "stroke_fraction": 0.0,
+              "downward_motion_mm": 0.0,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 17.818068,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  42.26065,
+                  22.309502,
+                  29.6
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  22.309502,
+                  25.54
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 19.452081,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  40.18065,
+                  22.309502,
+                  19.6
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  22.309502,
+                  16.94
+                ]
+              }
+            },
+            {
+              "stroke_fraction": 0.5,
+              "downward_motion_mm": 0.2,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 17.773563,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  42.26065,
+                  22.309502,
+                  29.4
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  22.309502,
+                  25.54
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 19.425742,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  40.18065,
+                  22.309502,
+                  19.4
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  22.309502,
+                  16.94
+                ]
+              }
+            },
+            {
+              "stroke_fraction": 1.0,
+              "downward_motion_mm": 0.4,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 17.731203,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  42.26065,
+                  22.309502,
+                  29.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  22.309502,
+                  25.54
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 19.401429,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  40.18065,
+                  22.309502,
+                  19.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  22.309502,
+                  16.94
+                ]
+              }
+            }
+          ],
+          "per_switch_height_cases": [
+            {
+              "switch_cap_height_delta_mm": -0.65,
+              "calibrated_tip_z_mm": 18.95,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.15,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 17.731203,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  42.26065,
+                  22.309502,
+                  29.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  22.309502,
+                  25.54
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 19.336493,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  40.18065,
+                  22.309502,
+                  18.55
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  22.309502,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": 0.9,
+              "uncalibrated_status": "cannot reach before hard stop"
+            },
+            {
+              "switch_cap_height_delta_mm": 0.0,
+              "calibrated_tip_z_mm": 19.6,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.15,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 17.731203,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  42.26065,
+                  22.309502,
+                  29.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  22.309502,
+                  25.54
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 19.401429,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  40.18065,
+                  22.309502,
+                  19.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  22.309502,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": 0.25,
+              "uncalibrated_status": "needs measured calibration"
+            },
+            {
+              "switch_cap_height_delta_mm": 0.65,
+              "calibrated_tip_z_mm": 20.25,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.15,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 17.731203,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  42.26065,
+                  22.309502,
+                  29.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  22.309502,
+                  25.54
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 19.401429,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  40.18065,
+                  22.309502,
+                  19.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  22.309502,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": -0.4,
+              "uncalibrated_status": "preloads switch"
+            }
+          ]
+        }
+      ]
+    },
+    "c3-fpc": {
+      "source": {
+        "path": "/tmp/ge-simple2/integration/pre-guide/c3-fpc.step",
+        "sha256": "7b75f84fc162ced6fdfe8fffdf0edea8e085014dc2ce188d41aad6708577323c",
+        "valid": true
+      },
+      "full_white_usb_tunnel_bounds_mm": [
+        59.61,
+        -1.0,
+        17.18,
+        64.61,
+        30.432,
+        25.54
+      ],
+      "smoky_screen_bounds_mm": [
+        59.45,
+        9.914502,
+        10.4,
+        61.88,
+        25.814502,
+        16.94
+      ],
+      "buttons": [
+        {
+          "function": "RESET",
+          "axis_xyz_mm": [
+            39.66065,
+            13.419502,
+            19.6
+          ],
+          "moving_leaf_clip_bounds_mm": [
+            36.41065,
+            10.819502,
+            19.6,
+            42.26065,
+            16.019502,
+            30.4
+          ],
+          "cad_hard_stop_stroke_mm": 0.4,
+          "actual_leaf_press_sweep": [
+            {
+              "stroke_fraction": 0.0,
+              "downward_motion_mm": 0.0,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 17.818068,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  42.26065,
+                  13.419502,
+                  29.6
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  13.419502,
+                  25.54
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 19.452081,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  40.18065,
+                  13.419502,
+                  19.6
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  13.419502,
+                  16.94
+                ]
+              }
+            },
+            {
+              "stroke_fraction": 0.5,
+              "downward_motion_mm": 0.2,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 17.773563,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  42.26065,
+                  13.419502,
+                  29.4
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  13.419502,
+                  25.54
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 19.425742,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  40.18065,
+                  13.419502,
+                  19.4
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  13.419502,
+                  16.94
+                ]
+              }
+            },
+            {
+              "stroke_fraction": 1.0,
+              "downward_motion_mm": 0.4,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 17.731203,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  42.26065,
+                  13.419502,
+                  29.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  13.419502,
+                  25.54
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 19.401429,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  40.18065,
+                  13.419502,
+                  19.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  13.419502,
+                  16.94
+                ]
+              }
+            }
+          ],
+          "per_switch_height_cases": [
+            {
+              "switch_cap_height_delta_mm": -0.65,
+              "calibrated_tip_z_mm": 18.95,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.15,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 17.731203,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  42.26065,
+                  13.419502,
+                  29.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  13.419502,
+                  25.54
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 19.336493,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  40.18065,
+                  13.419502,
+                  18.55
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  13.419502,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": 0.9,
+              "uncalibrated_status": "cannot reach before hard stop"
+            },
+            {
+              "switch_cap_height_delta_mm": 0.0,
+              "calibrated_tip_z_mm": 19.6,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.15,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 17.731203,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  42.26065,
+                  13.419502,
+                  29.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  13.419502,
+                  25.54
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 19.401429,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  40.18065,
+                  13.419502,
+                  19.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  13.419502,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": 0.25,
+              "uncalibrated_status": "needs measured calibration"
+            },
+            {
+              "switch_cap_height_delta_mm": 0.65,
+              "calibrated_tip_z_mm": 20.25,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.15,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 17.731203,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  42.26065,
+                  13.419502,
+                  29.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  13.419502,
+                  25.54
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 19.401429,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  40.18065,
+                  13.419502,
+                  19.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  13.419502,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": -0.4,
+              "uncalibrated_status": "preloads switch"
+            }
+          ]
+        },
+        {
+          "function": "BOOT",
+          "axis_xyz_mm": [
+            39.66065,
+            22.309502,
+            19.6
+          ],
+          "moving_leaf_clip_bounds_mm": [
+            36.41065,
+            19.709502,
+            19.6,
+            42.26065,
+            24.909502,
+            30.4
+          ],
+          "cad_hard_stop_stroke_mm": 0.4,
+          "actual_leaf_press_sweep": [
+            {
+              "stroke_fraction": 0.0,
+              "downward_motion_mm": 0.0,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 17.818068,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  42.26065,
+                  22.309502,
+                  29.6
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  22.309502,
+                  25.54
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 19.452081,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  40.18065,
+                  22.309502,
+                  19.6
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  22.309502,
+                  16.94
+                ]
+              }
+            },
+            {
+              "stroke_fraction": 0.5,
+              "downward_motion_mm": 0.2,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 17.773563,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  42.26065,
+                  22.309502,
+                  29.4
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  22.309502,
+                  25.54
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 19.425742,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  40.18065,
+                  22.309502,
+                  19.4
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  22.309502,
+                  16.94
+                ]
+              }
+            },
+            {
+              "stroke_fraction": 1.0,
+              "downward_motion_mm": 0.4,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 17.731203,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  42.26065,
+                  22.309502,
+                  29.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  22.309502,
+                  25.54
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 19.401429,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  40.18065,
+                  22.309502,
+                  19.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  22.309502,
+                  16.94
+                ]
+              }
+            }
+          ],
+          "per_switch_height_cases": [
+            {
+              "switch_cap_height_delta_mm": -0.65,
+              "calibrated_tip_z_mm": 18.95,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.15,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 17.731203,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  42.26065,
+                  22.309502,
+                  29.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  22.309502,
+                  25.54
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 19.336493,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  40.18065,
+                  22.309502,
+                  18.55
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  22.309502,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": 0.9,
+              "uncalibrated_status": "cannot reach before hard stop"
+            },
+            {
+              "switch_cap_height_delta_mm": 0.0,
+              "calibrated_tip_z_mm": 19.6,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.15,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 17.731203,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  42.26065,
+                  22.309502,
+                  29.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  22.309502,
+                  25.54
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 19.401429,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  40.18065,
+                  22.309502,
+                  19.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  22.309502,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": 0.25,
+              "uncalibrated_status": "needs measured calibration"
+            },
+            {
+              "switch_cap_height_delta_mm": 0.65,
+              "calibrated_tip_z_mm": 20.25,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.15,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 17.731203,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  42.26065,
+                  22.309502,
+                  29.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  22.309502,
+                  25.54
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 19.401429,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  40.18065,
+                  22.309502,
+                  19.2
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  22.309502,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": -0.4,
+              "uncalibrated_status": "preloads switch"
+            }
+          ]
+        }
+      ]
+    },
+    "c6-external": {
+      "source": {
+        "path": "/tmp/ge-simple2/integration/pre-guide/c6-external.step",
+        "sha256": "4f7e8642fdde2b255559a4f97c94faac484685fc2b6180893d16697c1ca2fbf2",
+        "valid": true
+      },
+      "full_white_usb_tunnel_bounds_mm": [
+        59.61,
+        -1.0,
+        17.18,
+        64.61,
+        30.432,
+        25.54
+      ],
+      "smoky_screen_bounds_mm": [
+        59.45,
+        9.914502,
+        10.4,
+        61.88,
+        25.814502,
+        16.94
+      ],
+      "buttons": [
+        {
+          "function": "BOOT",
+          "axis_xyz_mm": [
+            58.00895,
+            11.289302,
+            18.63
+          ],
+          "moving_leaf_clip_bounds_mm": [
+            54.75895,
+            8.689302,
+            18.63,
+            60.60895,
+            13.889302,
+            30.4
+          ],
+          "cad_hard_stop_stroke_mm": 0.36,
+          "actual_leaf_press_sweep": [
+            {
+              "stroke_fraction": 0.0,
+              "downward_motion_mm": 0.0,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  11.289302,
+                  22.5
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  11.289302,
+                  22.5
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 1.92469,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  11.289302,
+                  18.63
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  11.289302,
+                  16.94
+                ]
+              }
+            },
+            {
+              "stroke_fraction": 0.5,
+              "downward_motion_mm": 0.18,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  11.289302,
+                  22.32
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  11.289302,
+                  22.32
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 1.768738,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  11.289302,
+                  18.45
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  11.289302,
+                  16.94
+                ]
+              }
+            },
+            {
+              "stroke_fraction": 1.0,
+              "downward_motion_mm": 0.36,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  11.289302,
+                  22.14
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  11.289302,
+                  22.14
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 1.617786,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  11.289302,
+                  18.27
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  11.289302,
+                  16.94
+                ]
+              }
+            }
+          ],
+          "per_switch_height_cases": [
+            {
+              "switch_cap_height_delta_mm": -0.65,
+              "calibrated_tip_z_mm": 17.98,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.11,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  11.289302,
+                  22.14
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  11.289302,
+                  22.14
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 1.144873,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  11.289302,
+                  17.62
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  11.289302,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": 0.9,
+              "uncalibrated_status": "cannot reach before hard stop"
+            },
+            {
+              "switch_cap_height_delta_mm": 0.0,
+              "calibrated_tip_z_mm": 18.63,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.11,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  11.289302,
+                  22.14
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  11.289302,
+                  22.14
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 1.617786,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  11.289302,
+                  18.27
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  11.289302,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": 0.25,
+              "uncalibrated_status": "needs measured calibration"
+            },
+            {
+              "switch_cap_height_delta_mm": 0.65,
+              "calibrated_tip_z_mm": 19.28,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.11,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  11.289302,
+                  22.14
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  11.289302,
+                  22.14
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 1.617786,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  11.289302,
+                  18.27
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  11.289302,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": -0.4,
+              "uncalibrated_status": "preloads switch"
+            }
+          ]
+        },
+        {
+          "function": "RESET",
+          "axis_xyz_mm": [
+            58.00895,
+            24.446502,
+            18.63
+          ],
+          "moving_leaf_clip_bounds_mm": [
+            54.75895,
+            21.846502,
+            18.63,
+            60.60895,
+            27.046502,
+            30.4
+          ],
+          "cad_hard_stop_stroke_mm": 0.36,
+          "actual_leaf_press_sweep": [
+            {
+              "stroke_fraction": 0.0,
+              "downward_motion_mm": 0.0,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  24.446502,
+                  22.5
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  24.446502,
+                  22.5
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 1.92469,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  24.446502,
+                  18.63
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  24.446502,
+                  16.94
+                ]
+              }
+            },
+            {
+              "stroke_fraction": 0.5,
+              "downward_motion_mm": 0.18,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  24.446502,
+                  22.32
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  24.446502,
+                  22.32
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 1.768738,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  24.446502,
+                  18.45
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  24.446502,
+                  16.94
+                ]
+              }
+            },
+            {
+              "stroke_fraction": 1.0,
+              "downward_motion_mm": 0.36,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  24.446502,
+                  22.14
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  24.446502,
+                  22.14
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 1.617786,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  24.446502,
+                  18.27
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  24.446502,
+                  16.94
+                ]
+              }
+            }
+          ],
+          "per_switch_height_cases": [
+            {
+              "switch_cap_height_delta_mm": -0.65,
+              "calibrated_tip_z_mm": 17.98,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.11,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  24.446502,
+                  22.14
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  24.446502,
+                  22.14
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 1.144873,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  24.446502,
+                  17.62
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  24.446502,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": 0.9,
+              "uncalibrated_status": "cannot reach before hard stop"
+            },
+            {
+              "switch_cap_height_delta_mm": 0.0,
+              "calibrated_tip_z_mm": 18.63,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.11,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  24.446502,
+                  22.14
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  24.446502,
+                  22.14
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 1.617786,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  24.446502,
+                  18.27
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  24.446502,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": 0.25,
+              "uncalibrated_status": "needs measured calibration"
+            },
+            {
+              "switch_cap_height_delta_mm": 0.65,
+              "calibrated_tip_z_mm": 19.28,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.11,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  24.446502,
+                  22.14
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  24.446502,
+                  22.14
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 1.617786,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  24.446502,
+                  18.27
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  24.446502,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": -0.4,
+              "uncalibrated_status": "preloads switch"
+            }
+          ]
+        }
+      ]
+    },
+    "c6-fpc": {
+      "source": {
+        "path": "/tmp/ge-simple2/integration/pre-guide/c6-fpc.step",
+        "sha256": "960d767fd0fe606b6452d5c74f1ecd59e14f6144f9549e7cf88c55db9a92b066",
+        "valid": true
+      },
+      "full_white_usb_tunnel_bounds_mm": [
+        59.61,
+        -1.0,
+        17.18,
+        64.61,
+        30.432,
+        25.54
+      ],
+      "smoky_screen_bounds_mm": [
+        59.45,
+        9.914502,
+        10.4,
+        61.88,
+        25.814502,
+        16.94
+      ],
+      "buttons": [
+        {
+          "function": "BOOT",
+          "axis_xyz_mm": [
+            58.00895,
+            11.289302,
+            18.63
+          ],
+          "moving_leaf_clip_bounds_mm": [
+            54.75895,
+            8.689302,
+            18.63,
+            60.60895,
+            13.889302,
+            30.4
+          ],
+          "cad_hard_stop_stroke_mm": 0.36,
+          "actual_leaf_press_sweep": [
+            {
+              "stroke_fraction": 0.0,
+              "downward_motion_mm": 0.0,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  11.289302,
+                  22.5
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  11.289302,
+                  22.5
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 1.92469,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  11.289302,
+                  18.63
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  11.289302,
+                  16.94
+                ]
+              }
+            },
+            {
+              "stroke_fraction": 0.5,
+              "downward_motion_mm": 0.18,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  11.289302,
+                  22.32
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  11.289302,
+                  22.32
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 1.768738,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  11.289302,
+                  18.45
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  11.289302,
+                  16.94
+                ]
+              }
+            },
+            {
+              "stroke_fraction": 1.0,
+              "downward_motion_mm": 0.36,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  11.289302,
+                  22.14
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  11.289302,
+                  22.14
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 1.617786,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  11.289302,
+                  18.27
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  11.289302,
+                  16.94
+                ]
+              }
+            }
+          ],
+          "per_switch_height_cases": [
+            {
+              "switch_cap_height_delta_mm": -0.65,
+              "calibrated_tip_z_mm": 17.98,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.11,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  11.289302,
+                  22.14
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  11.289302,
+                  22.14
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 1.144873,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  11.289302,
+                  17.62
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  11.289302,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": 0.9,
+              "uncalibrated_status": "cannot reach before hard stop"
+            },
+            {
+              "switch_cap_height_delta_mm": 0.0,
+              "calibrated_tip_z_mm": 18.63,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.11,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  11.289302,
+                  22.14
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  11.289302,
+                  22.14
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 1.617786,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  11.289302,
+                  18.27
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  11.289302,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": 0.25,
+              "uncalibrated_status": "needs measured calibration"
+            },
+            {
+              "switch_cap_height_delta_mm": 0.65,
+              "calibrated_tip_z_mm": 19.28,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.11,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  11.289302,
+                  22.14
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  11.289302,
+                  22.14
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 1.617786,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  11.289302,
+                  18.27
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  11.289302,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": -0.4,
+              "uncalibrated_status": "preloads switch"
+            }
+          ]
+        },
+        {
+          "function": "RESET",
+          "axis_xyz_mm": [
+            58.00895,
+            24.446502,
+            18.63
+          ],
+          "moving_leaf_clip_bounds_mm": [
+            54.75895,
+            21.846502,
+            18.63,
+            60.60895,
+            27.046502,
+            30.4
+          ],
+          "cad_hard_stop_stroke_mm": 0.36,
+          "actual_leaf_press_sweep": [
+            {
+              "stroke_fraction": 0.0,
+              "downward_motion_mm": 0.0,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  24.446502,
+                  22.5
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  24.446502,
+                  22.5
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 1.92469,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  24.446502,
+                  18.63
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  24.446502,
+                  16.94
+                ]
+              }
+            },
+            {
+              "stroke_fraction": 0.5,
+              "downward_motion_mm": 0.18,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  24.446502,
+                  22.32
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  24.446502,
+                  22.32
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 1.768738,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  24.446502,
+                  18.45
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  24.446502,
+                  16.94
+                ]
+              }
+            },
+            {
+              "stroke_fraction": 1.0,
+              "downward_motion_mm": 0.36,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  24.446502,
+                  22.14
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  24.446502,
+                  22.14
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 1.617786,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  24.446502,
+                  18.27
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  24.446502,
+                  16.94
+                ]
+              }
+            }
+          ],
+          "per_switch_height_cases": [
+            {
+              "switch_cap_height_delta_mm": -0.65,
+              "calibrated_tip_z_mm": 17.98,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.11,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  24.446502,
+                  22.14
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  24.446502,
+                  22.14
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 1.144873,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  24.446502,
+                  17.62
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  24.446502,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": 0.9,
+              "uncalibrated_status": "cannot reach before hard stop"
+            },
+            {
+              "switch_cap_height_delta_mm": 0.0,
+              "calibrated_tip_z_mm": 18.63,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.11,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  24.446502,
+                  22.14
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  24.446502,
+                  22.14
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 1.617786,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  24.446502,
+                  18.27
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  24.446502,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": 0.25,
+              "uncalibrated_status": "needs measured calibration"
+            },
+            {
+              "switch_cap_height_delta_mm": 0.65,
+              "calibrated_tip_z_mm": 19.28,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.11,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  24.446502,
+                  22.14
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  24.446502,
+                  22.14
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 1.617786,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  24.446502,
+                  18.27
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  24.446502,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": -0.4,
+              "uncalibrated_status": "preloads switch"
+            }
+          ]
+        }
+      ]
+    },
+    "c6-onboard": {
+      "source": {
+        "path": "/tmp/ge-simple2/integration/pre-guide/c6-onboard.step",
+        "sha256": "7decc34b0fce4faa680756e8582d87ecbd613efbfd0de807a3f8c6a7ed35cad2",
+        "valid": true
+      },
+      "full_white_usb_tunnel_bounds_mm": [
+        59.61,
+        -1.0,
+        17.18,
+        64.61,
+        30.432,
+        25.54
+      ],
+      "smoky_screen_bounds_mm": [
+        59.45,
+        9.914502,
+        10.4,
+        61.88,
+        25.814502,
+        16.94
+      ],
+      "buttons": [
+        {
+          "function": "BOOT",
+          "axis_xyz_mm": [
+            58.00895,
+            11.289302,
+            18.63
+          ],
+          "moving_leaf_clip_bounds_mm": [
+            54.75895,
+            8.689302,
+            18.63,
+            60.60895,
+            13.889302,
+            30.4
+          ],
+          "cad_hard_stop_stroke_mm": 0.36,
+          "actual_leaf_press_sweep": [
+            {
+              "stroke_fraction": 0.0,
+              "downward_motion_mm": 0.0,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  11.289302,
+                  22.5
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  11.289302,
+                  22.5
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 1.92469,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  11.289302,
+                  18.63
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  11.289302,
+                  16.94
+                ]
+              }
+            },
+            {
+              "stroke_fraction": 0.5,
+              "downward_motion_mm": 0.18,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  11.289302,
+                  22.32
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  11.289302,
+                  22.32
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 1.768738,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  11.289302,
+                  18.45
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  11.289302,
+                  16.94
+                ]
+              }
+            },
+            {
+              "stroke_fraction": 1.0,
+              "downward_motion_mm": 0.36,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  11.289302,
+                  22.14
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  11.289302,
+                  22.14
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 1.617786,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  11.289302,
+                  18.27
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  11.289302,
+                  16.94
+                ]
+              }
+            }
+          ],
+          "per_switch_height_cases": [
+            {
+              "switch_cap_height_delta_mm": -0.65,
+              "calibrated_tip_z_mm": 17.98,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.11,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  11.289302,
+                  22.14
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  11.289302,
+                  22.14
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 1.144873,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  11.289302,
+                  17.62
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  11.289302,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": 0.9,
+              "uncalibrated_status": "cannot reach before hard stop"
+            },
+            {
+              "switch_cap_height_delta_mm": 0.0,
+              "calibrated_tip_z_mm": 18.63,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.11,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  11.289302,
+                  22.14
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  11.289302,
+                  22.14
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 1.617786,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  11.289302,
+                  18.27
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  11.289302,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": 0.25,
+              "uncalibrated_status": "needs measured calibration"
+            },
+            {
+              "switch_cap_height_delta_mm": 0.65,
+              "calibrated_tip_z_mm": 19.28,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.11,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  11.289302,
+                  22.14
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  11.289302,
+                  22.14
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 1.617786,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  11.289302,
+                  18.27
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  11.289302,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": -0.4,
+              "uncalibrated_status": "preloads switch"
+            }
+          ]
+        },
+        {
+          "function": "RESET",
+          "axis_xyz_mm": [
+            58.00895,
+            24.446502,
+            18.63
+          ],
+          "moving_leaf_clip_bounds_mm": [
+            54.75895,
+            21.846502,
+            18.63,
+            60.60895,
+            27.046502,
+            30.4
+          ],
+          "cad_hard_stop_stroke_mm": 0.36,
+          "actual_leaf_press_sweep": [
+            {
+              "stroke_fraction": 0.0,
+              "downward_motion_mm": 0.0,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  24.446502,
+                  22.5
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  24.446502,
+                  22.5
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 1.92469,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  24.446502,
+                  18.63
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  24.446502,
+                  16.94
+                ]
+              }
+            },
+            {
+              "stroke_fraction": 0.5,
+              "downward_motion_mm": 0.18,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  24.446502,
+                  22.32
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  24.446502,
+                  22.32
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 1.768738,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  24.446502,
+                  18.45
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  24.446502,
+                  16.94
+                ]
+              }
+            },
+            {
+              "stroke_fraction": 1.0,
+              "downward_motion_mm": 0.36,
+              "to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  24.446502,
+                  22.14
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  24.446502,
+                  22.14
+                ]
+              },
+              "to_smoky_screen": {
+                "clearance_mm": 1.617786,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  24.446502,
+                  18.27
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  24.446502,
+                  16.94
+                ]
+              }
+            }
+          ],
+          "per_switch_height_cases": [
+            {
+              "switch_cap_height_delta_mm": -0.65,
+              "calibrated_tip_z_mm": 17.98,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.11,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  24.446502,
+                  22.14
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  24.446502,
+                  22.14
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 1.144873,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  24.446502,
+                  17.62
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  24.446502,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": 0.9,
+              "uncalibrated_status": "cannot reach before hard stop"
+            },
+            {
+              "switch_cap_height_delta_mm": 0.0,
+              "calibrated_tip_z_mm": 18.63,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.11,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  24.446502,
+                  22.14
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  24.446502,
+                  22.14
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 1.617786,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  24.446502,
+                  18.27
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  24.446502,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": 0.25,
+              "uncalibrated_status": "needs measured calibration"
+            },
+            {
+              "switch_cap_height_delta_mm": 0.65,
+              "calibrated_tip_z_mm": 19.28,
+              "released_gap_mm": 0.25,
+              "post_gap_depression_at_hard_stop_mm": 0.11,
+              "full_press_to_full_white_usb_tunnel": {
+                "clearance_mm": 0.55105,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  59.05895,
+                  24.446502,
+                  22.14
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.61,
+                  24.446502,
+                  22.14
+                ]
+              },
+              "full_press_to_smoky_screen": {
+                "clearance_mm": 1.617786,
+                "overlap_mm3": 0.0,
+                "moving_witness_xyz_mm": [
+                  58.52895,
+                  24.446502,
+                  18.27
+                ],
+                "obstacle_witness_xyz_mm": [
+                  59.45,
+                  24.446502,
+                  16.94
+                ]
+              },
+              "uncalibrated_nominal_tip_gap_mm": -0.4,
+              "uncalibrated_status": "preloads switch"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

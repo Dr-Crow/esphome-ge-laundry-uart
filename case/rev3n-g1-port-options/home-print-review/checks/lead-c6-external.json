@@ -1,0 +1,182 @@
+[
+  {
+    "length_mm": 98.0,
+    "min_continuous_radius_bound": 7.0672,
+    "start_straight_mm": 17.2,
+    "board_tangent_deg": -28.2,
+    "final_crimp_xyz": [
+      36.01793619174003,
+      24.05070505947622,
+      19.200000000000003
+    ],
+    "stack_delta": -0.65,
+    "guide_min_clearance_bound_mm": 0.297,
+    "guide_midpoint_route_xyz": [
+      20.823,
+      27.25,
+      22.45
+    ],
+    "return_to_sleeve_bound_mm": 4.798,
+    "return_to_jacket_gt_mm": 1.169
+  },
+  {
+    "length_mm": 98.0,
+    "min_continuous_radius_bound": 7.0355,
+    "start_straight_mm": 17.2,
+    "board_tangent_deg": -28.2,
+    "final_crimp_xyz": [
+      36.01793619174003,
+      24.05070505947622,
+      19.85
+    ],
+    "stack_delta": 0,
+    "guide_min_clearance_bound_mm": 0.297,
+    "guide_midpoint_route_xyz": [
+      20.823,
+      27.25,
+      22.45
+    ],
+    "return_to_sleeve_bound_mm": 4.648,
+    "return_to_jacket_gt_mm": 1.169
+  },
+  {
+    "length_mm": 98.0,
+    "min_continuous_radius_bound": 6.8589,
+    "start_straight_mm": 17.2,
+    "board_tangent_deg": -28.2,
+    "final_crimp_xyz": [
+      36.01793619174003,
+      24.05070505947622,
+      20.5
+    ],
+    "stack_delta": 0.65,
+    "guide_min_clearance_bound_mm": 0.297,
+    "guide_midpoint_route_xyz": [
+      20.823,
+      27.25,
+      22.45
+    ],
+    "return_to_sleeve_bound_mm": 4.498,
+    "return_to_jacket_gt_mm": 1.169
+  },
+  {
+    "length_mm": 100.0,
+    "min_continuous_radius_bound": 7.0672,
+    "start_straight_mm": 17.2,
+    "board_tangent_deg": -28.2,
+    "final_crimp_xyz": [
+      36.01793619174003,
+      24.05070505947622,
+      19.200000000000003
+    ],
+    "stack_delta": -0.65,
+    "guide_min_clearance_bound_mm": 0.297,
+    "guide_midpoint_route_xyz": [
+      20.823,
+      27.25,
+      22.45
+    ],
+    "return_to_sleeve_bound_mm": 4.798,
+    "return_to_jacket_gt_mm": 1.169
+  },
+  {
+    "length_mm": 100.0,
+    "min_continuous_radius_bound": 7.0355,
+    "start_straight_mm": 17.2,
+    "board_tangent_deg": -28.2,
+    "final_crimp_xyz": [
+      36.01793619174003,
+      24.05070505947622,
+      19.85
+    ],
+    "stack_delta": 0,
+    "guide_min_clearance_bound_mm": 0.297,
+    "guide_midpoint_route_xyz": [
+      20.823,
+      27.25,
+      22.45
+    ],
+    "return_to_sleeve_bound_mm": 4.648,
+    "return_to_jacket_gt_mm": 1.169
+  },
+  {
+    "length_mm": 100.0,
+    "min_continuous_radius_bound": 6.8589,
+    "start_straight_mm": 17.2,
+    "board_tangent_deg": -28.2,
+    "final_crimp_xyz": [
+      36.01793619174003,
+      24.05070505947622,
+      20.5
+    ],
+    "stack_delta": 0.65,
+    "guide_min_clearance_bound_mm": 0.297,
+    "guide_midpoint_route_xyz": [
+      20.823,
+      27.25,
+      22.45
+    ],
+    "return_to_sleeve_bound_mm": 4.498,
+    "return_to_jacket_gt_mm": 1.169
+  },
+  {
+    "length_mm": 102.0,
+    "min_continuous_radius_bound": 7.0672,
+    "start_straight_mm": 17.2,
+    "board_tangent_deg": -28.2,
+    "final_crimp_xyz": [
+      36.01793619174003,
+      24.05070505947622,
+      19.200000000000003
+    ],
+    "stack_delta": -0.65,
+    "guide_min_clearance_bound_mm": 0.297,
+    "guide_midpoint_route_xyz": [
+      20.823,
+      27.25,
+      22.45
+    ],
+    "return_to_sleeve_bound_mm": 4.798,
+    "return_to_jacket_gt_mm": 1.169
+  },
+  {
+    "length_mm": 102.0,
+    "min_continuous_radius_bound": 7.0355,
+    "start_straight_mm": 17.2,
+    "board_tangent_deg": -28.2,
+    "final_crimp_xyz": [
+      36.01793619174003,
+      24.05070505947622,
+      19.85
+    ],
+    "stack_delta": 0,
+    "guide_min_clearance_bound_mm": 0.297,
+    "guide_midpoint_route_xyz": [
+      20.823,
+      27.25,
+      22.45
+    ],
+    "return_to_sleeve_bound_mm": 4.648,
+    "return_to_jacket_gt_mm": 1.169
+  },
+  {
+    "length_mm": 102.0,
+    "min_continuous_radius_bound": 6.8589,
+    "start_straight_mm": 17.2,
+    "board_tangent_deg": -28.2,
+    "final_crimp_xyz": [
+      36.01793619174003,
+      24.05070505947622,
+      20.5
+    ],
+    "stack_delta": 0.65,
+    "guide_min_clearance_bound_mm": 0.297,
+    "guide_midpoint_route_xyz": [
+      20.823,
+      27.25,
+      22.45
+    ],
+    "return_to_sleeve_bound_mm": 4.498,
+    "return_to_jacket_gt_mm": 1.169
+  }
+]

@@ -1,0 +1,415 @@
+{
+  "c3": {
+    "external-0": {
+      "source": "lid-c3-external-open.step",
+      "sha256": "1d0138b29b87519f294e561b32b4ec33f1efe94f67734bbabeed550b44d88187",
+      "cases": [
+        {
+          "length": 98,
+          "stack": -0.65,
+          "dressed_lower_bound_mm": 5.56
+        },
+        {
+          "length": 98,
+          "stack": 0,
+          "dressed_lower_bound_mm": 5.56
+        },
+        {
+          "length": 98,
+          "stack": 0.65,
+          "dressed_lower_bound_mm": 5.56
+        },
+        {
+          "length": 100,
+          "stack": -0.65,
+          "dressed_lower_bound_mm": 5.56
+        },
+        {
+          "length": 100,
+          "stack": 0,
+          "dressed_lower_bound_mm": 5.56
+        },
+        {
+          "length": 100,
+          "stack": 0.65,
+          "dressed_lower_bound_mm": 5.56
+        },
+        {
+          "length": 102,
+          "stack": -0.65,
+          "dressed_lower_bound_mm": 5.56
+        },
+        {
+          "length": 102,
+          "stack": 0,
+          "dressed_lower_bound_mm": 5.56
+        },
+        {
+          "length": 102,
+          "stack": 0.65,
+          "dressed_lower_bound_mm": 5.56
+        }
+      ]
+    },
+    "external-1": {
+      "source": "lid-c3-external-open.step",
+      "sha256": "1d0138b29b87519f294e561b32b4ec33f1efe94f67734bbabeed550b44d88187",
+      "cases": [
+        {
+          "length": 98,
+          "stack": -0.65,
+          "dressed_lower_bound_mm": 1.14
+        },
+        {
+          "length": 98,
+          "stack": 0,
+          "dressed_lower_bound_mm": 1.14
+        },
+        {
+          "length": 98,
+          "stack": 0.65,
+          "dressed_lower_bound_mm": 1.14
+        },
+        {
+          "length": 100,
+          "stack": -0.65,
+          "dressed_lower_bound_mm": 1.14
+        },
+        {
+          "length": 100,
+          "stack": 0,
+          "dressed_lower_bound_mm": 1.14
+        },
+        {
+          "length": 100,
+          "stack": 0.65,
+          "dressed_lower_bound_mm": 1.14
+        },
+        {
+          "length": 102,
+          "stack": -0.65,
+          "dressed_lower_bound_mm": 1.14
+        },
+        {
+          "length": 102,
+          "stack": 0,
+          "dressed_lower_bound_mm": 1.14
+        },
+        {
+          "length": 102,
+          "stack": 0.65,
+          "dressed_lower_bound_mm": 1.14
+        }
+      ]
+    },
+    "fpc-0": {
+      "source": "lid-c3-fpc-open.step",
+      "sha256": "ff3558e40293a7ec9002813e00d087e2711263cace168ee1586ffb06c3af26d8",
+      "cases": [
+        {
+          "length": 78,
+          "stack": -0.65,
+          "dressed_lower_bound_mm": 2.561
+        },
+        {
+          "length": 78,
+          "stack": 0,
+          "dressed_lower_bound_mm": 2.561
+        },
+        {
+          "length": 78,
+          "stack": 0.65,
+          "dressed_lower_bound_mm": 2.561
+        },
+        {
+          "length": 80,
+          "stack": -0.65,
+          "dressed_lower_bound_mm": 2.561
+        },
+        {
+          "length": 80,
+          "stack": 0,
+          "dressed_lower_bound_mm": 2.561
+        },
+        {
+          "length": 80,
+          "stack": 0.65,
+          "dressed_lower_bound_mm": 2.561
+        },
+        {
+          "length": 82,
+          "stack": -0.65,
+          "dressed_lower_bound_mm": 2.559
+        },
+        {
+          "length": 82,
+          "stack": 0,
+          "dressed_lower_bound_mm": 2.56
+        },
+        {
+          "length": 82,
+          "stack": 0.65,
+          "dressed_lower_bound_mm": 2.56
+        }
+      ]
+    },
+    "fpc-1": {
+      "source": "lid-c3-fpc-open.step",
+      "sha256": "ff3558e40293a7ec9002813e00d087e2711263cace168ee1586ffb06c3af26d8",
+      "cases": [
+        {
+          "length": 78,
+          "stack": -0.65,
+          "dressed_lower_bound_mm": 2.561
+        },
+        {
+          "length": 78,
+          "stack": 0,
+          "dressed_lower_bound_mm": 2.561
+        },
+        {
+          "length": 78,
+          "stack": 0.65,
+          "dressed_lower_bound_mm": 2.561
+        },
+        {
+          "length": 80,
+          "stack": -0.65,
+          "dressed_lower_bound_mm": 2.561
+        },
+        {
+          "length": 80,
+          "stack": 0,
+          "dressed_lower_bound_mm": 2.561
+        },
+        {
+          "length": 80,
+          "stack": 0.65,
+          "dressed_lower_bound_mm": 2.561
+        },
+        {
+          "length": 82,
+          "stack": -0.65,
+          "dressed_lower_bound_mm": 2.559
+        },
+        {
+          "length": 82,
+          "stack": 0,
+          "dressed_lower_bound_mm": 2.56
+        },
+        {
+          "length": 82,
+          "stack": 0.65,
+          "dressed_lower_bound_mm": 2.56
+        }
+      ]
+    }
+  },
+  "c6": {
+    "external-0": {
+      "source": "lid-c6-external-open.step",
+      "sha256": "7ce83399b389f05863b37e47dfe29023dc0b461594d4331da8d17f30f6d2893a",
+      "cases": [
+        {
+          "length": 98,
+          "stack": -0.65,
+          "dressed_lower_bound_mm": 7.689
+        },
+        {
+          "length": 98,
+          "stack": 0,
+          "dressed_lower_bound_mm": 7.689
+        },
+        {
+          "length": 98,
+          "stack": 0.65,
+          "dressed_lower_bound_mm": 7.689
+        },
+        {
+          "length": 100,
+          "stack": -0.65,
+          "dressed_lower_bound_mm": 7.689
+        },
+        {
+          "length": 100,
+          "stack": 0,
+          "dressed_lower_bound_mm": 7.689
+        },
+        {
+          "length": 100,
+          "stack": 0.65,
+          "dressed_lower_bound_mm": 7.689
+        },
+        {
+          "length": 102,
+          "stack": -0.65,
+          "dressed_lower_bound_mm": 7.689
+        },
+        {
+          "length": 102,
+          "stack": 0,
+          "dressed_lower_bound_mm": 7.689
+        },
+        {
+          "length": 102,
+          "stack": 0.65,
+          "dressed_lower_bound_mm": 7.689
+        }
+      ]
+    },
+    "external-1": {
+      "source": "lid-c6-external-open.step",
+      "sha256": "7ce83399b389f05863b37e47dfe29023dc0b461594d4331da8d17f30f6d2893a",
+      "cases": [
+        {
+          "length": 98,
+          "stack": -0.65,
+          "dressed_lower_bound_mm": 7.689
+        },
+        {
+          "length": 98,
+          "stack": 0,
+          "dressed_lower_bound_mm": 7.566
+        },
+        {
+          "length": 98,
+          "stack": 0.65,
+          "dressed_lower_bound_mm": 6.933
+        },
+        {
+          "length": 100,
+          "stack": -0.65,
+          "dressed_lower_bound_mm": 7.689
+        },
+        {
+          "length": 100,
+          "stack": 0,
+          "dressed_lower_bound_mm": 7.566
+        },
+        {
+          "length": 100,
+          "stack": 0.65,
+          "dressed_lower_bound_mm": 6.933
+        },
+        {
+          "length": 102,
+          "stack": -0.65,
+          "dressed_lower_bound_mm": 7.689
+        },
+        {
+          "length": 102,
+          "stack": 0,
+          "dressed_lower_bound_mm": 7.566
+        },
+        {
+          "length": 102,
+          "stack": 0.65,
+          "dressed_lower_bound_mm": 6.933
+        }
+      ]
+    },
+    "fpc-0": {
+      "source": "lid-c6-fpc-open.step",
+      "sha256": "59c6085c55e93bb596f5907bdfd0e94e0d71d2f3dd876fc8babdd1a0e423b508",
+      "cases": [
+        {
+          "length": 78,
+          "stack": -0.65,
+          "dressed_lower_bound_mm": 7.674
+        },
+        {
+          "length": 78,
+          "stack": 0,
+          "dressed_lower_bound_mm": 7.674
+        },
+        {
+          "length": 78,
+          "stack": 0.65,
+          "dressed_lower_bound_mm": 7.674
+        },
+        {
+          "length": 80,
+          "stack": -0.65,
+          "dressed_lower_bound_mm": 7.674
+        },
+        {
+          "length": 80,
+          "stack": 0,
+          "dressed_lower_bound_mm": 7.674
+        },
+        {
+          "length": 80,
+          "stack": 0.65,
+          "dressed_lower_bound_mm": 7.674
+        },
+        {
+          "length": 82,
+          "stack": -0.65,
+          "dressed_lower_bound_mm": 7.674
+        },
+        {
+          "length": 82,
+          "stack": 0,
+          "dressed_lower_bound_mm": 7.674
+        },
+        {
+          "length": 82,
+          "stack": 0.65,
+          "dressed_lower_bound_mm": 7.674
+        }
+      ]
+    },
+    "fpc-1": {
+      "source": "lid-c6-fpc-open.step",
+      "sha256": "59c6085c55e93bb596f5907bdfd0e94e0d71d2f3dd876fc8babdd1a0e423b508",
+      "cases": [
+        {
+          "length": 78,
+          "stack": -0.65,
+          "dressed_lower_bound_mm": 7.674
+        },
+        {
+          "length": 78,
+          "stack": 0,
+          "dressed_lower_bound_mm": 7.324
+        },
+        {
+          "length": 78,
+          "stack": 0.65,
+          "dressed_lower_bound_mm": 6.674
+        },
+        {
+          "length": 80,
+          "stack": -0.65,
+          "dressed_lower_bound_mm": 7.674
+        },
+        {
+          "length": 80,
+          "stack": 0,
+          "dressed_lower_bound_mm": 7.324
+        },
+        {
+          "length": 80,
+          "stack": 0.65,
+          "dressed_lower_bound_mm": 6.674
+        },
+        {
+          "length": 82,
+          "stack": -0.65,
+          "dressed_lower_bound_mm": 7.674
+        },
+        {
+          "length": 82,
+          "stack": 0,
+          "dressed_lower_bound_mm": 7.324
+        },
+        {
+          "length": 82,
+          "stack": 0.65,
+          "dressed_lower_bound_mm": 6.674
+        }
+      ]
+    }
+  },
+  "method": "Rest-shape of complete free leaf plus conservative root band, longest calibrated tip. Subtract entire motion bound, cable radius, 0.25 dressing allowance, 0.035 mesh allowance and half maximum sample pitch. Points excluded only when distance to expanded leaf box exceeds 9 mm. Includes all 9 length/stack combinations per routed lead."
+}

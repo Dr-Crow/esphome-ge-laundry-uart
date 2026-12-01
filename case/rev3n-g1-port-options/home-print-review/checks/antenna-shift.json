@@ -1,0 +1,229 @@
+{
+  "fixed_registration": {
+    "fpc_total_side_y_shift_mm": 1.3,
+    "feed_xyz_mm": [
+      39.5,
+      -0.5,
+      15.45
+    ],
+    "u_fl_fixed": "yes",
+    "max_patch_x_at_dx0_mm": [
+      13.35,
+      53.65
+    ],
+    "radiator_x_at_dx0_mm": [
+      13.5,
+      53.5
+    ]
+  },
+  "rails_and_feed_limit": {
+    "first_actual_radiator_to_base_contact_dx_mm": 0.8,
+    "conservative_no_contact_dx_max_mm": 0.7,
+    "contact_bounds_at_dx0p80_mm": [
+      54.25,
+      -1.65,
+      8.0,
+      54.3,
+      -1.45,
+      8.9
+    ],
+    "usb_screen_root_x_mm": 59.45,
+    "max_dx_before_max_envelope_reaches_root_mm": 5.8,
+    "dx_needed_to_remove_L1_x_projection_overlap_mm": 9.233,
+    "conclusion": "Actual base geometry contacts the moving radiator at +0.80 mm, far before the USB-screen limit and the +9.233 mm needed to remove L1 x-projection overlap. Longitudinal movement cannot unlock further width without base/rail/feed redesign and new coax qualification."
+  },
+  "rows": [
+    {
+      "longitudinal_dx_mm": 0,
+      "max_envelope_bounds_mm": [
+        13.35,
+        -1.65,
+        7.9,
+        53.65,
+        0.15,
+        28.1
+      ],
+      "max_to_l1_mm": 0.3973,
+      "max_l1_overlap_mm3": 0.0,
+      "nearest_fitted_body": {
+        "ref": "L1",
+        "clearance_mm": 0.3973
+      },
+      "radiator_to_base_mm": 0.46,
+      "radiator_to_c3_lid_mm": 0.37,
+      "radiator_to_c6_lid_mm": 0.37,
+      "radiator_to_base_overlap_mm3": 0.0,
+      "radiator_to_c3_lid_overlap_mm3": 0.0,
+      "right_edge_to_usb_screen_root_x59p45_mm": 5.8,
+      "required_dx_to_clear_L1_in_x_mm": 9.233
+    },
+    {
+      "longitudinal_dx_mm": 0.3,
+      "max_envelope_bounds_mm": [
+        13.65,
+        -1.65,
+        7.9,
+        53.95,
+        0.15,
+        28.1
+      ],
+      "max_to_l1_mm": 0.3973,
+      "max_l1_overlap_mm3": 0.0,
+      "nearest_fitted_body": {
+        "ref": "L1",
+        "clearance_mm": 0.3973
+      },
+      "radiator_to_base_mm": 0.45,
+      "radiator_to_c3_lid_mm": 0.37,
+      "radiator_to_c6_lid_mm": 0.37,
+      "radiator_to_base_overlap_mm3": 0.0,
+      "radiator_to_c3_lid_overlap_mm3": 0.0,
+      "right_edge_to_usb_screen_root_x59p45_mm": 5.5,
+      "required_dx_to_clear_L1_in_x_mm": 9.233
+    },
+    {
+      "longitudinal_dx_mm": 0.6,
+      "max_envelope_bounds_mm": [
+        13.95,
+        -1.65,
+        7.9,
+        54.25,
+        0.15,
+        28.1
+      ],
+      "max_to_l1_mm": 0.3973,
+      "max_l1_overlap_mm3": 0.0,
+      "nearest_fitted_body": {
+        "ref": "L1",
+        "clearance_mm": 0.3973
+      },
+      "radiator_to_base_mm": 0.15,
+      "radiator_to_c3_lid_mm": 0.2915,
+      "radiator_to_c6_lid_mm": 0.2915,
+      "radiator_to_base_overlap_mm3": 0.0,
+      "radiator_to_c3_lid_overlap_mm3": 0.0,
+      "right_edge_to_usb_screen_root_x59p45_mm": 5.2,
+      "required_dx_to_clear_L1_in_x_mm": 9.233
+    },
+    {
+      "longitudinal_dx_mm": 0.7,
+      "max_envelope_bounds_mm": [
+        14.05,
+        -1.65,
+        7.9,
+        54.35,
+        0.15,
+        28.1
+      ],
+      "max_to_l1_mm": 0.3973,
+      "max_l1_overlap_mm3": 0.0,
+      "nearest_fitted_body": {
+        "ref": "L1",
+        "clearance_mm": 0.3973
+      },
+      "radiator_to_base_mm": 0.05,
+      "radiator_to_c3_lid_mm": 0.255,
+      "radiator_to_c6_lid_mm": 0.255,
+      "radiator_to_base_overlap_mm3": 0.0,
+      "radiator_to_c3_lid_overlap_mm3": 0.0,
+      "right_edge_to_usb_screen_root_x59p45_mm": 5.1,
+      "required_dx_to_clear_L1_in_x_mm": 9.233
+    },
+    {
+      "longitudinal_dx_mm": 0.8,
+      "max_envelope_bounds_mm": [
+        14.15,
+        -1.65,
+        7.9,
+        54.45,
+        0.15,
+        28.1
+      ],
+      "max_to_l1_mm": 0.3973,
+      "max_l1_overlap_mm3": 0.0,
+      "nearest_fitted_body": {
+        "ref": "L1",
+        "clearance_mm": 0.3973
+      },
+      "radiator_to_base_mm": 0.0,
+      "radiator_to_c3_lid_mm": 0.25,
+      "radiator_to_c6_lid_mm": 0.25,
+      "radiator_to_base_overlap_mm3": 0.009,
+      "radiator_to_c3_lid_overlap_mm3": 0.0,
+      "right_edge_to_usb_screen_root_x59p45_mm": 5.0,
+      "required_dx_to_clear_L1_in_x_mm": 9.233
+    },
+    {
+      "longitudinal_dx_mm": 2,
+      "max_envelope_bounds_mm": [
+        15.35,
+        -1.65,
+        7.9,
+        55.65,
+        0.15,
+        28.1
+      ],
+      "max_to_l1_mm": 0.3973,
+      "max_l1_overlap_mm3": 0.0,
+      "nearest_fitted_body": {
+        "ref": "L1",
+        "clearance_mm": 0.3973
+      },
+      "radiator_to_base_mm": 0.0,
+      "radiator_to_c3_lid_mm": 0.25,
+      "radiator_to_c6_lid_mm": 0.25,
+      "radiator_to_base_overlap_mm3": 0.225,
+      "radiator_to_c3_lid_overlap_mm3": 0.0,
+      "right_edge_to_usb_screen_root_x59p45_mm": 3.8,
+      "required_dx_to_clear_L1_in_x_mm": 9.233
+    },
+    {
+      "longitudinal_dx_mm": 5.8,
+      "max_envelope_bounds_mm": [
+        19.15,
+        -1.65,
+        7.9,
+        59.45,
+        0.15,
+        28.1
+      ],
+      "max_to_l1_mm": 0.3973,
+      "max_l1_overlap_mm3": 0.0,
+      "nearest_fitted_body": {
+        "ref": "L1",
+        "clearance_mm": 0.3973
+      },
+      "radiator_to_base_mm": 0.0,
+      "radiator_to_c3_lid_mm": 0.25,
+      "radiator_to_c6_lid_mm": 0.25,
+      "radiator_to_base_overlap_mm3": 0.66492,
+      "radiator_to_c3_lid_overlap_mm3": 0.0,
+      "right_edge_to_usb_screen_root_x59p45_mm": 0.0,
+      "required_dx_to_clear_L1_in_x_mm": 9.233
+    },
+    {
+      "longitudinal_dx_mm": 9.234,
+      "max_envelope_bounds_mm": [
+        22.584,
+        -1.65,
+        7.9,
+        62.884,
+        0.15,
+        28.1
+      ],
+      "max_to_l1_mm": 0.3973,
+      "max_l1_overlap_mm3": 0.0,
+      "nearest_fitted_body": {
+        "ref": "L1",
+        "clearance_mm": 0.3973
+      },
+      "radiator_to_base_mm": 0.0,
+      "radiator_to_c3_lid_mm": 0.21,
+      "radiator_to_c6_lid_mm": 0.21,
+      "radiator_to_base_overlap_mm3": 0.66492,
+      "radiator_to_c3_lid_overlap_mm3": 0.0,
+      "right_edge_to_usb_screen_root_x59p45_mm": -3.434,
+      "required_dx_to_clear_L1_in_x_mm": 9.233
+    }
+  ]
+}

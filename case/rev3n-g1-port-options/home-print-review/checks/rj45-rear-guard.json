@@ -1,0 +1,170 @@
+{
+  "purpose": "separate RJ45 guard/sidewall candidate; not a manufacturing release",
+  "cad_python": "3.12.13",
+  "geometry_mm": {
+    "jack_center_y": 16.13032,
+    "cheek_x": [
+      -2.42,
+      1.25
+    ],
+    "cheek_front_x": [
+      -2.42,
+      -0.38
+    ],
+    "cheek_tall_z": [
+      -0.35,
+      6.78
+    ],
+    "cheek_floor_z": [
+      -0.35,
+      3.2
+    ],
+    "cheek_inner_faces_y": [
+      8.03032,
+      24.23032
+    ],
+    "body_clearance_per_side_mm": 0.5,
+    "central_latch_channel_y": [
+      8.03032,
+      24.23032
+    ],
+    "notes": "Tall cheeks are only forward of the jack face; rear floor rails stay below PCB seating clearance. The original rear blind return remains and the central latch channel is not filled."
+  },
+  "2114_envelope_status": "The published 2114 family drawing does not define maximum boot/guard width or travel. These retained engineering working envelopes are a CAD screen only, pending a disconnected physical cable test.",
+  "variants": {
+    "sma": {
+      "source_base": "/tmp/ge-case-details/sma-base.step",
+      "source_base_sha256": "cab0950c65129cf590c43bd207028f902b7b7181849ca37160b1a217ef2628c7",
+      "source_base_shape": {
+        "native_valid": true,
+        "solid_count": 1
+      },
+      "candidate_shape": {
+        "native_valid": true,
+        "solid_count": 1
+      },
+      "source_bounds_mm": [
+        -2.4,
+        -5.0,
+        -1.4,
+        64.744,
+        30.432,
+        16.94
+      ],
+      "candidate_bounds_mm": [
+        -2.42,
+        -5.0,
+        -1.4,
+        64.744,
+        30.432,
+        16.94
+      ],
+      "added_material_mm3": 23.662069,
+      "added_material_to_nominal_pcb_carrier_mm3": 0.0,
+      "added_material_to_vertical_pcb_drop_sweep_mm3": 0.0,
+      "added_material_to_nominal_j1_envelope_mm3": 0.0,
+      "monoprice_2114_working_envelope": {
+        "boot_body": {
+          "min_clearance_mm": 0.5,
+          "overlap_mm3": 0.0
+        },
+        "latch_guard": {
+          "min_clearance_mm": 0.41,
+          "overlap_mm3": 0.0
+        }
+      },
+      "closure_against_matching_lids": {
+        "c3": {
+          "lid": "/tmp/ge-connector-split-review/lid-c3-trial.step",
+          "lid_sha256": "b1154e9c3113318f3c2abeeb4ea7d0905c4025fe7925cdb4e35b26d8cdeb20a0",
+          "baseline_intersection_mm3": 0.279,
+          "candidate_intersection_mm3": 0.279,
+          "delta_mm3": 0.0
+        },
+        "c6": {
+          "lid": "/tmp/ge-connector-split-review/lid-c6-trial.step",
+          "lid_sha256": "0aafbab6b7ff5e7c9ee0e9f91be4aa0130fe0bd776122df6d085c30931a007af",
+          "baseline_intersection_mm3": 0.279,
+          "candidate_intersection_mm3": 0.279,
+          "delta_mm3": 0.0
+        }
+      },
+      "mesh": {
+        "watertight": true,
+        "winding_consistent": true,
+        "triangle_count": 6904
+      },
+      "exports": {
+        "step": "72d3e66502fcecfe7493b7a50f12eab144d34ce840c8d194dd9cc78640608797",
+        "stl": "c1babfd7d4b1fdcf46382a291d3664c89c7d9494762e431af9f7218ade345d6b"
+      }
+    },
+    "fpc": {
+      "source_base": "/tmp/ge-case-details/fpc-base.step",
+      "source_base_sha256": "43dc1d8aabd3e8a392b1ab9442c6ba1efd14afb3b15ab4de20738cc8be04f933",
+      "source_base_shape": {
+        "native_valid": true,
+        "solid_count": 1
+      },
+      "candidate_shape": {
+        "native_valid": true,
+        "solid_count": 1
+      },
+      "source_bounds_mm": [
+        -2.4,
+        -4.0,
+        -1.4,
+        64.744,
+        30.432,
+        16.94
+      ],
+      "candidate_bounds_mm": [
+        -2.42,
+        -4.0,
+        -1.4,
+        64.744,
+        30.432,
+        16.94
+      ],
+      "added_material_mm3": 23.662069,
+      "added_material_to_nominal_pcb_carrier_mm3": 0.0,
+      "added_material_to_vertical_pcb_drop_sweep_mm3": 0.0,
+      "added_material_to_nominal_j1_envelope_mm3": 0.0,
+      "monoprice_2114_working_envelope": {
+        "boot_body": {
+          "min_clearance_mm": 0.5,
+          "overlap_mm3": 0.0
+        },
+        "latch_guard": {
+          "min_clearance_mm": 0.41,
+          "overlap_mm3": 0.0
+        }
+      },
+      "closure_against_matching_lids": {
+        "c3": {
+          "lid": "/tmp/ge-narrow-usb/model/lid-c3.step",
+          "lid_sha256": "8faf67e4ce00235f461015c951713a32d3b5d0dd2793685360e61723a4ad1a7b",
+          "baseline_intersection_mm3": 0.279,
+          "candidate_intersection_mm3": 0.279,
+          "delta_mm3": 0.0
+        },
+        "c6": {
+          "lid": "/tmp/ge-narrow-usb/model/lid-c6.step",
+          "lid_sha256": "e20a4bf1c9bd59fe6f690262b6406a97492eaf5d3ed5501704bcd3a12c213af9",
+          "baseline_intersection_mm3": 0.279,
+          "candidate_intersection_mm3": 0.279,
+          "delta_mm3": 0.0
+        }
+      },
+      "mesh": {
+        "watertight": true,
+        "winding_consistent": true,
+        "triangle_count": 6896
+      },
+      "exports": {
+        "step": "21b6f9d55f2bad2bed1cc2efed11f89c64bbb08c3174d719f577edf2cf47920b",
+        "stl": "c50a673cf10d5e6352704633d11255f7c5a629b23593af8413428a37f1fb5b05"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "purpose": "Test per-button changes on a final SMA lid",
+  "input": "lid-c6-external-open.step",
+  "source_sha256": "7ce83399b389f05863b37e47dfe29023dc0b461594d4331da8d17f30f6d2893a",
+  "cap_heights_from_carrier_top_mm": {
+    "boot": 13.33,
+    "reset": 12.93
+  },
+  "step_bytes": 4256731,
+  "stl_bytes": 1472384
+}

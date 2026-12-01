@@ -1,0 +1,56 @@
+{
+  "c3": {
+    "length_mm": 100.0,
+    "min_continuous_radius_bound": 7.0355,
+    "start_straight_mm": 17.2,
+    "board_tangent_deg": -50.300000000000004,
+    "final_crimp_xyz": [
+      36.97857872993761,
+      20.942100220187584,
+      19.85
+    ],
+    "shell_offset_screen": [
+      0.672,
+      [
+        20.911,
+        27.25,
+        22.45
+      ]
+    ],
+    "board_before_mated_end": [
+      1.812,
+      [
+        17.801,
+        12.743,
+        19.22
+      ]
+    ]
+  },
+  "c6": {
+    "length_mm": 100.0,
+    "min_continuous_radius_bound": 7.0355,
+    "start_straight_mm": 17.2,
+    "board_tangent_deg": -28.2,
+    "final_crimp_xyz": [
+      36.01793619174003,
+      24.05070505947622,
+      19.85
+    ],
+    "shell_offset_screen": [
+      0.672,
+      [
+        20.972,
+        27.25,
+        22.45
+      ]
+    ],
+    "board_before_mated_end": [
+      1.785,
+      [
+        17.75,
+        11.161,
+        19.195
+      ]
+    ]
+  }
+}

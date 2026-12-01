@@ -1,0 +1,90 @@
+{
+  "purpose": "prototype-only common FPC/onboard base; preserves exact RJ-cheek/screen source",
+  "source_step": "/tmp/ge-simple2/base/fpc-base-rj45-sidewalls.step",
+  "source_sha256": "21b6f9d55f2bad2bed1cc2efed11f89c64bbb08c3174d719f577edf2cf47920b",
+  "incremental_antenna_side_shift_mm": 0.3,
+  "total_shift_from_full_width_mm": 1.3,
+  "source_bounds_mm": [
+    -2.42,
+    -4.0,
+    -1.4,
+    64.744,
+    30.432,
+    16.94
+  ],
+  "output_bounds_mm": [
+    -2.42,
+    -3.7,
+    -1.4,
+    64.744,
+    30.432,
+    16.94
+  ],
+  "output_width_mm": 34.132,
+  "native_valid": true,
+  "stl_watertight": true,
+  "protected_screen_and_rj_cheek_region_added_material_mm3": 0.0,
+  "magnet_seats": [
+    {
+      "index": 1,
+      "center_xy_mm": [
+        11.75,
+        2.85
+      ],
+      "outer_to_antenna_side_skin_mm": 1.45,
+      "cavity_edge_to_antenna_side_skin_mm": 2.25,
+      "nominal_r4_disc_radial_insertion_allowance_mm": 0.3,
+      "material_in_nominal_bore_mm3": 0.0,
+      "inside_entry_sweep_r4_x2mm_disc_intersection_mm3": 0.0
+    },
+    {
+      "index": 2,
+      "center_xy_mm": [
+        25.0,
+        22.5
+      ],
+      "outer_to_antenna_side_skin_mm": 21.1,
+      "cavity_edge_to_antenna_side_skin_mm": 21.9,
+      "nominal_r4_disc_radial_insertion_allowance_mm": 0.3,
+      "material_in_nominal_bore_mm3": 0.0,
+      "inside_entry_sweep_r4_x2mm_disc_intersection_mm3": 0.0
+    },
+    {
+      "index": 3,
+      "center_xy_mm": [
+        46.0,
+        18.0
+      ],
+      "outer_to_antenna_side_skin_mm": 16.6,
+      "cavity_edge_to_antenna_side_skin_mm": 17.4,
+      "nominal_r4_disc_radial_insertion_allowance_mm": 0.3,
+      "material_in_nominal_bore_mm3": 0.0,
+      "inside_entry_sweep_r4_x2mm_disc_intersection_mm3": 0.0
+    }
+  ],
+  "output_sha256": {
+    "step": "457b1b5f98d6274143a6b4a5a94df053ba45e6a43923a520a9a584b50f569c3b",
+    "stl": "014075561088ee1b180e87a5dbc8fc63607dea5bd747c1fe41586447aef54ac2"
+  },
+  "external_lid_registration": {
+    "native_y_shift_mm": 1.3,
+    "viewer_y_shift_mm": 1.3,
+    "applies_to": [
+      "SMA bulkhead axis/bore/flat",
+      "sleeve/coax",
+      "flange/washer/nut",
+      "whip gauge"
+    ]
+  },
+  "fpc_lid_registration": {
+    "incremental_y_shift_from_current_fpc_mm": 0.3,
+    "total_y_shift_from_full_width_mm": 1.3,
+    "lower_keeper_longitudinal_x_shift_mm": 7.5,
+    "applies_to": [
+      "antenna side wall",
+      "FPC film/radiator",
+      "FPC feed/coax start"
+    ],
+    "note": "derive lid from full-width raw STEP; never split already-narrow retainers."
+  }
+}
