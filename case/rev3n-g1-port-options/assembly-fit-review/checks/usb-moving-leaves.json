@@ -1,0 +1,152 @@
+{
+  "lid-c3-external-closed": {
+    "RESET": {
+      "leaf_removed_added_mm3": [
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.4,
+      "distance_to_rebuilt_wall_mm_at_0_25_50_75_100_percent": [
+        20.9529,
+        20.9371,
+        20.9218,
+        20.907,
+        20.8927
+      ]
+    },
+    "BOOT": {
+      "leaf_removed_added_mm3": [
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.4,
+      "distance_to_rebuilt_wall_mm_at_0_25_50_75_100_percent": [
+        20.9529,
+        20.9371,
+        20.9218,
+        20.907,
+        20.8927
+      ]
+    }
+  },
+  "lid-c3-fpc-closed": {
+    "RESET": {
+      "leaf_removed_added_mm3": [
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.4,
+      "distance_to_rebuilt_wall_mm_at_0_25_50_75_100_percent": [
+        20.9529,
+        20.9371,
+        20.9218,
+        20.907,
+        20.8927
+      ]
+    },
+    "BOOT": {
+      "leaf_removed_added_mm3": [
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.4,
+      "distance_to_rebuilt_wall_mm_at_0_25_50_75_100_percent": [
+        20.9529,
+        20.9371,
+        20.9218,
+        20.907,
+        20.8927
+      ]
+    }
+  },
+  "lid-c6-external-closed": {
+    "BOOT": {
+      "leaf_removed_added_mm3": [
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.36,
+      "distance_to_rebuilt_wall_mm_at_0_25_50_75_100_percent": [
+        3.885,
+        3.885,
+        3.885,
+        3.8651,
+        3.7938
+      ]
+    },
+    "RESET": {
+      "leaf_removed_added_mm3": [
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.36,
+      "distance_to_rebuilt_wall_mm_at_0_25_50_75_100_percent": [
+        3.885,
+        3.885,
+        3.885,
+        3.8651,
+        3.7938
+      ]
+    }
+  },
+  "lid-c6-fpc-closed": {
+    "BOOT": {
+      "leaf_removed_added_mm3": [
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.36,
+      "distance_to_rebuilt_wall_mm_at_0_25_50_75_100_percent": [
+        3.885,
+        3.885,
+        3.885,
+        3.8651,
+        3.7938
+      ]
+    },
+    "RESET": {
+      "leaf_removed_added_mm3": [
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.36,
+      "distance_to_rebuilt_wall_mm_at_0_25_50_75_100_percent": [
+        3.885,
+        3.885,
+        3.885,
+        3.8651,
+        3.7938
+      ]
+    }
+  },
+  "lid-c6-onboard-closed": {
+    "BOOT": {
+      "leaf_removed_added_mm3": [
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.36,
+      "distance_to_rebuilt_wall_mm_at_0_25_50_75_100_percent": [
+        3.885,
+        3.885,
+        3.885,
+        3.8651,
+        3.7938
+      ]
+    },
+    "RESET": {
+      "leaf_removed_added_mm3": [
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.36,
+      "distance_to_rebuilt_wall_mm_at_0_25_50_75_100_percent": [
+        3.885,
+        3.885,
+        3.885,
+        3.8651,
+        3.7938
+      ]
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "base_lower_wall_ray_x": {
+    "before": [
+      -2.4,
+      -0.6,
+      0.03,
+      1.25
+    ],
+    "after": [
+      -2.264,
+      1.25
+    ]
+  },
+  "base_MH_envelope_overlap_before_mm3": 25.98847,
+  "base_clearance_to_local_PCB_drop_mm": 0.38,
+  "base_clearance_to_jack_drop_mm": 0.4272,
+  "before_clearance_to_local_PCB_drop_mm": 0.38,
+  "before_clearance_to_jack_drop_mm": 0.4272,
+  "lid-c3-external-closed": {
+    "upper_wall_ray_x": {
+      "before": [
+        -1.27333,
+        -0.78,
+        0.2,
+        1.2
+      ],
+      "after": [
+        -1.27333,
+        1.2
+      ]
+    },
+    "shell_detent_overlap_mm3": 0.279,
+    "lid_clearance_while_lifting_past_jack_mm": 0.5,
+    "gauge_min_clearance_mm": {
+      "previous_body": 0.5,
+      "previous_guard": 0.411,
+      "MH_full_width_max_guard_bound": 0.3031
+    }
+  },
+  "lid-c3-fpc-closed": {
+    "upper_wall_ray_x": {
+      "before": [
+        -1.27333,
+        -0.78,
+        0.2,
+        1.2
+      ],
+      "after": [
+        -1.27333,
+        1.2
+      ]
+    },
+    "shell_detent_overlap_mm3": 0.279,
+    "lid_clearance_while_lifting_past_jack_mm": 0.5,
+    "gauge_min_clearance_mm": {
+      "previous_body": 0.5,
+      "previous_guard": 0.411,
+      "MH_full_width_max_guard_bound": 0.3031
+    }
+  },
+  "lid-c6-external-closed": {
+    "upper_wall_ray_x": {
+      "before": [
+        -1.27333,
+        -0.78,
+        0.2,
+        1.2
+      ],
+      "after": [
+        -1.27333,
+        1.2
+      ]
+    },
+    "shell_detent_overlap_mm3": 0.279,
+    "lid_clearance_while_lifting_past_jack_mm": 0.5,
+    "gauge_min_clearance_mm": {
+      "previous_body": 0.5,
+      "previous_guard": 0.411,
+      "MH_full_width_max_guard_bound": 0.3031
+    }
+  },
+  "lid-c6-fpc-closed": {
+    "upper_wall_ray_x": {
+      "before": [
+        -1.27333,
+        -0.78,
+        0.2,
+        1.2
+      ],
+      "after": [
+        -1.27333,
+        1.2
+      ]
+    },
+    "shell_detent_overlap_mm3": 0.279,
+    "lid_clearance_while_lifting_past_jack_mm": 0.5,
+    "gauge_min_clearance_mm": {
+      "previous_body": 0.5,
+      "previous_guard": 0.411,
+      "MH_full_width_max_guard_bound": 0.3031
+    }
+  },
+  "lid-c6-onboard-closed": {
+    "upper_wall_ray_x": {
+      "before": [
+        -1.27333,
+        -0.78,
+        0.2,
+        1.2
+      ],
+      "after": [
+        -1.27333,
+        1.2
+      ]
+    },
+    "shell_detent_overlap_mm3": 0.279,
+    "lid_clearance_while_lifting_past_jack_mm": 0.5,
+    "gauge_min_clearance_mm": {
+      "previous_body": 0.5,
+      "previous_guard": 0.411,
+      "MH_full_width_max_guard_bound": 0.3031
+    }
+  }
+}

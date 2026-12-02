@@ -1,0 +1,1201 @@
+{
+  "tool": "PrusaSlicer 2.9.7",
+  "profile": {
+    "PETG_density_g_cm3": 1.27,
+    "temperature_c": 240,
+    "bed_c": 80,
+    "nozzle_mm": 0.4,
+    "layer_mm": 0.2,
+    "filament_mm": 1.75,
+    "perimeters": 3,
+    "fill_percent": 15,
+    "support_style": "snug",
+    "support_z_gap_mm": 0.2,
+    "supported_brim_mm": 3,
+    "unsupported_brim_mm": 0
+  },
+  "parts": {
+    "D4-WIFI": {
+      "none": {
+        "stl_sha256": "511869aa146d0017a65f381c8ab0a39a4bc620f2ab79413880245056e5b03c88",
+        "layers": 17,
+        "time": "1m 10s",
+        "grams": 0.08,
+        "warning": "Detected print stability issues:\n\nD4-WIFI.stl\nFloating object part, Loose extrusions\n\nConsider enabling supports.",
+        "support_path_filament_grams": 0.0,
+        "bridge_tagged_layers": 0,
+        "longest_bridge_tag_segment_mm": 0,
+        "disconnected_layer_islands": [
+          {
+            "z_mm": 0.8,
+            "area_mm2": 0.63,
+            "bounds_plater_xy_mm": [
+              90.2,
+              103.9,
+              91.1,
+              104.7
+            ]
+          }
+        ]
+      },
+      "bed": {
+        "stl_sha256": "511869aa146d0017a65f381c8ab0a39a4bc620f2ab79413880245056e5b03c88",
+        "layers": 18,
+        "time": "1m 38s",
+        "grams": 0.14,
+        "warning": null,
+        "support_path_filament_grams": 0.041,
+        "bridge_tagged_layers": 0,
+        "longest_bridge_tag_segment_mm": 0,
+        "support_layers_z_mm": [
+          0.2,
+          0.4,
+          0.6,
+          0.8,
+          1.0,
+          1.1,
+          1.4
+        ],
+        "island_local_support_hits": [
+          {
+            "no_support_island": {
+              "z_mm": 0.8,
+              "area_mm2": 0.63,
+              "bounds_plater_xy_mm": [
+                90.2,
+                103.9,
+                91.1,
+                104.7
+              ]
+            },
+            "support_toolpath_z_mm": [
+              0.2,
+              0.4,
+              0.6
+            ]
+          }
+        ]
+      },
+      "everywhere": {
+        "stl_sha256": "511869aa146d0017a65f381c8ab0a39a4bc620f2ab79413880245056e5b03c88",
+        "layers": 18,
+        "time": "1m 38s",
+        "grams": 0.14,
+        "warning": null,
+        "support_path_filament_grams": 0.041,
+        "bridge_tagged_layers": 0,
+        "longest_bridge_tag_segment_mm": 0,
+        "support_layers_z_mm": [
+          0.2,
+          0.4,
+          0.6,
+          0.8,
+          1.0,
+          1.1,
+          1.4
+        ],
+        "island_local_support_hits": [
+          {
+            "no_support_island": {
+              "z_mm": 0.8,
+              "area_mm2": 0.63,
+              "bounds_plater_xy_mm": [
+                90.2,
+                103.9,
+                91.1,
+                104.7
+              ]
+            },
+            "support_toolpath_z_mm": [
+              0.2,
+              0.4,
+              0.6
+            ]
+          }
+        ]
+      }
+    },
+    "D5-AUX": {
+      "none": {
+        "stl_sha256": "2e294beb6fe33699a74d7f31091dc3d07927de43772ba4bf453c6f38724971f4",
+        "layers": 15,
+        "time": "1m 4s",
+        "grams": 0.08,
+        "warning": "Detected print stability issues:\n\nD5-AUX.stl\nFloating object part, Loose extrusions\n\nConsider enabling supports.",
+        "support_path_filament_grams": 0.0,
+        "bridge_tagged_layers": 0,
+        "longest_bridge_tag_segment_mm": 0,
+        "disconnected_layer_islands": [
+          {
+            "z_mm": 0.4,
+            "area_mm2": 0.46,
+            "bounds_plater_xy_mm": [
+              90.2,
+              100.6,
+              91.1,
+              101.2
+            ]
+          }
+        ]
+      },
+      "bed": {
+        "stl_sha256": "2e294beb6fe33699a74d7f31091dc3d07927de43772ba4bf453c6f38724971f4",
+        "layers": 15,
+        "time": "1m 23s",
+        "grams": 0.13,
+        "warning": null,
+        "support_path_filament_grams": 0.023,
+        "bridge_tagged_layers": 0,
+        "longest_bridge_tag_segment_mm": 0,
+        "support_layers_z_mm": [
+          0.2,
+          0.4,
+          0.6,
+          0.8,
+          1.0
+        ],
+        "island_local_support_hits": [
+          {
+            "no_support_island": {
+              "z_mm": 0.4,
+              "area_mm2": 0.46,
+              "bounds_plater_xy_mm": [
+                90.2,
+                100.6,
+                91.1,
+                101.2
+              ]
+            },
+            "support_toolpath_z_mm": [
+              0.2
+            ]
+          }
+        ]
+      },
+      "everywhere": {
+        "stl_sha256": "2e294beb6fe33699a74d7f31091dc3d07927de43772ba4bf453c6f38724971f4",
+        "layers": 15,
+        "time": "1m 23s",
+        "grams": 0.13,
+        "warning": null,
+        "support_path_filament_grams": 0.023,
+        "bridge_tagged_layers": 0,
+        "longest_bridge_tag_segment_mm": 0,
+        "support_layers_z_mm": [
+          0.2,
+          0.4,
+          0.6,
+          0.8,
+          1.0
+        ],
+        "island_local_support_hits": [
+          {
+            "no_support_island": {
+              "z_mm": 0.4,
+              "area_mm2": 0.46,
+              "bounds_plater_xy_mm": [
+                90.2,
+                100.6,
+                91.1,
+                101.2
+              ]
+            },
+            "support_toolpath_z_mm": [
+              0.2
+            ]
+          }
+        ]
+      }
+    },
+    "D6-BUS": {
+      "none": {
+        "stl_sha256": "8fb7081691a6b51d006b5743096b0c6dedc36d69e8b71cf1fcfecb58fd9f300c",
+        "layers": 14,
+        "time": "1m 0s",
+        "grams": 0.08,
+        "warning": "Detected print stability issues:\n\nD6-BUS.stl\nLow bed adhesion, Loose extrusions\n\nConsider enabling supports.\nAlso consider enabling brim.",
+        "support_path_filament_grams": 0.0,
+        "bridge_tagged_layers": 0,
+        "longest_bridge_tag_segment_mm": 0,
+        "disconnected_layer_islands": []
+      },
+      "bed": {
+        "stl_sha256": "8fb7081691a6b51d006b5743096b0c6dedc36d69e8b71cf1fcfecb58fd9f300c",
+        "layers": 14,
+        "time": "1m 33s",
+        "grams": 0.15,
+        "warning": null,
+        "support_path_filament_grams": 0.049,
+        "bridge_tagged_layers": 0,
+        "longest_bridge_tag_segment_mm": 0,
+        "support_layers_z_mm": [
+          0.2,
+          0.4,
+          0.6,
+          0.8
+        ],
+        "island_local_support_hits": []
+      },
+      "everywhere": {
+        "stl_sha256": "8fb7081691a6b51d006b5743096b0c6dedc36d69e8b71cf1fcfecb58fd9f300c",
+        "layers": 14,
+        "time": "1m 33s",
+        "grams": 0.15,
+        "warning": null,
+        "support_path_filament_grams": 0.049,
+        "bridge_tagged_layers": 0,
+        "longest_bridge_tag_segment_mm": 0,
+        "support_layers_z_mm": [
+          0.2,
+          0.4,
+          0.6,
+          0.8
+        ],
+        "island_local_support_hits": []
+      }
+    },
+    "lid-c3-external-closed": {
+      "none": {
+        "stl_sha256": "bca38e81da82bd3b6f0690943960c1ec126b0c46a5aa300ef3303b0db4af747e",
+        "layers": 124,
+        "time": "1h 32m 19s",
+        "grams": 13.65,
+        "warning": "Detected print stability issues:\n\nlid-c3-external-closed.stl\nFloating bridge anchors\n\nConsider enabling supports.",
+        "support_path_filament_grams": 0.0,
+        "bridge_tagged_layers": 6,
+        "longest_bridge_tag_segment_mm": 62.37,
+        "disconnected_layer_islands": []
+      },
+      "bed": {
+        "stl_sha256": "bca38e81da82bd3b6f0690943960c1ec126b0c46a5aa300ef3303b0db4af747e",
+        "layers": 125,
+        "time": "1h 33m 19s",
+        "grams": 13.81,
+        "warning": null,
+        "support_path_filament_grams": 0.002,
+        "bridge_tagged_layers": 6,
+        "longest_bridge_tag_segment_mm": 62.37,
+        "support_layers_z_mm": [
+          0.2,
+          0.5,
+          0.8
+        ],
+        "island_local_support_hits": []
+      },
+      "everywhere": {
+        "stl_sha256": "bca38e81da82bd3b6f0690943960c1ec126b0c46a5aa300ef3303b0db4af747e",
+        "layers": 137,
+        "time": "1h 35m 39s",
+        "grams": 14.11,
+        "warning": null,
+        "support_path_filament_grams": 0.306,
+        "bridge_tagged_layers": 6,
+        "longest_bridge_tag_segment_mm": 62.37,
+        "support_layers_z_mm": [
+          0.2,
+          0.5,
+          0.8,
+          2.4,
+          2.6,
+          2.8,
+          3.0,
+          3.2,
+          3.4,
+          3.6,
+          3.8,
+          4.0,
+          4.2,
+          4.4,
+          4.6,
+          4.8,
+          5.0,
+          5.2,
+          5.4,
+          5.6,
+          5.8,
+          6.0,
+          6.2,
+          6.4,
+          6.68571,
+          6.97143,
+          7.25714,
+          7.54286,
+          7.82857,
+          8.11429,
+          8.4,
+          8.68571,
+          8.97143,
+          9.25714,
+          9.54286,
+          9.82857,
+          10.1143,
+          10.4,
+          10.6,
+          10.8,
+          11.0,
+          11.2,
+          11.4,
+          11.6
+        ],
+        "island_local_support_hits": []
+      }
+    },
+    "lid-c3-fpc-closed": {
+      "none": {
+        "stl_sha256": "da82c2ecc9f465b4c027a9a0756fab9031899ecdc12e058ae18c69f539b401f3",
+        "layers": 124,
+        "time": "1h 27m 53s",
+        "grams": 13.64,
+        "warning": "Detected print stability issues:\n\nlid-c3-fpc-closed.stl\nFloating bridge anchors\n\nConsider enabling supports.",
+        "support_path_filament_grams": 0.0,
+        "bridge_tagged_layers": 6,
+        "longest_bridge_tag_segment_mm": 61.5,
+        "disconnected_layer_islands": [
+          {
+            "z_mm": 21.2,
+            "area_mm2": 0.94,
+            "bounds_plater_xy_mm": [
+              86.5,
+              86.9,
+              88.8,
+              87.5
+            ]
+          },
+          {
+            "z_mm": 21.2,
+            "area_mm2": 0.8,
+            "bounds_plater_xy_mm": [
+              103.5,
+              87.1,
+              105.5,
+              87.5
+            ]
+          }
+        ]
+      },
+      "bed": {
+        "stl_sha256": "da82c2ecc9f465b4c027a9a0756fab9031899ecdc12e058ae18c69f539b401f3",
+        "layers": 125,
+        "time": "1h 28m 54s",
+        "grams": 13.79,
+        "warning": null,
+        "support_path_filament_grams": 0.002,
+        "bridge_tagged_layers": 6,
+        "longest_bridge_tag_segment_mm": 61.5,
+        "support_layers_z_mm": [
+          0.2,
+          0.5,
+          0.8
+        ],
+        "island_local_support_hits": [
+          {
+            "no_support_island": {
+              "z_mm": 21.2,
+              "area_mm2": 0.94,
+              "bounds_plater_xy_mm": [
+                86.5,
+                86.9,
+                88.8,
+                87.5
+              ]
+            },
+            "support_toolpath_z_mm": []
+          },
+          {
+            "no_support_island": {
+              "z_mm": 21.2,
+              "area_mm2": 0.8,
+              "bounds_plater_xy_mm": [
+                103.5,
+                87.1,
+                105.5,
+                87.5
+              ]
+            },
+            "support_toolpath_z_mm": []
+          }
+        ]
+      },
+      "everywhere": {
+        "stl_sha256": "da82c2ecc9f465b4c027a9a0756fab9031899ecdc12e058ae18c69f539b401f3",
+        "layers": 153,
+        "time": "1h 32m 35s",
+        "grams": 14.23,
+        "warning": null,
+        "support_path_filament_grams": 0.442,
+        "bridge_tagged_layers": 6,
+        "longest_bridge_tag_segment_mm": 61.5,
+        "support_layers_z_mm": [
+          0.2,
+          0.5,
+          0.8,
+          2.6,
+          2.8,
+          3.0,
+          3.2,
+          3.4,
+          3.6,
+          3.8,
+          4.0,
+          4.2,
+          4.4,
+          4.6,
+          4.8,
+          5.0,
+          5.2,
+          5.4,
+          5.6,
+          5.9,
+          6.2,
+          6.5,
+          6.8,
+          7.1,
+          7.4,
+          7.7,
+          8.0,
+          8.3,
+          8.6,
+          8.9,
+          9.2,
+          9.5,
+          9.8,
+          10.1,
+          10.4,
+          10.6,
+          10.9,
+          11.2,
+          11.5,
+          11.8,
+          12.1,
+          12.4,
+          12.7,
+          13.0,
+          13.3,
+          13.6,
+          13.9,
+          14.2,
+          14.5,
+          14.8,
+          15.1,
+          15.4,
+          15.7,
+          16.0,
+          16.3,
+          16.6,
+          16.9,
+          17.2,
+          17.5,
+          17.8,
+          18.1,
+          18.4,
+          18.7,
+          19.0,
+          19.3,
+          19.6,
+          19.9,
+          20.2,
+          20.5,
+          20.8,
+          21.1,
+          21.4,
+          21.7,
+          22.0,
+          22.3,
+          22.6
+        ],
+        "island_local_support_hits": [
+          {
+            "no_support_island": {
+              "z_mm": 21.2,
+              "area_mm2": 0.94,
+              "bounds_plater_xy_mm": [
+                86.5,
+                86.9,
+                88.8,
+                87.5
+              ]
+            },
+            "support_toolpath_z_mm": [
+              20.8
+            ]
+          },
+          {
+            "no_support_island": {
+              "z_mm": 21.2,
+              "area_mm2": 0.8,
+              "bounds_plater_xy_mm": [
+                103.5,
+                87.1,
+                105.5,
+                87.5
+              ]
+            },
+            "support_toolpath_z_mm": [
+              20.8
+            ]
+          }
+        ]
+      }
+    },
+    "lid-c6-external-closed": {
+      "none": {
+        "stl_sha256": "423c306b9cbfe8fce4b9ceff1a7427fcce8b453b50b2756c74ed9b6b4024100b",
+        "layers": 124,
+        "time": "1h 31m 59s",
+        "grams": 13.72,
+        "warning": "Detected print stability issues:\n\nlid-c6-external-closed.stl\nCollapsing overhang, Long bridging extrusions\n\nConsider enabling supports.",
+        "support_path_filament_grams": 0.0,
+        "bridge_tagged_layers": 6,
+        "longest_bridge_tag_segment_mm": 65.58,
+        "disconnected_layer_islands": []
+      },
+      "bed": {
+        "stl_sha256": "423c306b9cbfe8fce4b9ceff1a7427fcce8b453b50b2756c74ed9b6b4024100b",
+        "layers": 125,
+        "time": "1h 33m 0s",
+        "grams": 13.87,
+        "warning": null,
+        "support_path_filament_grams": 0.002,
+        "bridge_tagged_layers": 6,
+        "longest_bridge_tag_segment_mm": 65.58,
+        "support_layers_z_mm": [
+          0.2,
+          0.5,
+          0.8
+        ],
+        "island_local_support_hits": []
+      },
+      "everywhere": {
+        "stl_sha256": "423c306b9cbfe8fce4b9ceff1a7427fcce8b453b50b2756c74ed9b6b4024100b",
+        "layers": 137,
+        "time": "1h 35m 21s",
+        "grams": 14.17,
+        "warning": null,
+        "support_path_filament_grams": 0.306,
+        "bridge_tagged_layers": 6,
+        "longest_bridge_tag_segment_mm": 65.58,
+        "support_layers_z_mm": [
+          0.2,
+          0.5,
+          0.8,
+          2.4,
+          2.6,
+          2.8,
+          3.0,
+          3.2,
+          3.4,
+          3.6,
+          3.8,
+          4.0,
+          4.2,
+          4.4,
+          4.6,
+          4.8,
+          5.0,
+          5.2,
+          5.4,
+          5.6,
+          5.8,
+          6.0,
+          6.2,
+          6.4,
+          6.68571,
+          6.97143,
+          7.25714,
+          7.54286,
+          7.82857,
+          8.11429,
+          8.4,
+          8.68571,
+          8.97143,
+          9.25714,
+          9.54286,
+          9.82857,
+          10.1143,
+          10.4,
+          10.6,
+          10.8,
+          11.0,
+          11.2,
+          11.4,
+          11.6
+        ],
+        "island_local_support_hits": []
+      }
+    },
+    "lid-c6-fpc-closed": {
+      "none": {
+        "stl_sha256": "4bdc5a5950b9f2a2a90c63fc411357a2ed42bcc15fe6b9fa11aa8f0b52f48681",
+        "layers": 124,
+        "time": "1h 28m 13s",
+        "grams": 13.6,
+        "warning": "Detected print stability issues:\n\nlid-c6-fpc-closed.stl\nCollapsing overhang, Long bridging extrusions\n\nConsider enabling supports.",
+        "support_path_filament_grams": 0.0,
+        "bridge_tagged_layers": 6,
+        "longest_bridge_tag_segment_mm": 65.44,
+        "disconnected_layer_islands": [
+          {
+            "z_mm": 21.2,
+            "area_mm2": 0.94,
+            "bounds_plater_xy_mm": [
+              86.5,
+              86.9,
+              88.8,
+              87.5
+            ]
+          },
+          {
+            "z_mm": 21.2,
+            "area_mm2": 0.8,
+            "bounds_plater_xy_mm": [
+              103.5,
+              87.1,
+              105.5,
+              87.5
+            ]
+          }
+        ]
+      },
+      "bed": {
+        "stl_sha256": "4bdc5a5950b9f2a2a90c63fc411357a2ed42bcc15fe6b9fa11aa8f0b52f48681",
+        "layers": 125,
+        "time": "1h 29m 14s",
+        "grams": 13.76,
+        "warning": null,
+        "support_path_filament_grams": 0.002,
+        "bridge_tagged_layers": 6,
+        "longest_bridge_tag_segment_mm": 65.44,
+        "support_layers_z_mm": [
+          0.2,
+          0.5,
+          0.8
+        ],
+        "island_local_support_hits": [
+          {
+            "no_support_island": {
+              "z_mm": 21.2,
+              "area_mm2": 0.94,
+              "bounds_plater_xy_mm": [
+                86.5,
+                86.9,
+                88.8,
+                87.5
+              ]
+            },
+            "support_toolpath_z_mm": []
+          },
+          {
+            "no_support_island": {
+              "z_mm": 21.2,
+              "area_mm2": 0.8,
+              "bounds_plater_xy_mm": [
+                103.5,
+                87.1,
+                105.5,
+                87.5
+              ]
+            },
+            "support_toolpath_z_mm": []
+          }
+        ]
+      },
+      "everywhere": {
+        "stl_sha256": "4bdc5a5950b9f2a2a90c63fc411357a2ed42bcc15fe6b9fa11aa8f0b52f48681",
+        "layers": 153,
+        "time": "1h 32m 56s",
+        "grams": 14.2,
+        "warning": null,
+        "support_path_filament_grams": 0.443,
+        "bridge_tagged_layers": 6,
+        "longest_bridge_tag_segment_mm": 65.44,
+        "support_layers_z_mm": [
+          0.2,
+          0.5,
+          0.8,
+          2.6,
+          2.8,
+          3.0,
+          3.2,
+          3.4,
+          3.6,
+          3.8,
+          4.0,
+          4.2,
+          4.4,
+          4.6,
+          4.8,
+          5.0,
+          5.2,
+          5.4,
+          5.6,
+          5.9,
+          6.2,
+          6.5,
+          6.8,
+          7.1,
+          7.4,
+          7.7,
+          8.0,
+          8.3,
+          8.6,
+          8.9,
+          9.2,
+          9.5,
+          9.8,
+          10.1,
+          10.4,
+          10.6,
+          10.9,
+          11.2,
+          11.5,
+          11.8,
+          12.1,
+          12.4,
+          12.7,
+          13.0,
+          13.3,
+          13.6,
+          13.9,
+          14.2,
+          14.5,
+          14.8,
+          15.1,
+          15.4,
+          15.7,
+          16.0,
+          16.3,
+          16.6,
+          16.9,
+          17.2,
+          17.5,
+          17.8,
+          18.1,
+          18.4,
+          18.7,
+          19.0,
+          19.3,
+          19.6,
+          19.9,
+          20.2,
+          20.5,
+          20.8,
+          21.1,
+          21.4,
+          21.7,
+          22.0,
+          22.3,
+          22.6
+        ],
+        "island_local_support_hits": [
+          {
+            "no_support_island": {
+              "z_mm": 21.2,
+              "area_mm2": 0.94,
+              "bounds_plater_xy_mm": [
+                86.5,
+                86.9,
+                88.8,
+                87.5
+              ]
+            },
+            "support_toolpath_z_mm": [
+              20.8
+            ]
+          },
+          {
+            "no_support_island": {
+              "z_mm": 21.2,
+              "area_mm2": 0.8,
+              "bounds_plater_xy_mm": [
+                103.5,
+                87.1,
+                105.5,
+                87.5
+              ]
+            },
+            "support_toolpath_z_mm": [
+              20.8
+            ]
+          }
+        ]
+      }
+    },
+    "lid-c6-onboard-closed": {
+      "none": {
+        "stl_sha256": "221c6e294feafa7f67307e0ad2aa902ec8cc8036ad194616d249c4bbd50eca3a",
+        "layers": 124,
+        "time": "1h 28m 43s",
+        "grams": 13.69,
+        "warning": "Detected print stability issues:\n\nlid-c6-onboard-closed.stl\nCollapsing overhang, Long bridging extrusions\n\nConsider enabling supports.",
+        "support_path_filament_grams": 0.0,
+        "bridge_tagged_layers": 6,
+        "longest_bridge_tag_segment_mm": 65.58,
+        "disconnected_layer_islands": []
+      },
+      "bed": {
+        "stl_sha256": "221c6e294feafa7f67307e0ad2aa902ec8cc8036ad194616d249c4bbd50eca3a",
+        "layers": 125,
+        "time": "1h 29m 43s",
+        "grams": 13.85,
+        "warning": null,
+        "support_path_filament_grams": 0.002,
+        "bridge_tagged_layers": 6,
+        "longest_bridge_tag_segment_mm": 65.58,
+        "support_layers_z_mm": [
+          0.2,
+          0.5,
+          0.8
+        ],
+        "island_local_support_hits": []
+      },
+      "everywhere": {
+        "stl_sha256": "221c6e294feafa7f67307e0ad2aa902ec8cc8036ad194616d249c4bbd50eca3a",
+        "layers": 148,
+        "time": "1h 30m 41s",
+        "grams": 14.05,
+        "warning": null,
+        "support_path_filament_grams": 0.206,
+        "bridge_tagged_layers": 6,
+        "longest_bridge_tag_segment_mm": 65.58,
+        "support_layers_z_mm": [
+          0.2,
+          0.5,
+          0.8,
+          2.6,
+          2.875,
+          3.15,
+          3.425,
+          3.7,
+          3.975,
+          4.25,
+          4.525,
+          4.8,
+          5.09474,
+          5.4,
+          5.68421,
+          5.97895,
+          6.27368,
+          6.56842,
+          6.86316,
+          7.15789,
+          7.45263,
+          7.74737,
+          8.04211,
+          8.33684,
+          8.63158,
+          8.92632,
+          9.22105,
+          9.51579,
+          9.8,
+          10.1053,
+          10.4,
+          10.6
+        ],
+        "island_local_support_hits": []
+      }
+    },
+    "guide-carrier": {
+      "none": {
+        "stl_sha256": "eef0015bb20ba89b8046354d0f6827bbd45dabb0dfa511b62d01388083c86de4",
+        "layers": 35,
+        "time": "3m 35s",
+        "grams": 0.3,
+        "warning": "Detected print stability issues:\n\nguide-carrier.stl\nFloating object part, Loose extrusions\n\nConsider enabling supports.",
+        "support_path_filament_grams": 0.0,
+        "bridge_tagged_layers": 0,
+        "longest_bridge_tag_segment_mm": 0,
+        "disconnected_layer_islands": [
+          {
+            "z_mm": 0.6,
+            "area_mm2": 3.79,
+            "bounds_plater_xy_mm": [
+              105.8,
+              98.7,
+              111.9,
+              99.6
+            ]
+          },
+          {
+            "z_mm": 0.8,
+            "area_mm2": 0.62,
+            "bounds_plater_xy_mm": [
+              90.2,
+              91.5,
+              91.1,
+              92.3
+            ]
+          },
+          {
+            "z_mm": 0.8,
+            "area_mm2": 0.63,
+            "bounds_plater_xy_mm": [
+              90.2,
+              100.9,
+              91.1,
+              101.7
+            ]
+          },
+          {
+            "z_mm": 0.8,
+            "area_mm2": 0.62,
+            "bounds_plater_xy_mm": [
+              90.2,
+              110.3,
+              91.1,
+              111.1
+            ]
+          }
+        ]
+      },
+      "bed": {
+        "stl_sha256": "eef0015bb20ba89b8046354d0f6827bbd45dabb0dfa511b62d01388083c86de4",
+        "layers": 35,
+        "time": "5m 17s",
+        "grams": 0.51,
+        "warning": null,
+        "support_path_filament_grams": 0.192,
+        "bridge_tagged_layers": 0,
+        "longest_bridge_tag_segment_mm": 0,
+        "support_layers_z_mm": [
+          0.2,
+          0.4,
+          0.6,
+          0.8,
+          1.0,
+          1.2,
+          1.4
+        ],
+        "island_local_support_hits": [
+          {
+            "no_support_island": {
+              "z_mm": 0.6,
+              "area_mm2": 3.79,
+              "bounds_plater_xy_mm": [
+                105.8,
+                98.7,
+                111.9,
+                99.6
+              ]
+            },
+            "support_toolpath_z_mm": [
+              0.2
+            ]
+          },
+          {
+            "no_support_island": {
+              "z_mm": 0.8,
+              "area_mm2": 0.62,
+              "bounds_plater_xy_mm": [
+                90.2,
+                91.5,
+                91.1,
+                92.3
+              ]
+            },
+            "support_toolpath_z_mm": [
+              0.2,
+              0.4
+            ]
+          },
+          {
+            "no_support_island": {
+              "z_mm": 0.8,
+              "area_mm2": 0.63,
+              "bounds_plater_xy_mm": [
+                90.2,
+                100.9,
+                91.1,
+                101.7
+              ]
+            },
+            "support_toolpath_z_mm": [
+              0.2,
+              0.4
+            ]
+          },
+          {
+            "no_support_island": {
+              "z_mm": 0.8,
+              "area_mm2": 0.62,
+              "bounds_plater_xy_mm": [
+                90.2,
+                110.3,
+                91.1,
+                111.1
+              ]
+            },
+            "support_toolpath_z_mm": [
+              0.2,
+              0.4
+            ]
+          }
+        ]
+      },
+      "everywhere": {
+        "stl_sha256": "eef0015bb20ba89b8046354d0f6827bbd45dabb0dfa511b62d01388083c86de4",
+        "layers": 35,
+        "time": "5m 18s",
+        "grams": 0.51,
+        "warning": null,
+        "support_path_filament_grams": 0.192,
+        "bridge_tagged_layers": 0,
+        "longest_bridge_tag_segment_mm": 0,
+        "support_layers_z_mm": [
+          0.2,
+          0.4,
+          0.6,
+          0.8,
+          1.0,
+          1.2,
+          1.4,
+          3.0
+        ],
+        "island_local_support_hits": [
+          {
+            "no_support_island": {
+              "z_mm": 0.6,
+              "area_mm2": 3.79,
+              "bounds_plater_xy_mm": [
+                105.8,
+                98.7,
+                111.9,
+                99.6
+              ]
+            },
+            "support_toolpath_z_mm": [
+              0.2
+            ]
+          },
+          {
+            "no_support_island": {
+              "z_mm": 0.8,
+              "area_mm2": 0.62,
+              "bounds_plater_xy_mm": [
+                90.2,
+                91.5,
+                91.1,
+                92.3
+              ]
+            },
+            "support_toolpath_z_mm": [
+              0.2,
+              0.4
+            ]
+          },
+          {
+            "no_support_island": {
+              "z_mm": 0.8,
+              "area_mm2": 0.63,
+              "bounds_plater_xy_mm": [
+                90.2,
+                100.9,
+                91.1,
+                101.7
+              ]
+            },
+            "support_toolpath_z_mm": [
+              0.2,
+              0.4
+            ]
+          },
+          {
+            "no_support_island": {
+              "z_mm": 0.8,
+              "area_mm2": 0.62,
+              "bounds_plater_xy_mm": [
+                90.2,
+                110.3,
+                91.1,
+                111.1
+              ]
+            },
+            "support_toolpath_z_mm": [
+              0.2,
+              0.4
+            ]
+          }
+        ]
+      }
+    },
+    "common-base": {
+      "none": {
+        "stl_sha256": "3a621637441293a29edf48f5d2dbcbdc0ff88ac9b7916349e99b2293ba82fd0a",
+        "layers": 51,
+        "time": "47m 10s",
+        "grams": 6.96,
+        "warning": null,
+        "support_path_filament_grams": 0.0,
+        "bridge_tagged_layers": 1,
+        "longest_bridge_tag_segment_mm": 66.39,
+        "disconnected_layer_islands": []
+      },
+      "bed": {
+        "stl_sha256": "3a621637441293a29edf48f5d2dbcbdc0ff88ac9b7916349e99b2293ba82fd0a",
+        "layers": 51,
+        "time": "48m 5s",
+        "grams": 7.11,
+        "warning": null,
+        "support_path_filament_grams": 0.0,
+        "bridge_tagged_layers": 1,
+        "longest_bridge_tag_segment_mm": 66.39,
+        "support_layers_z_mm": [],
+        "island_local_support_hits": []
+      },
+      "everywhere": {
+        "stl_sha256": "3a621637441293a29edf48f5d2dbcbdc0ff88ac9b7916349e99b2293ba82fd0a",
+        "layers": 63,
+        "time": "49m 58s",
+        "grams": 7.41,
+        "warning": null,
+        "support_path_filament_grams": 0.303,
+        "bridge_tagged_layers": 1,
+        "longest_bridge_tag_segment_mm": 66.39,
+        "support_layers_z_mm": [
+          2.0,
+          2.3,
+          2.6,
+          2.9,
+          3.2,
+          3.46667,
+          3.73333,
+          4.0,
+          4.26667,
+          4.53333,
+          4.8,
+          5.06667,
+          5.33333,
+          5.6,
+          5.86667,
+          6.13333,
+          6.4,
+          6.66667,
+          6.93333,
+          7.2,
+          7.4,
+          7.6
+        ],
+        "island_local_support_hits": []
+      }
+    }
+  },
+  "methods": {
+    "orientation": "Supplied preoriented STL with no additional rotation",
+    "time": "Normal mode per file",
+    "island_screen": "No-support layer extrusion rasterized on 0.10 mm grid, 0.4 mm model bead, 0.20 mm previous-layer expansion, 8-connected sets >=0.30 mm\u00b2 without any prior overlap after expansion",
+    "island_support_hit": "Support-role XY extrusion intersects the unsupported island bounding rectangle plus 0.2 mm bead allowance and lies 0.10 to 0.65 mm below island Z. Values are layer heights in plater coordinates.",
+    "longest_bridge_tag_segment_mm": "Longest XY G1 move marked as bridge infill, not measured unsupported span",
+    "support_path_filament_grams": "Positive extrusion along support-role XY moves times assumed filament density, excluding brim. Total file grams use the slicer estimate."
+  },
+  "recommended": {
+    "D4-WIFI": "bed",
+    "D5-AUX": "bed",
+    "D6-BUS": "bed",
+    "lid-c3-external-closed": "everywhere",
+    "lid-c3-fpc-closed": "everywhere",
+    "lid-c6-external-closed": "everywhere",
+    "lid-c6-fpc-closed": "everywhere",
+    "lid-c6-onboard-closed": "everywhere",
+    "guide-carrier": "bed",
+    "common-base": "none"
+  }
+}

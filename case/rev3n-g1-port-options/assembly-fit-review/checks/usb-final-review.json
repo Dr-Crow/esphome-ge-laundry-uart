@@ -1,0 +1,316 @@
+{
+  "lid-c3-external-closed": {
+    "inside_and_corner_excess_removed_mm3": 147.194878,
+    "fixed_stop_envelope_volume_lost_mm3": [],
+    "full_3d_profile_missing_excess_mm3": [
+      0.0,
+      0.0
+    ],
+    "readback_full_window_missing_excess_mm3": [
+      0.0,
+      0.0
+    ],
+    "source_sha256": "edc3caa7795cf066732e4061185c58c0b66a592296bd121d517fe218864788ce",
+    "step_sha256": "200031c909303fe3e09101a2906ddfb9bfe1e846a6cd11ecd8c27bdadac05329",
+    "stl_sha256": "df87096937c75f0c8d02ae735cbe23ce5086c6cc3bcec8b8d7f573734af9eefa",
+    "clean_reference_z_mm": 10.0,
+    "source_section_fixture_xyz_bounds": [
+      60.155,
+      7.2,
+      12.65,
+      65.0,
+      28.5,
+      26.25
+    ],
+    "rays_cad_and_stl": 299,
+    "section_max_native_error_mm": 0,
+    "section_max_mesh_error_mm": 0.00286,
+    "example_inner_outer_x": {
+      "8.0": {
+        "source_x_at_z20": [
+          60.16,
+          64.744
+        ],
+        "final_x_at_z20": [
+          62.944,
+          64.744
+        ]
+      },
+      "17.8645": {
+        "source_x_at_z20": [
+          62.944,
+          64.744
+        ],
+        "final_x_at_z20": [
+          62.944,
+          64.744
+        ]
+      },
+      "28.3": {
+        "source_x_at_z20": [
+          60.16,
+          64.744
+        ],
+        "final_x_at_z20": [
+          62.944,
+          64.61569
+        ]
+      }
+    },
+    "nominal_flat_wall_thickness_mm": 1.8,
+    "moving_leaf_audit": "usb-moving-leaves.json"
+  },
+  "lid-c3-fpc-closed": {
+    "inside_and_corner_excess_removed_mm3": 147.194878,
+    "fixed_stop_envelope_volume_lost_mm3": [],
+    "full_3d_profile_missing_excess_mm3": [
+      0.0,
+      0.0
+    ],
+    "readback_full_window_missing_excess_mm3": [
+      0.0,
+      0.0
+    ],
+    "source_sha256": "6dce2131a426c8364f91063285e3b2153796a3e98d165f2d39113fe3b49fda0f",
+    "step_sha256": "8c8e2160f2f529afd87c96b3b91e0799c960219c7ed1daef7fdae1e57a8eb126",
+    "stl_sha256": "6052c0811673c1d59291df86e554c532e4a4e433ba2e190927badc632d8c3923",
+    "clean_reference_z_mm": 10.0,
+    "source_section_fixture_xyz_bounds": [
+      60.155,
+      7.2,
+      12.65,
+      65.0,
+      28.5,
+      26.25
+    ],
+    "rays_cad_and_stl": 299,
+    "section_max_native_error_mm": 0,
+    "section_max_mesh_error_mm": 0.00286,
+    "example_inner_outer_x": {
+      "8.0": {
+        "source_x_at_z20": [
+          60.16,
+          64.744
+        ],
+        "final_x_at_z20": [
+          62.944,
+          64.744
+        ]
+      },
+      "17.8645": {
+        "source_x_at_z20": [
+          62.944,
+          64.744
+        ],
+        "final_x_at_z20": [
+          62.944,
+          64.744
+        ]
+      },
+      "28.3": {
+        "source_x_at_z20": [
+          60.16,
+          64.744
+        ],
+        "final_x_at_z20": [
+          62.944,
+          64.61569
+        ]
+      }
+    },
+    "nominal_flat_wall_thickness_mm": 1.8,
+    "moving_leaf_audit": "usb-moving-leaves.json"
+  },
+  "lid-c6-external-closed": {
+    "inside_and_corner_excess_removed_mm3": 145.594124,
+    "fixed_stop_envelope_volume_lost_mm3": [
+      0.0,
+      0.0
+    ],
+    "full_3d_profile_missing_excess_mm3": [
+      0.0,
+      0.0
+    ],
+    "readback_full_window_missing_excess_mm3": [
+      0.0,
+      0.0
+    ],
+    "source_sha256": "0afa7e6fa8bcc6a785029b9346eeede6227ecd8d8023ce3ed71b91705e72e75f",
+    "step_sha256": "d36cb40ae8d4950bce6db3ab107eacf4b6ae4236e1a5ea3058287ff1a6d1a73d",
+    "stl_sha256": "bfab310c7f4206797aa11a36882cb32316e27e79b426c33d61564fb108d45880",
+    "clean_reference_z_mm": 10.0,
+    "source_section_fixture_xyz_bounds": [
+      60.155,
+      7.2,
+      12.65,
+      65.0,
+      28.5,
+      26.25
+    ],
+    "rays_cad_and_stl": 299,
+    "section_max_native_error_mm": 0,
+    "section_max_mesh_error_mm": 0.00286,
+    "example_inner_outer_x": {
+      "8.0": {
+        "source_x_at_z20": [
+          60.16,
+          64.744
+        ],
+        "final_x_at_z20": [
+          62.944,
+          64.744
+        ]
+      },
+      "17.8645": {
+        "source_x_at_z20": [
+          62.944,
+          64.744
+        ],
+        "final_x_at_z20": [
+          62.944,
+          64.744
+        ]
+      },
+      "28.3": {
+        "source_x_at_z20": [
+          60.16,
+          64.744
+        ],
+        "final_x_at_z20": [
+          62.944,
+          64.61569
+        ]
+      }
+    },
+    "nominal_flat_wall_thickness_mm": 1.8,
+    "moving_leaf_audit": "usb-moving-leaves.json"
+  },
+  "lid-c6-fpc-closed": {
+    "inside_and_corner_excess_removed_mm3": 145.594124,
+    "fixed_stop_envelope_volume_lost_mm3": [
+      0.0,
+      0.0
+    ],
+    "full_3d_profile_missing_excess_mm3": [
+      0.0,
+      0.0
+    ],
+    "readback_full_window_missing_excess_mm3": [
+      0.0,
+      0.0
+    ],
+    "source_sha256": "3096097636f9312fbf1c61534a4cbe08cd179eefacd877ccc05c3f1aa1291b92",
+    "step_sha256": "e0052f6c0f38cbe87fb303fa8c4b80554aa72a33e2155478448b8b71983f13d2",
+    "stl_sha256": "356dbe1aa06e191684248ec04a373ac02074c989ca019f3f75c25fe7d613687c",
+    "clean_reference_z_mm": 10.0,
+    "source_section_fixture_xyz_bounds": [
+      60.155,
+      7.2,
+      12.65,
+      65.0,
+      28.5,
+      26.25
+    ],
+    "rays_cad_and_stl": 299,
+    "section_max_native_error_mm": 0,
+    "section_max_mesh_error_mm": 0.00286,
+    "example_inner_outer_x": {
+      "8.0": {
+        "source_x_at_z20": [
+          60.16,
+          64.744
+        ],
+        "final_x_at_z20": [
+          62.944,
+          64.744
+        ]
+      },
+      "17.8645": {
+        "source_x_at_z20": [
+          62.944,
+          64.744
+        ],
+        "final_x_at_z20": [
+          62.944,
+          64.744
+        ]
+      },
+      "28.3": {
+        "source_x_at_z20": [
+          60.16,
+          64.744
+        ],
+        "final_x_at_z20": [
+          62.944,
+          64.61569
+        ]
+      }
+    },
+    "nominal_flat_wall_thickness_mm": 1.8,
+    "moving_leaf_audit": "usb-moving-leaves.json"
+  },
+  "lid-c6-onboard-closed": {
+    "inside_and_corner_excess_removed_mm3": 145.594124,
+    "fixed_stop_envelope_volume_lost_mm3": [
+      0.0,
+      0.0
+    ],
+    "full_3d_profile_missing_excess_mm3": [
+      0.0,
+      0.0
+    ],
+    "readback_full_window_missing_excess_mm3": [
+      0.0,
+      0.0
+    ],
+    "source_sha256": "3c5030ca888b56f23fa536c837592d0bee05fb2890d6d0aa459c25747da8d965",
+    "step_sha256": "edbddd1a705087c853d5d2de475d39b059b1bd48b14fdb77928b56eb4a3e561b",
+    "stl_sha256": "30475fcb9ba17f660116f5e6a6c208008d5f22c953062701265a30d40d94e299",
+    "clean_reference_z_mm": 10.0,
+    "source_section_fixture_xyz_bounds": [
+      60.155,
+      7.2,
+      12.65,
+      65.0,
+      28.5,
+      26.25
+    ],
+    "rays_cad_and_stl": 299,
+    "section_max_native_error_mm": 0,
+    "section_max_mesh_error_mm": 0.00286,
+    "example_inner_outer_x": {
+      "8.0": {
+        "source_x_at_z20": [
+          60.16,
+          64.744
+        ],
+        "final_x_at_z20": [
+          62.944,
+          64.744
+        ]
+      },
+      "17.8645": {
+        "source_x_at_z20": [
+          62.944,
+          64.744
+        ],
+        "final_x_at_z20": [
+          62.944,
+          64.744
+        ]
+      },
+      "28.3": {
+        "source_x_at_z20": [
+          60.16,
+          64.744
+        ],
+        "final_x_at_z20": [
+          62.944,
+          64.61569
+        ]
+      }
+    },
+    "nominal_flat_wall_thickness_mm": 1.8,
+    "moving_leaf_audit": "usb-moving-leaves.json"
+  }
+}

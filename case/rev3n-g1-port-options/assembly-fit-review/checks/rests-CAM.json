@@ -1,0 +1,33 @@
+{
+  "input_CAM_sha256": "afe2a3293e980993f3c6ff6f172cd99a427027aa26eb76b9a636ce3abff25a9f",
+  "case_to_Gerber_coordinates": "x, y - 27.432 mm",
+  "source": "Qualified CAM-Rev3N-G1-review.zip read with the board project Gerbonara/Shapely layer parser. The gbs shapes are plotted openings in the negative-polarity bottom mask. Arc approximation 0.0005 mm.",
+  "rests": [
+    {
+      "center_xy_mm": [
+        3.5,
+        19.6
+      ],
+      "swept_contact_radius_mm": 1.8583,
+      "edge_clearance_after_offsets_mm": {
+        "gbs": 1.2338,
+        "gbo": 0.5651,
+        "drill": 1.2337,
+        "QR-field": 38.8524
+      }
+    },
+    {
+      "center_xy_mm": [
+        40.9,
+        22.35
+      ],
+      "swept_contact_radius_mm": 1.548,
+      "edge_clearance_after_offsets_mm": {
+        "gbs": 0.6867,
+        "gbo": 0.2217,
+        "drill": 0.2485,
+        "QR-field": 1.7627
+      }
+    }
+  ]
+}

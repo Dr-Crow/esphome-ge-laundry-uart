@@ -1,0 +1,26 @@
+{
+  "lid-c6-external-closed.step": {
+    "volume_difference_mm3": 0.0,
+    "center_and_extent_difference_max_mm": 0.0
+  },
+  "lid-c3-external-closed.step": {
+    "volume_difference_mm3": 0.0,
+    "center_and_extent_difference_max_mm": 0.0
+  },
+  "lid-c6-onboard-closed.step": {
+    "volume_difference_mm3": 0.0,
+    "center_and_extent_difference_max_mm": 0.0
+  },
+  "lid-c6-fpc-closed.step": {
+    "volume_difference_mm3": 0.0,
+    "center_and_extent_difference_max_mm": 0.0
+  },
+  "lid-c3-fpc-closed.step": {
+    "volume_difference_mm3": 0.0,
+    "center_and_extent_difference_max_mm": 0.0
+  },
+  "common-base.step": {
+    "volume_difference_mm3": 0.0,
+    "center_and_extent_difference_max_mm": 0.0
+  }
+}

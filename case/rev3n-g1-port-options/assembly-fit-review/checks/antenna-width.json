@@ -1,0 +1,157 @@
+{
+  "side_rows": [
+    {
+      "inward_mm": 0,
+      "up_mm": 0,
+      "L1_gap_mm": 0.3973,
+      "L1_overlap_mm3": 0.0,
+      "roof_gap_mm": 0.35,
+      "roof_overlap_mm3": 0.0
+    },
+    {
+      "inward_mm": 0.25,
+      "up_mm": 0.3,
+      "L1_gap_mm": 0.1473,
+      "L1_overlap_mm3": 0.0,
+      "roof_gap_mm": 0.05,
+      "roof_overlap_mm3": 0.0
+    },
+    {
+      "inward_mm": 0.5,
+      "up_mm": 0.3,
+      "L1_gap_mm": 0.0,
+      "L1_overlap_mm3": 0.60234,
+      "roof_gap_mm": 0.049,
+      "roof_overlap_mm3": 0.0
+    },
+    {
+      "inward_mm": 0.5,
+      "up_mm": 0.35,
+      "L1_gap_mm": 0.0,
+      "L1_overlap_mm3": 0.57615,
+      "roof_gap_mm": 0.0,
+      "roof_overlap_mm3": 0.0005
+    },
+    {
+      "inward_mm": 0.5,
+      "up_mm": 0.45,
+      "L1_gap_mm": 0.0,
+      "L1_overlap_mm3": 0.52377,
+      "roof_gap_mm": 0.0,
+      "roof_overlap_mm3": 4.065
+    },
+    {
+      "inward_mm": 0.5,
+      "up_mm": 1.46,
+      "L1_gap_mm": 0.01,
+      "L1_overlap_mm3": 0.0,
+      "roof_gap_mm": 0.0,
+      "roof_overlap_mm3": 77.3304
+    }
+  ],
+  "clearance_to_roof_or_first_contact_ignoring_upper_clip_mm": 0.35,
+  "vertical_rise_to_clear_L1_top_with_zero_margin_mm": 1.45,
+  "case_board_level": {
+    "wall_faces_y_mm": [
+      -3.25,
+      -1.2,
+      28.632,
+      30.432
+    ],
+    "board_y_mm": [
+      0,
+      27.432
+    ],
+    "air_each_side_mm": [
+      1.2,
+      1.2
+    ],
+    "exterior_overhang_each_side_mm": [
+      3.25,
+      3.0
+    ]
+  },
+  "roof_model": "Max 40.30 x 20.20 x 1.80 reserv. mounted lengthwise under roof at z 26.60\u201328.40. 0.25 mm translation grid, shell features plus three populated optical guides included. Cable and adhesion lands require new verification. The second scan ignores shell geometry on antenna side y < 3.62; it does not certify reach, mounting surface, route, clipping or RF.",
+  "roof": {
+    "c3": {
+      "published_features": {
+        "grid_candidates": 3720,
+        "clear": 0,
+        "best_xy_mm": [
+          -0.42,
+          8.05
+        ],
+        "min_intersect_projected_mm2": 39.025,
+        "best_static_flat_xy_margin_mm": 0,
+        "native_optical_guides_overlap_at_best_mm3": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "native_whole_lid_overlap_at_best_mm3": 70.29963
+      },
+      "optimistic_old_side_clips_ignored": {
+        "grid_candidates": 3720,
+        "clear": 0,
+        "best_xy_mm": [
+          -0.42,
+          -1.45
+        ],
+        "min_intersect_projected_mm2": 30.317,
+        "best_static_flat_xy_margin_mm": 0,
+        "native_optical_guides_overlap_at_best_mm3": [
+          0.0,
+          0.0,
+          7.08838
+        ],
+        "native_whole_lid_overlap_at_best_mm3": 60.38662
+      },
+      "local_interference_mm3_at_best": {
+        "RESET": 33.87583,
+        "BOOT": 33.87583
+      }
+    },
+    "c6": {
+      "published_features": {
+        "grid_candidates": 3720,
+        "clear": 118,
+        "best_xy_mm": [
+          -0.17,
+          8.05
+        ],
+        "min_intersect_projected_mm2": 0,
+        "best_static_flat_xy_margin_mm": 0.15,
+        "native_optical_guides_overlap_at_best_mm3": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "native_whole_lid_overlap_at_best_mm3": 0.0
+      },
+      "optimistic_old_side_clips_ignored": {
+        "grid_candidates": 3720,
+        "clear": 118,
+        "best_xy_mm": [
+          -0.17,
+          8.05
+        ],
+        "min_intersect_projected_mm2": 0,
+        "best_static_flat_xy_margin_mm": 0.15,
+        "native_optical_guides_overlap_at_best_mm3": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "native_whole_lid_overlap_at_best_mm3": 0.0
+      }
+    }
+  },
+  "inputs": {
+    "lid-c3-fpc-closed.step": "8c8e2160f2f529afd87c96b3b91e0799c960219c7ed1daef7fdae1e57a8eb126",
+    "lid-c6-fpc-closed.step": "e0052f6c0f38cbe87fb303fa8c4b80554aa72a33e2155478448b8b71983f13d2",
+    "internal-fpc-maximum-reservation.step": "f73a14f79b96e84c4ed582c6b2698bf9907a76d4a23087910fab27e6f64028d2",
+    "D6-BUS.step": "ff45984dce887a10e80bf6f81a8dfd1959e911068e3f378b4224cfed9df482a6",
+    "D5-AUX.step": "69d2cd048e9d098aacba74ef68105c60dea1bea9e0808a9bdf0242dcab133072",
+    "D4-WIFI.step": "6c9e86d00cc398dd9c0703411535a5ca40db56a848edf903edaa0e427912588e"
+  }
+}

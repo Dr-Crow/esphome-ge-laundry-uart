@@ -1,0 +1,49 @@
+{
+  "cases": {
+    "c3-external-closed": {
+      "lid": "lid-c3-external-closed",
+      "base": "common-base",
+      "size": [
+        67.164,
+        33.682,
+        31.9
+      ]
+    },
+    "c3-fpc-closed": {
+      "lid": "lid-c3-fpc-closed",
+      "base": "common-base",
+      "size": [
+        67.164,
+        33.682,
+        31.9
+      ]
+    },
+    "c6-external-closed": {
+      "lid": "lid-c6-external-closed",
+      "base": "common-base",
+      "size": [
+        67.164,
+        33.682,
+        31.9
+      ]
+    },
+    "c6-fpc-closed": {
+      "lid": "lid-c6-fpc-closed",
+      "base": "common-base",
+      "size": [
+        67.164,
+        33.682,
+        31.9
+      ]
+    },
+    "c6-onboard-closed": {
+      "lid": "lid-c6-onboard-closed",
+      "base": "common-base",
+      "size": [
+        67.164,
+        33.682,
+        31.9
+      ]
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "lid-c3-external-closed": {
+    "base_sha256": "079fb0b7c83e5d52dd9f21f5f1321449f4515f83b9f22deeec836a6bafdff764",
+    "lid_sha256": "200031c909303fe3e09101a2906ddfb9bfe1e846a6cd11ecd8c27bdadac05329",
+    "existing_friction_detents_overlap_mm3": 0.279,
+    "ports": {
+      "boot_body": 0.5,
+      "boot_guard": 0.411
+    },
+    "outside_mm": [
+      67.164,
+      33.682,
+      31.9
+    ]
+  },
+  "lid-c3-fpc-closed": {
+    "base_sha256": "079fb0b7c83e5d52dd9f21f5f1321449f4515f83b9f22deeec836a6bafdff764",
+    "lid_sha256": "8c8e2160f2f529afd87c96b3b91e0799c960219c7ed1daef7fdae1e57a8eb126",
+    "existing_friction_detents_overlap_mm3": 0.279,
+    "ports": {
+      "boot_body": 0.5,
+      "boot_guard": 0.411
+    },
+    "outside_mm": [
+      67.164,
+      33.682,
+      31.9
+    ]
+  },
+  "lid-c6-external-closed": {
+    "base_sha256": "079fb0b7c83e5d52dd9f21f5f1321449f4515f83b9f22deeec836a6bafdff764",
+    "lid_sha256": "d36cb40ae8d4950bce6db3ab107eacf4b6ae4236e1a5ea3058287ff1a6d1a73d",
+    "existing_friction_detents_overlap_mm3": 0.279,
+    "ports": {
+      "boot_body": 0.5,
+      "boot_guard": 0.411
+    },
+    "outside_mm": [
+      67.164,
+      33.682,
+      31.9
+    ]
+  },
+  "lid-c6-fpc-closed": {
+    "base_sha256": "079fb0b7c83e5d52dd9f21f5f1321449f4515f83b9f22deeec836a6bafdff764",
+    "lid_sha256": "e0052f6c0f38cbe87fb303fa8c4b80554aa72a33e2155478448b8b71983f13d2",
+    "existing_friction_detents_overlap_mm3": 0.279,
+    "ports": {
+      "boot_body": 0.5,
+      "boot_guard": 0.411
+    },
+    "outside_mm": [
+      67.164,
+      33.682,
+      31.9
+    ]
+  },
+  "lid-c6-onboard-closed": {
+    "base_sha256": "079fb0b7c83e5d52dd9f21f5f1321449f4515f83b9f22deeec836a6bafdff764",
+    "lid_sha256": "edbddd1a705087c853d5d2de475d39b059b1bd48b14fdb77928b56eb4a3e561b",
+    "existing_friction_detents_overlap_mm3": 0.279,
+    "ports": {
+      "boot_body": 0.5,
+      "boot_guard": 0.411
+    },
+    "outside_mm": [
+      67.164,
+      33.682,
+      31.9
+    ]
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "board_sha256": "a1bb0570646b908ea9877855ae0d6007b64c9872360b556605383c639171f6bf",
+  "kicad_read": "9.0.9",
+  "input_base_sha256": "5cd4ea8f6e57fb62361cbceb80c5ba28cda8f75a9da2897a3d3bea4356914d9c",
+  "intermediate_base_sha256": "307aced2880054a08b726c8fb3e7169b7c47bb29fe9627e98fbb0f0146f832b5",
+  "intermediate_STL_sha256": "badf41480e860ef7a604a07628997a2bc0fce34172c6d2059037a96d742cf2a1",
+  "magnet_reference_sha256": "e342fe70cb4f5d57f857e5efdb0bb742cebe5af704c52e94c713efe918212f73",
+  "base_native_valid": true,
+  "STL_closed_volumes": [
+    1,
+    3
+  ],
+  "bounds_before_after_mm": [
+    [
+      -2.42,
+      -3.25,
+      -1.4,
+      64.744,
+      30.432,
+      8.9
+    ],
+    [
+      -2.42,
+      -3.25,
+      -1.4,
+      64.744,
+      30.432,
+      8.9
+    ]
+  ],
+  "base_solid_volume_before_after_mm3": [
+    5670.0401,
+    5701.5275
+  ],
+  "magnet_ring_nominal": {
+    "ID_OD_height_mm": [
+      8.6,
+      10.2,
+      1.25
+    ],
+    "disc_diameter_height_mm": [
+      8,
+      2
+    ],
+    "reference_bondline_mm": 0.15,
+    "previous_center_xy_mm": [
+      11.75,
+      2.85
+    ],
+    "old_ring_merged_into_sidewall_by_mm": 0.35,
+    "new_ring_to_inner_wall_mm": 0.95,
+    "outer_face_to_ring_before_after_mm": [
+      1.0,
+      2.3
+    ],
+    "bare_floor_thickness_mm": 1.4,
+    "old_disc_to_L1_body_envelope_mm": 3.5515
+  },
+  "base_to_max_FPC_envelope_mm": 0.36,
+  "magnet": [
+    {
+      "center_xy_mm": [
+        11.75,
+        4.15
+      ],
+      "registration_plus_print_XY_mm": 0.5354,
+      "modeled_overlap_with_base_mm3": 0.0,
+      "vertical_clear_to_carrier_mm": 1.5,
+      "disc_to_L1_nominal_mm": 3.5515,
+      "disc_to_max_FPC_envelope_mm": 5.7583,
+      "nearest_fitted_through_hole_pad_distance_from_center_mm": {
+        "mm": 8.1628,
+        "feature": "J1.8"
+      },
+      "nearest_jack_boardlock_distance_from_center_mm": {
+        "mm": 5.9041,
+        "feature": "J1."
+      },
+      "free_disc_to_fitted_pad_allowing_0p25mm_fillet_and_offset_mm": 3.0775,
+      "plastic_ring_to_boardlock_allowing_offset_mm": 0.2687,
+      "ring_to_fitted_pad_plus_fillet_allowing_offset_mm": 2.2775,
+      "metal_to_fitted_underboard_model_after_offset_worst_xy_mm": {
+        "c3": 3.8028,
+        "c6": 3.8028
+      },
+      "projected_disc_to_nearest_same_side_locator_shoulder_mm": 1.8237,
+      "nearest_unfitted_test_land": {
+        "mm": 3.5626,
+        "feature": "TP4.1"
+      }
+    },
+    {
+      "center_xy_mm": [
+        25.0,
+        22.5
+      ],
+      "registration_plus_print_XY_mm": 0.8001,
+      "modeled_overlap_with_base_mm3": 0.0,
+      "vertical_clear_to_carrier_mm": 1.5,
+      "disc_to_L1_nominal_mm": 13.389,
+      "disc_to_max_FPC_envelope_mm": 19.2298,
+      "nearest_fitted_through_hole_pad_distance_from_center_mm": {
+        "mm": 8.3212,
+        "feature": "J1.2"
+      },
+      "nearest_jack_boardlock_distance_from_center_mm": {
+        "mm": 15.7923,
+        "feature": "J1."
+      },
+      "free_disc_to_fitted_pad_allowing_0p25mm_fillet_and_offset_mm": 2.971,
+      "plastic_ring_to_boardlock_allowing_offset_mm": 9.8922,
+      "ring_to_fitted_pad_plus_fillet_allowing_offset_mm": 2.171,
+      "metal_to_fitted_underboard_model_after_offset_worst_xy_mm": {
+        "c3": 3.7227,
+        "c6": 3.7227
+      },
+      "projected_disc_to_nearest_same_side_locator_shoulder_mm": 22.3726,
+      "nearest_unfitted_test_land": {
+        "mm": 7.3915,
+        "feature": "TP14.1"
+      }
+    },
+    {
+      "center_xy_mm": [
+        46.0,
+        18.0
+      ],
+      "registration_plus_print_XY_mm": 0.7352,
+      "modeled_overlap_with_base_mm3": 0.0,
+      "vertical_clear_to_carrier_mm": 1.5,
+      "disc_to_L1_nominal_mm": 22.6881,
+      "disc_to_max_FPC_envelope_mm": 14.9962,
+      "nearest_fitted_through_hole_pad_distance_from_center_mm": {
+        "mm": 6.5845,
+        "feature": "J5.5"
+      },
+      "nearest_jack_boardlock_distance_from_center_mm": {
+        "mm": 36.9721,
+        "feature": "J1."
+      },
+      "free_disc_to_fitted_pad_allowing_0p25mm_fillet_and_offset_mm": 1.2993,
+      "plastic_ring_to_boardlock_allowing_offset_mm": 31.1369,
+      "ring_to_fitted_pad_plus_fillet_allowing_offset_mm": 0.4993,
+      "metal_to_fitted_underboard_model_after_offset_worst_xy_mm": {
+        "c3": 2.2493,
+        "c6": 2.2493
+      },
+      "projected_disc_to_nearest_same_side_locator_shoulder_mm": 10.2034,
+      "nearest_unfitted_test_land": {
+        "mm": 11.0463,
+        "feature": "TP15.1"
+      }
+    }
+  ],
+  "rests": [
+    {
+      "center_xy_mm": [
+        3.5,
+        19.6
+      ],
+      "foot_diameter_mm": 3.0,
+      "contact_diameter_mm": 2.2,
+      "top_Z_mm": 3.55,
+      "nominal_relief_to_PCB_mm": 0.1,
+      "registration_plus_print_XY_mm": 0.7583,
+      "projected_feature_clearances": {
+        "pad": {
+          "mm": 3.0921,
+          "feature": "J1.",
+          "land_edge_minus_XY_allowance_mm": 1.2338
+        },
+        "rear-pad": {
+          "mm": 18.2558,
+          "feature": "TP18.1",
+          "land_edge_minus_XY_allowance_mm": 16.3975
+        },
+        "via": {
+          "mm": 8.1973,
+          "feature": "GEA3_RX",
+          "land_edge_minus_XY_allowance_mm": 6.3391
+        },
+        "mark": {
+          "mm": 2.0576,
+          "feature": "PCB_TEXT",
+          "land_edge_minus_XY_allowance_mm": 0.1993
+        },
+        "keepout": {
+          "mm": 13.7628,
+          "feature": "keepout4",
+          "land_edge_minus_XY_allowance_mm": 11.9045
+        },
+        "rear-trace": {
+          "mm": 6.0,
+          "feature": "/V_INPUT",
+          "land_edge_minus_XY_allowance_mm": 4.1417
+        }
+      },
+      "fitted_underboard_model_lowest_XY_separation_from_widest_foot_after_allowance_mm": {
+        "c3": 8.0139,
+        "c6": 8.0139
+      }
+    },
+    {
+      "center_xy_mm": [
+        40.9,
+        22.35
+      ],
+      "foot_diameter_mm": 2.5,
+      "contact_diameter_mm": 1.5,
+      "top_Z_mm": 3.55,
+      "nominal_relief_to_PCB_mm": 0.1,
+      "registration_plus_print_XY_mm": 0.798,
+      "projected_feature_clearances": {
+        "pad": {
+          "mm": 2.2347,
+          "feature": "J5.7",
+          "land_edge_minus_XY_allowance_mm": 0.6867
+        },
+        "rear-pad": {
+          "mm": 10.2197,
+          "feature": "TP14.1",
+          "land_edge_minus_XY_allowance_mm": 8.6718
+        },
+        "via": {
+          "mm": 1.5675,
+          "feature": "Net-(JP4-B)",
+          "land_edge_minus_XY_allowance_mm": 0.0195
+        },
+        "mark": {
+          "mm": 1.5667,
+          "feature": "PCB_TEXT",
+          "land_edge_minus_XY_allowance_mm": 0.0187
+        },
+        "keepout": {
+          "mm": 3.368,
+          "feature": "keepout2",
+          "land_edge_minus_XY_allowance_mm": 1.82
+        },
+        "rear-trace": {
+          "mm": 1.1026,
+          "feature": "GEA3_RX",
+          "land_edge_minus_XY_allowance_mm": -0.4454
+        }
+      },
+      "fitted_underboard_model_lowest_XY_separation_from_widest_foot_after_allowance_mm": {
+        "c3": 0.8865,
+        "c6": 0.8865
+      }
+    }
+  ],
+  "scope": {
+    "offsets": "Worst-case nominal 0.37 mm radial pin clearance, rotation from opposing 51.283 mm spaced pegs, plus assumed 0.15 mm print registration. Disc may float anywhere within 8.60 mm bore. Pad uses 0.25 mm extra unmodeled lateral solder allowance. These are screens, not manufacturing tolerances.",
+    "mask": "The upper lands avoid through-holes, test points, vias and recorded QR/silkscreen boxes after the assumed offsets. The module-end rest may sit under a solder-mask-covered signal trace at full offset. No bare pads there. The PCB drops vertically onto two original locators; flat stops do not add holes or require a slide.",
+    "vertical": "At the moved location the unfitted TP4 aperture can overlap the disc in plan. Nominal gap to board is 1.50 mm at 0.15 mm adhesive. An assumed additional 0.15 mm bondline, 0.10 mm magnet height and 0.15 mm seat Z error leave 1.10 mm. Do not fit a projecting pin on TP4 with a magnet underneath. Verify actual solder tails, cured glue height, PCB seating, rest contact and cable-load movement on the first print.",
+    "load": "No force or fatigue qualification. Tapered vertical stops print from the floor. Inspect that the board sits on primary shoulders, remains flat, and neither depresses nor rocks when mating/unmating a full boot. With lid closed check the PCB stays seated; do not use the connectors to locate the shell.",
+    "taper": "Kept a flat 1.40 mm floor and full mounting face for magnetic mounting, bed contact and repeatable glue depth. Both new supports taper inward toward their tops, requiring no added underside support material.",
+    "fields": "Model distances do not establish buck DC bias or RF margin. Test with intended magnets fitted and absent, on steel and off, including startup, ripple and temperature under load and wireless link. First prototype can use the identical empty base."
+  }
+}
