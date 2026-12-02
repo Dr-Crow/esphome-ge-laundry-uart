@@ -5,7 +5,7 @@ Local Home Assistant control and monitoring for compatible GE appliances through
 > [!WARNING]
 > The appliance uses an 8P8C modular connector that looks like Ethernet, but it is **not Ethernet**. Do not connect it to network equipment.
 
-**Scanned a Rev 3K, 3L or 3M board?** Match the revision printed on the carrier and the C3 or C6 marking on the XIAO. Unplug the appliance cable before attaching USB. The compact boards are review prototypes. [Open the compact firmware and service guide](https://github.com/Dr-Crow/esphome-ge-laundry-uart/blob/90f50558ca8f220444624ddab47f50d685d8c828/firmware/shared-rev3c/README.md)
+**Scanned a compact carrier?** Match the revision marked on the PCB and the C3 or C6 marking on the XIAO. Disconnect the appliance lead before attaching USB. The compact boards are on the hardware review branch. Start with the [firmware and service guide](https://github.com/Dr-Crow/esphome-ge-laundry-uart/blob/review/rev3klm-2026-11-28/firmware/shared-rev3c/README.md) or the [enclosure and assembly guide](https://github.com/Dr-Crow/esphome-ge-laundry-uart/blob/review/rev3klm-2026-11-28/case/README.md).
 
 ![Assembled Rev 2-era adapter](pcb/rev2.0/images/assembled-board.jpg)
 
@@ -17,13 +17,13 @@ The project began as an effort to integrate a GE washer and dryer with Home Assi
 
 For Rev 2.x, follow the [firmware setup guide](firmware/README.md) to choose a GEA2 or GEA3 configuration, flash the board, connect it to Home Assistant, and check the status LEDs. The [Rev 2 enclosure](case/rev2/README.md) includes ready-to-print files.
 
-### I want to order a board
+### I want to review a prototype
 
-Start with [PCB Rev 2.2](pcb/rev2.2/README.md), then follow the [step-by-step ordering guide](pcb/ORDERING.md). Rev 2.2 corrects the known Rev 2.0 and Rev 2.1 board-file problems.
+Rev 3N-G1 is the compact candidate for an instrumented first article. Rev 3L-C2 and Rev 3K-C2 are fallbacks. Factory handling, populated enclosure fit and powered validation remain open. [Compare current boards, validation records and build files](https://github.com/Dr-Crow/esphome-ge-laundry-uart/blob/review/rev3klm-2026-11-28/pcb/README.md#current-prototype-candidates)
 
-**Current status:** Rev 2.2 is the recommended manufacturing candidate; physical testing is still pending. A JLCPCB quote checked on September 19, 2026 was **$78.07 before shipping and tax for five fully assembled boards**, or about **$15.61 per board**. Prices and component availability can change.
+The [Rev 2.2 hardware](pcb/rev2.2/README.md) and [ordering guide](pcb/ORDERING.md) on this branch document the earlier design. Its September 19, 2026 quote was $78.07 for five assembled boards before shipping and tax.
 
-Older boards and the complete change history are listed in the [PCB revision index](pcb/README.md). Hardware contributors should also read the [contribution guide](CONTRIBUTING.md).
+The [Rev 1.x and 2.x PCB index](pcb/README.md) preserves the earlier files on this branch. Hardware contributors should also read the [contribution guide](CONTRIBUTING.md).
 
 ## Related projects
 
