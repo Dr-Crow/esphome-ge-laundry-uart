@@ -30,7 +30,7 @@ The JP2 comments in the GEA3 profiles apply only to boards fitted with that sele
 
 ## What the service connections tell you
 
-On 3K, 3K-C2, 3L and 3L-E, J7 is a 3.3 V listen-only tap. Pin 1 is local ground. Pin 2 is module-side GEA2 receive, pin 3 is module-side GEA3 receive and pin 4 is module-side GEA3 transmit. Each signal has a 1 kΩ series resistor. Use an isolated receiver on a qualified bench fixture and leave its TX and power leads disconnected. A clean J7.4 trace confirms the module’s UART output upstream of U5. Check the cable waveform separately at J1.5. The 3M omits J7 and all dedicated probe lands. [3L pad map](../../pcb/rev3l-placement/evidence/debug-pad-map.csv) · [3M service lands](../../pcb/rev3m/evidence/existing-service-lands.csv)
+On 3K, 3K-C2, 3L, 3L-E, 3L-C2, 3N and 3N-G1, J7 is a 3.3 V listen-only tap. Pin 1 is local ground. Pin 2 is module-side GEA2 receive, pin 3 is module-side GEA3 receive and pin 4 is module-side GEA3 transmit. Each signal has a 1 kΩ series resistor. Use an isolated receiver on a qualified bench fixture and leave its TX and power leads disconnected. A clean J7.4 trace confirms the module’s UART output upstream of U5. Check the cable waveform separately at J1.5. The 3M omits J7 and all dedicated probe lands. [3N-G1 probe map](../../pcb/rev3n-g1/manufacturing/probe-fixture-rescreen.csv) · [3L pad map](../../pcb/rev3l-placement/evidence/debug-pad-map.csv) · [3M service lands](../../pcb/rev3m/evidence/existing-service-lands.csv)
 
 For GEA3 fixture qualification, compare the following traces with the actual UART supply, load and cable. Record valid frames and CRC errors alongside the measurements.
 
