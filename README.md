@@ -5,7 +5,7 @@ Local Home Assistant control and monitoring for compatible GE appliances through
 > [!WARNING]
 > The appliance uses an 8P8C modular connector that looks like Ethernet, but it is **not Ethernet**. Do not connect it to network equipment.
 
-**Scanned a Rev 3K, 3K-C2, 3L, 3L-E or 3M board?** Match the revision printed on the carrier and the C3 or C6 marking on the XIAO. Unplug the appliance cable before attaching USB. The compact boards are review prototypes. [Open the compact firmware and service guide](firmware/shared-rev3c/README.md) · [Order the compact boards](pcb/compact-review/ORDER-CHECKLIST.md)
+**Scanned a board?** Match the revision printed on the carrier and the C3 or C6 marking on the XIAO. Unplug the appliance cable before attaching USB. [Compact firmware and service guide](firmware/shared-rev3c/README.md) · [PCB revision index](pcb/README.md)
 
 ![Assembled Rev 2-era adapter](pcb/rev2.0/images/assembled-board.jpg)
 
@@ -19,13 +19,11 @@ For Rev 2.x, follow the [firmware setup guide](firmware/README.md) to choose a G
 
 ### I want to review a new board
 
-The selected development focus is the socketed C3/C6 Rev3C with both appliance inputs, automatic priority and rated protection. This integration includes all seven editable board revisions, eight firmware profiles, native validation and the [illustrated Rev3C ordering guide](pcb/rev3c/ORDERING.md). Start with the [current comparison and validation](docs/revision-comparison/README.md), [exact source handoff](docs/revision-comparison/HANDOFF.md) and [finish registry](docs/revision-comparison/FINISH-PLAN.md).
+**Rev 3N-G1 is the compact first-article candidate.** Its 59.944 × 27.432 mm board retains both protected appliance inputs, the two local eFuse output capacitors, swappable XIAO C3/C6 modules, J7, routing selectors and 18 probe points. Choose **3L-C2** for more electrical margin in the evaluated feed/return and buffer bypass routes. **3K-C2** provides a larger layout with fewer bodies near the assembly edge. All three are experimental. Production-file review, isolated bench measurements and populated enclosure tests are open. [Compare candidates and find build files](pcb/README.md#current-prototype-candidates)
 
-Fresh pinned KiCad 9.0.9 ERC/DRC and intended-rule checks pass for all seven revisions. The [Rev3C stencil correction](pcb/rev3c/STENCIL-REVIEW.md) removes unintended drill-marker openings. Native/CAM agreement is separate from supplier process, appliance power and physical qualification. The corrected Rev3C trio has refreshed October 5 quotes of $134.64 for five or $168.92 for ten assembled carriers, before shipping, tax and XIAO modules; Rev2.2's old $78.07 quote is historical.
+For a first fit, use the enclosure for the exact revision, module and antenna. [Enclosure index](case/README.md) · [3N-G1 assembly sequence](case/ASSEMBLY-3N-G1.md)
 
-Older boards and the complete change history are listed in the [PCB revision index](pcb/README.md). Hardware contributors should also read the [contribution guide](CONTRIBUTING.md).
-
-For the proposed USB-C revisions, see the [board and enclosure comparison](docs/revision-comparison/README.md), including assembled-board estimates and views from several angles. The [project handoff](docs/revision-comparison/HANDOFF.md) records the development branches and remaining work.
+Earlier revisions, quotes and mechanical studies remain available at their original paths. The [revision archive](pcb/README.md#revision-archive) includes the as-quoted Rev 3E design. See the [contribution guide](CONTRIBUTING.md) for hardware contributions.
 
 ## Related projects
 

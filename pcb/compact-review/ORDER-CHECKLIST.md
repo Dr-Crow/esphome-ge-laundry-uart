@@ -1,5 +1,7 @@
 # Ordering checklist for the compact boards (3K, 3K-C2, 3L, 3L-E, 3M)
 
+**Historical scope.** This checklist covers the five revisions named above. For 3N-G1 or 3L-C2, start with the [current candidate files and checks](../README.md#current-prototype-candidates). Each board has its own CAM, BOM and placement records.
+
 This is the step-by-step order for the compact carriers at JLCPCB. It complements the [corrective review](../COMPACT-FIX-REGISTER.md), which explains why each check exists. [Rev 2.2 ordering](../ORDERING.md) does not apply to these boards: they are four-layer, use different files and need through-hole assembly.
 
 All five boards are **experimental**. Nothing here replaces the powered bench tests listed in the corrective review. Order a small first article (five boards), not a production batch.

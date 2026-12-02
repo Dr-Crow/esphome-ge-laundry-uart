@@ -2,26 +2,42 @@
 
 This directory keeps every board revision in a separate package so source files, manufacturing files, and review files do not get mixed between revisions.
 
-[Back to the project overview](../README.md) · [Rev 2.2 ordering guide](ORDERING.md) · [Compact-board ordering checklist](compact-review/ORDER-CHECKLIST.md)
+[Back to the project overview](../README.md) · [Enclosures and assembly](../case/README.md)
 
 > [!IMPORTANT]
 > Every revision needs its own source, electrical, assembly and physical qualification before a new build. Rev2.2 retains unresolved regulator/current and protection limits; it is not a released fallback. Older packages remain for review and project history.
 
+## Current prototype candidates
+
+All three use a 1.6 mm four-layer carrier, top-side placement and 74 fitted references. Each retains the protected inputs with C31/C32, the socketed XIAO C3/C6, JP1/JP2, J7 and 18 test points. Use files from the same row. The cases and placement coordinates are revision-specific.
+
+| PCB | Why keep it | Editable project and factory inputs |
+| --- | --- | --- |
+| [3N-G1](rev3n-g1/README.md) · 59.944 × 27.432 mm | Compact first article. Ground rerouting brings the modeled feed plus return drop to 43.89 mV at 0.60 A. Its buffer bypass loops and two longer signal routes need scope measurements. | [KiCad project](rev3n-g1/design/GEA-Adapter-Rev3N-G1.kicad_pro) · [CAM, BOM and corrected JLC placement ZIP](rev3n-g1/manufacturing/Rev3N-G1-JLC-quote-files.zip) · [Validation](rev3n-g1/evidence/) |
+| [3L-C2](rev3l-two-local/README.md) · 65 × 30 mm | Electrical fallback. The same model gives 38.85 mV, with shorter local U4/U5 bypass loops. The prior five-board quote matched 3N-G1. | [KiCad project](rev3l-two-local/design/GEA-Adapter-Rev3L-C2.kicad_pro) · [CAM, BOM and native CPL](rev3l-two-local/manufacturing/) · [Validation and fixture evidence](rev3l-two-local/evidence/) |
+| [3K-C2](rev3k-two-local/README.md) · 70 × 32 mm | Larger fallback for factory handling or bench work. Its body-to-edge screen flagged 15 parts, compared with 18 on 3L-C2 and 17 on 3N-G1. | [KiCad project](rev3k-two-local/design/GEA-Adapter-Rev3K.kicad_pro) · [CAM, BOM and native CPL](rev3k-two-local/manufacturing/) · [Validation](rev3k-two-local/evidence/) |
+
+The recorded JLC draft for five assembled 3N-G1 carriers was **$77.74 before shipping and tax**, on 1 oz outer / 0.5 oz inner copper. It excludes modules and cases. Seven fitted references initially came up unchecked. For a fresh review, verify all 74, the outward jack and its hole registration, vertical J7 and both socket rows. Request handling and through-hole confirmation for the near-edge bodies and 0.38 mm jack overhang. Keep factory marking off and verify the QR on a physical sample. [Quote configuration, exact hashes and placement corrections](rev3n-g1/manufacturing/JLCPCB-QUOTE.md)
+
+The candidate reports document CAD checks. On the assembled first article, verify both eFuse outputs at startup, handoff and interruption, loaded rail minima, enclosed temperatures, logic levels and antenna performance. The 0.60 A modeled case and roughly 1.01 A nominal current limit represent different operating conditions. [Electrical evidence and bench gates](rev3n-g1/README.md#checks-and-remaining-decisions)
+
 ## What the folders mean
 
 - `design/` contains the editable KiCad project. A `.pretty` directory under `footprints/` is a KiCad footprint library: it defines the exact copper pads, drill holes, silkscreen, and component outline used on the board. A project `fp-lib-table` maps the library name used by the board to that local directory so footprints resolve from a clean clone. A `models/` directory, when present, contains optional 3D component shapes.
-- `manufacturing/` contains files sent to a PCB assembler. Gerbers describe copper, holes, solder mask, and silkscreen; the BOM lists components; the CPL lists component positions and rotations.
+- `manufacturing/` contains files sent to a PCB assembler. Gerbers describe the copper, mask, paste, silkscreen and board outline. Drill files define holes and slots. The BOM lists fitted parts. The CPL gives their positions, side and rotations.
 - `validation/` contains files used to review the design, such as schematic PDFs, board views, drill maps, and ERC/DRC reports.
 - `images/` contains photographs and explanatory renders used by documentation. Images are not manufacturing inputs.
 
-## Revision index
+## Revision archive
+
+These design records stay at their original paths for QR codes, quotes, source hashes and prior builds. Terms such as “selected” and “candidate” in the original documents describe the choice at that revision. Use the current table above for a new prototype review.
 
 | Revision | Status | Available material |
 | --- | --- | --- |
+| [Rev 3N](rev3n/README.md) | Original full-feature FirstBuild-size study | 3N-G1 supersedes this ground and feed layout. |
 | [Rev 3M](rev3m/README.md) | FirstBuild-size 59.944 × 27.432 mm prototype; qualification open | Rev 3L circuit without TP1–TP18, J7/R48–R50 or the JP1/JP2 selectors (D3/D6 fixed in copper). 68 fitted parts. See the [compact ordering checklist](compact-review/ORDER-CHECKLIST.md) and [corrective review](COMPACT-FIX-REGISTER.md). |
 | [Rev 3L-E](rev3l-efuse-eco/README.md) | Electrical variant of 3L; qualification open | Rev 3L plus one shared eFuse output capacitor (C31). 73 fitted parts. |
 | [Rev 3L](rev3l-placement/README.md) | 65 × 30 mm compact prototype; qualification open | Same circuit as Rev 3J and 3K on a smaller outline, with printed C3/C6 cases. 72 fitted parts. |
-| [Rev 3K-C2](rev3k-two-local/README.md) | Electrical variant of 3K; recommended first electrical article; qualification open | Rev 3K plus one local output capacitor per eFuse (C31, C32). 74 fitted parts. |
 | [Rev 3K](rev3k/README.md) | 70 × 32 mm compact prototype; qualification open | Same circuit as Rev 3J on a smaller outline, with printed C3/C6 cases. 72 fitted parts. |
 | [Rev 3J](rev3j/README.md) | Shorter single-side prototype (Codex); qualification open | Rev 3I circuit on a 90.1 × 37.9 mm carrier with matched closed-USB enclosures. |
 | [Rev 3I](rev3i/README.md) | Compact single-side assembly prototype (Codex); qualification open | Rev 3H circuit with all SMT parts on the top side. |

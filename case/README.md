@@ -1,15 +1,19 @@
 # Enclosures
 
-Enclosure files are grouped by the PCB family they were designed to fit.
+[Project overview](../README.md) · [Compare the PCB revisions](../pcb/README.md#current-prototype-candidates)
 
-[Back to the project overview](../README.md)
+## Current prototype cases
 
-| Enclosure | Intended hardware | Status |
+| Board | Case to review | Fit and print status |
 | --- | --- | --- |
-| [Rev 3L-C2 enclosures](rev3l-c2/README.md) | 65 × 30 mm 3L-C2, XIAO C3 or C6 | First-article choice. Five antenna configurations with CAD, printable parts and fit coupons. Physical fit and RF testing remain open. |
-| [Rev 3N-G1 enclosure family](rev3n-g1-port-options/README.md) | 59.944 × 27.432 mm 3N-G1, XIAO C3 or C6 | Side SMA, internal flat or C6 ceramic antenna. Open or closed USB, three bases, and calibrated button variants. First-print review. |
-| [Rev 3N enclosures](rev3n/README.md) | 59.944 × 27.432 mm 3N, XIAO C3 or C6 | FirstBuild-size engineering candidate. Five matching case configurations checked in CAD. Physical fit and RF testing remain open. |
-| [Rev 2 enclosure](rev2/README.md) | Rev 2.x board outline | Existing printable design; Rev 2.2 fit still requires a physical check. |
-| [Shared Rev3C review prototype](rev3c/README.md) | Socketed C3/C6 Rev3C | Editable all-printed source recovered; current component envelopes, actuator calibration, printing and physical fit remain unqualified. |
+| 3N-G1 · 59.944 × 27.432 mm PCB | [Solid-USB shells, source and print files](rev3n-g1-port-options/shell-finish-review/README.md) · [Assembly sequence](ASSEMBLY-3N-G1.md) | One smoky base with optional top-loaded magnets, one white or frosted lid chosen for the module and antenna, and three clear guides. Physical fit, cable retention, buttons, installed RF and indicator brightness need a first print. |
+| 3L-C2 · 65 × 30 mm PCB | [3L-C2 enclosures and fit coupons](rev3l-c2/README.md) | Five module/antenna options. Test the case with the specific populated carrier and lead. |
+| 3K-C2 · 70 × 32 mm PCB | [3K carrier case](../pcb/rev3k/case/) · [C2 geometry review](../pcb/rev3k-two-local/README.md) | The C2 layout retains the 3K mounting holes, module and connector positions. A populated C2 dry fit remains open. |
 
-The editable CAD source, printable files, and documentation images are kept separately. The final check is printing the enclosure and test-fitting an assembled board.
+## Earlier enclosure studies
+
+Original packages preserve their source, costs, fit assumptions and print evidence. Use the PCB marking to identify the matching family.
+
+- [Earlier 3N-G1 port and magnet options](rev3n-g1-port-options/README.md), [direct side-SMA study](rev3n-g1-simple/) and [side-hardware study](rev3n-g1-side/).
+- [Original 3N case family](rev3n/README.md) and [compact prototype PCB archive](../pcb/README.md#revision-archive).
+- [Rev 3C socketed-module cases](rev3c/README.md), [Rev 3A](rev3a/) and [Rev 2.x cases](rev2/README.md).

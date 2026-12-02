@@ -1,10 +1,10 @@
-# XIAO firmware for Rev 3K, 3K-C2, 3L, 3L-E, 3M and the shared Rev 3C carrier
+# XIAO firmware for the compact and shared Rev 3C carriers
 
 Read the revision printed on the carrier and the C3 or C6 marking on the removable XIAO. Use the matching row below and select the protocol documented for the exact appliance. **Unplug the appliance cable before attaching USB.** For a first flash, remove the XIAO from the carrier and use the module’s native USB port. The compact carriers are engineering prototypes with open electrical, enclosure and factory checks.
 
 ## Choose a profile
 
-The TX and RX numbers below are GPIO numbers from the module’s perspective. The checked-in defaults work with the factory routing on all three compact designs.
+The TX and RX numbers below are GPIO numbers from the module’s perspective. The checked-in defaults match the factory routes listed below.
 
 | XIAO | Appliance protocol | Profile | Module TX / RX | UART |
 | --- | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ The example GEA2 destination is `0x24` with Door and Cycle Complete entities. GE
 
 | Carrier | Default TX routes | Options |
 | --- | --- | --- |
-| [3K](../../pcb/rev3k/README.md), [3K-C2](../../pcb/rev3k-two-local/README.md), [3L](../../pcb/rev3l-placement/README.md) and [3L-E](../../pcb/rev3l-efuse-eco/README.md) | JP1 1–2 selects D3 for GEA2. JP2 1–2 selects D6 for GEA3. | Most users can leave these as built. Engineering rework on JP2 can move GEA3 TX to D4 to keep UART0 ROM boot text off that line. Change the matching profile’s `gea_tx_gpio` to GPIO6 for C3 or GPIO22 for C6. JP1’s alternative D9 reaches the C3 BOOT strap or C6 GPIO20. Leave JP1 at default for the listed profiles. |
+| [3K](../../pcb/rev3k/README.md), [3K-C2](../../pcb/rev3k-two-local/README.md), [3L](../../pcb/rev3l-placement/README.md), [3L-E](../../pcb/rev3l-efuse-eco/README.md), [3L-C2](../../pcb/rev3l-two-local/README.md), [3N](../../pcb/rev3n/README.md) and [3N-G1](../../pcb/rev3n-g1/README.md) | JP1 1–2 selects D3 for GEA2. JP2 1–2 selects D6 for GEA3. | Most users can leave these as built. Engineering rework on JP2 can move GEA3 TX to D4 to keep UART0 ROM boot text off that line. Change the matching profile’s `gea_tx_gpio` to GPIO6 for C3 or GPIO22 for C6. JP1’s alternative D9 reaches the C3 BOOT strap or C6 GPIO20. Leave JP1 at default for the listed profiles. |
 | [3M](../../pcb/rev3m/README.md) | D3 and D6 are fixed in copper. | No JP1 or JP2. Keep the default GPIO settings. Both JP3 and JP4 service links remain. Opening JP4 disconnects outbound GEA3 drive, including normal transmissions. |
 
 The JP2 comments in the GEA3 profiles apply only to boards fitted with that selector. Selection changes are made unpowered by opening the default bridge and verifying continuity before bridging the alternative. A profile change alone cannot move the physical route. For earlier Rev 3C, follow its [carrier documentation](../../pcb/rev3c/README.md).
