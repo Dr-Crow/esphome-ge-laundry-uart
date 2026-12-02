@@ -1,0 +1,174 @@
+{
+  "pinned_commit": "042f445254e4df759bd1a116394a033f1e53f997",
+  "kicad": "9.0.9",
+  "native_checks": {
+    "rev3k-two-local": {
+      "ERC": 0,
+      "violations": 0,
+      "schematic_parity": 0,
+      "unconnected_items": 0,
+      "nets": 59,
+      "net_pin_membership_matches_G1": true,
+      "fitted_value_footprint_supplier_matches_G1": true
+    },
+    "rev3l-two-local": {
+      "ERC": 0,
+      "violations": 0,
+      "schematic_parity": 0,
+      "unconnected_items": 0,
+      "nets": 59,
+      "net_pin_membership_matches_G1": true,
+      "fitted_value_footprint_supplier_matches_G1": true
+    },
+    "rev3n-g1": {
+      "ERC": 0,
+      "violations": 0,
+      "schematic_parity": 0,
+      "unconnected_items": 0,
+      "nets": 59,
+      "net_pin_membership_matches_G1": true,
+      "fitted_value_footprint_supplier_matches_G1": true
+    }
+  },
+  "CAM_match": {
+    "GEA-Adapter-Rev3N-G1-B_Cu.gbl": {
+      "match": true,
+      "normalized_sha256": "8f238012860d59afd40e9590769256bed83133801d4d6848c5f18b7611350e8b"
+    },
+    "GEA-Adapter-Rev3N-G1-B_Mask.gbs": {
+      "match": true,
+      "normalized_sha256": "e86f901b1a36db462c938177991345d70c700af06c537bd6cc29697cd8c81d4b"
+    },
+    "GEA-Adapter-Rev3N-G1-B_Paste.gbp": {
+      "match": true,
+      "normalized_sha256": "ad71a8c528c1a706c9a3c80b69e3cc3fea6f1cf0765117dc626864862bd48412"
+    },
+    "GEA-Adapter-Rev3N-G1-B_Silkscreen.gbo": {
+      "match": true,
+      "normalized_sha256": "c7447e0d0fb73c9507fa0a18d99d747d560948a662d0db5c1ea96097a6ce1d1d"
+    },
+    "GEA-Adapter-Rev3N-G1-Edge_Cuts.gm1": {
+      "match": true,
+      "normalized_sha256": "0eb3c39b631ccc1333f778cd3f5b351f66dcc5ecb8e301a9fca191797b513deb"
+    },
+    "GEA-Adapter-Rev3N-G1-F_Cu.gtl": {
+      "match": true,
+      "normalized_sha256": "2cbf6b2bb435d1f3a96fe5bf8d2aa4139a25ef06b075c54e6df49c51a0c05da6"
+    },
+    "GEA-Adapter-Rev3N-G1-F_Mask.gts": {
+      "match": true,
+      "normalized_sha256": "6fd8ef5e031c258e05bda867bab1c5259b3aa27e69935b7fee02f547d5ae316c"
+    },
+    "GEA-Adapter-Rev3N-G1-F_Paste.gtp": {
+      "match": true,
+      "normalized_sha256": "d44bdb0cecdba80c7f5915091cc2dd020a153c95e21a6e59c7632f39311e8b47"
+    },
+    "GEA-Adapter-Rev3N-G1-F_Silkscreen.gto": {
+      "match": true,
+      "normalized_sha256": "4b4f7396373198f795f52c620e9e517820145d94c98a62b1dd8b1545f9ddf93e"
+    },
+    "GEA-Adapter-Rev3N-G1-In1_Cu.g1": {
+      "match": true,
+      "normalized_sha256": "c22c91ac41a783b198712b24db04088eb03c7c2c4aef474822caed45682b167d"
+    },
+    "GEA-Adapter-Rev3N-G1-In2_Cu.g2": {
+      "match": true,
+      "normalized_sha256": "ebb5c6e8acf33a3e015877334bfbac35e4f12ef0edf22d1c51770e35495febf0"
+    },
+    "GEA-Adapter-Rev3N-G1-NPTH.drl": {
+      "match": true,
+      "normalized_sha256": "5718a092cf6b4f8354619284809716b887503c3106623d2ef46f9ac3bed978dd"
+    },
+    "GEA-Adapter-Rev3N-G1-PTH.drl": {
+      "match": true,
+      "normalized_sha256": "2b76acc72f3d4914ccec46ab55c4ae344260756aeec8daa2b6a57713df69c0f2"
+    },
+    "GEA-Adapter-Rev3N-G1-job.gbrjob": {
+      "match": true,
+      "normalized_sha256": "986ab520626a317b2b6eb151e80ec407a697169a94102d8a4d5350eab29aba61"
+    }
+  },
+  "file_sha256": {
+    "CAM-Rev3N-G1-review.zip": "afe2a3293e980993f3c6ff6f172cd99a427027aa26eb76b9a636ce3abff25a9f",
+    "BOM-Rev3N-G1-review.csv": "09172c8442ca3b72aaeff8d8d39da0a5d48265b2da44bdae111840be6334d5c0",
+    "JLC-CPL-Rev3N-G1.csv": "c9bfccff8891849237c11290ef9425a5178f2746bca7f12d4b69d8d3ea27ad3b",
+    "CPL-Rev3N-G1-review.csv": "f942a91f01d430d3d4a4a2f0b15ecec030ab3a112c3cb796334fddd0d249f8e4"
+  },
+  "packaged_files_byte_match": {
+    "CAM-Rev3N-G1-review.zip": true,
+    "BOM-Rev3N-G1-review.csv": true,
+    "JLC-CPL-Rev3N-G1.csv": true,
+    "JLCPCB-QUOTE.md": true,
+    "connector-registration.json": true
+  },
+  "fitted_references": 74,
+  "skus": 32,
+  "exported_BOM_matches_native_schematic": true,
+  "KiCad_position_file_matches_archived_on_all_fitted_refs": true,
+  "all_CPL_refs_match_BOM": true,
+  "all_fitted_top": true,
+  "origin_corrections_raw_KiCad_to_body_centered": {
+    "J1": {
+      "MidX": [
+        13.97,
+        8.645
+      ],
+      "MidY": [
+        -6.8567,
+        -11.3017
+      ]
+    },
+    "J5": {
+      "MidX": [
+        56.1707,
+        48.5507
+      ]
+    },
+    "J6": {
+      "MidX": [
+        40.9307,
+        48.5507
+      ]
+    },
+    "J7": {
+      "MidY": [
+        -21.585,
+        -17.775
+      ]
+    }
+  },
+  "vendor_CPL_diffs": {
+    "J1": {
+      "MidX": [
+        "8.645000",
+        "15.240000"
+      ]
+    },
+    "J7": {
+      "Rotation": [
+        "180.000000",
+        "90.000000"
+      ]
+    }
+  },
+  "near_edge_estimates_mm": {
+    "C6": 0.614,
+    "C10": 2.007,
+    "D11": 1.8324,
+    "D18": 1.5632,
+    "J1": -0.38,
+    "J5": 0.6225,
+    "J6": 2.15335,
+    "L1": 0.5473,
+    "R4": 1.364,
+    "R6": 0.769,
+    "R14": 0.557,
+    "R15": 1.957,
+    "R31": 0.9175,
+    "R32": 0.4175,
+    "R34": 2.4312,
+    "R36": 1.8175,
+    "R38": 1.58
+  },
+  "actual_native_pcb_sha256": "a1bb0570646b908ea9877855ae0d6007b64c9872360b556605383c639171f6bf"
+}
